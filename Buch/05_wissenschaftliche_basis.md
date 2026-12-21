@@ -4,157 +4,141 @@ title: "Wissenschaftliche Basis"
 
 ## Messinstrumente der empirischen Untersuchung
 
-Im Rahmen des Workshops wurden bewusst **kurze, standardisierte Messinstrumente** eingesetzt, um die Belastung der Teilnehmer zu minimieren und eine hohe Antwortquote zu sichern. Dies bedeutet eine methodische Einschränkung gegenüber umfassenderen Modellen wie dem UTAUT (Venkatesh et al., 2003), ermöglicht aber eine realistische Durchführung in Feldstudien mit kleinen Stichproben.
+Im Rahmen des eigenen VR-Verhandlungsworkshops (Kap. 6) wurden bewusst **kurze, standardisierte und international validierte Messinstrumente** eingesetzt, um die kognitive Belastung der Teilnehmenden gering zu halten und eine hohe Antwortqualität zu sichern. Dies stellt eine bewusste methodische Abwägung gegenüber umfangreicheren Fragebogenbatterien wie dem vollständigen UTAUT-Instrument [@venkatesh2003] dar und schützt in zeitlich eng getakteten Laborsitzungen die interne Validität des Verhandlungsexperiments.
 
-Die eingesetzten Instrumente sind:
+Die vier eingesetzten Instrumente decken unterschiedliche Analyseebenen ab (Details und vollständige Item-Tabellen in Anhang C):
 
-- **ATI-S (Affinity for Technology Interaction, Kurzskala, 3 Items)**: Erfasst die individuelle Technikaffinität als Persönlichkeitsmerkmal und Moderatorvariable. Hohe ATI-Werte korrelieren mit schnellerer VR-Eingewöhnung und höherer Explorationsbereitschaft (QUELLE: franke2019).
-- **FMS (Fragebogen zu Motion Sickness, Kurzform)**: Wird Pre/Post erhoben; die Differenz zeigt VR-induzierten Sickness-Effekt. Standardisiert und validiert für VR-Kontexte (QUELLE: langer2020we).
-- **UEQ-S (User Experience Questionnaire Short, 8 Items)**: Erfasst pragmatische Qualität (Usability) und hedonische Qualität (Stimulation/Novität) der VR-Umgebung. Kürzer als der vollständige UEQ, aber mit ausreichender Reliabilität für explorative Studien (QUELLE: schrepp2017).
-- **CIPD-Variablen (Coded Interaction and Process Data)**: Strukturierte Verhaltensbeobachtung; erfasst deiktische Gesten, soziale Zuwendung, Annäherungsverhalten und emotionale Gesten in VR.
+- **ATI-S (Affinity for Technology Interaction, Kurzskala, 3 Items):** Erfasst die individuelle Technikaffinität als stabiles Persönlichkeitsmerkmal und Moderatorvariable. Hohe ATI-Werte korrelieren mit schnellerer technischer Eingewöhnung und höherer Explorationsbereitschaft [@franke2019ati].
+- **FMS (Fast Motion Sickness Scale, 0–20):** Wird unmittelbar vor und nach der VR-Exposition erhoben; die Differenz bildet die VR-induzierte Belastung kompakt und valide ab [@keshavarz2011fms]. Als klinischer Referenzmaßstab dient das umfassendere Simulator Sickness Questionnaire (SSQ) [@kennedy1993ssq].
+- **UEQ-S (User Experience Questionnaire Short, 8 Items):** Misst pragmatische Qualität (Usability, Übersichtlichkeit, Effizienz) und hedonische Qualität (Stimulation, Originalität, Neuartigkeit) der VR-Erfahrung bei hoher ökonomischer Effizienz [@schrepp2017ueqs].
+- **CIPD-Variablen (Coded Interaction and Process Data):** Strukturierte Verhaltensbeobachtung zu deiktischen Gesten, sozialer Zuwendung, Annäherungsverhalten, emotionalen Gesten sowie technischen Störungen.
 
 ### Methodische Implikationen der Kurzinstrumente
 
-Der Verzicht auf das vollständige UTAUT-Modell (Venkatesh et al., 2003) hat Konsequenzen für die Aussagekraft der Studie:
+Der bewusste Verzicht auf die vollständige UTAUT-Batterie im ersten Workshop-Durchgang hat klare Grenzen für die Reichweite der Aussagen:
 
-| Dimension | UTAUT-Abdeckung | Verwendetes Instrument | Einschränkung |
+| Dimension | UTAUT-Abdeckung | Verwendetes Instrument (Workshop I) | Methodische Einschränkung |
 |---|---|---|---|
-| Performance Expectancy | Vollständig (4 Items) | UEQ-S (indirekt: Nützlichkeitsdimension) | Nicht differenziert erfasst |
-| Effort Expectancy | Vollständig (4 Items) | UEQ-S (Usability-Dimension) | Kein direktes Konstrukt |
-| Social Influence | Vollständig (4 Items) | Nicht erhoben | Vollständig ausgelassen |
-| Facilitating Conditions | Vollständig (4 Items) | Nicht erhoben | Vollständig ausgelassen |
-| Nutzungsintention | 3 Items | Nicht erhoben | Vollständig ausgelassen |
-| Technikaffinität | Moderator (indirekt) | ATI-S (3 Items) | Gut abgedeckt |
-| VR-Sickness | Nicht enthalten | FMS (Pre/Post) | Ergänzendes Konstrukt |
-| User Experience | Nicht enthalten | UEQ-S (8 Items) | Ergänzendes Konstrukt |
+| Performance Expectancy | Vollständig (4 Items) | UEQ-S (indirekt: Effizienz/Unterstützung) | Kein direktes Leistungserwartungs-Konstrukt |
+| Effort Expectancy | Vollständig (4 Items) | UEQ-S (Einfachheit/Übersichtlichkeit) | Kein direktes Aufwands-Konstrukt |
+| Social Influence | Vollständig (4 Items) | Nicht erhoben | Erst im Folge-Workshop / KMU-Survey abbildbar |
+| Facilitating Conditions | Vollständig (4 Items) | Nicht erhoben | Organisatorischer Kontext bei Studierenden nicht relevant |
+| Nutzungsintention | 3 Items | Qualitativ (Kurzinterview) | Keine quantitative Prognose der Adoptionsabsicht |
+| Technikaffinität | Nicht im Kernmodell | **ATI-S (3 Items)** | Gut abgedeckt als Moderator |
+| VR-Sickness | Nicht enthalten | **FMS (Pre/Post)** | Direkt und zuverlässig erfasst |
+| User Experience | Nicht enthalten | **UEQ-S (8 Items)** | Differenziert nach pragmatisch & hedonisch |
 
-**Fazit**: Die Studie kann belastbare Aussagen zu Immersion, Usability und VR-Sickness treffen, aber keine vollständige Technologieakzeptanzprognose gemäß UTAUT liefern. Für repräsentative Adoptionsstudien in KMU-Kontexten wäre eine UTAUT-konforme Folgebefragung mit größerer Stichprobe erforderlich.
+**Methodisches Fazit:** Die erste Studie liefert belastbare Aussagen zu Immersion, User Experience, Interaktionsverhalten und VR-Sickness, jedoch noch keine vollständige Technologieakzeptanzprognose im Sinne von UTAUT. Im zweiten Workshop-Durchgang (KI-Avatar-Experiment, Kap. 6) wird der Erhebungsrahmen gezielt um UTAUT-Konstrukte erweitert.
 
-### Referenzrahmen: UTAUT (Venkatesh et al., 2003)
+### Referenzrahmen: UTAUT und UTAUT2
 
-Das UTAUT-Modell bleibt als Referenzrahmen für die Interpretation der Befunde relevant. Es erklärt die Intention zur Technologienutzung durch vier Kernkonstrukte:
+Die *Unified Theory of Acceptance and Use of Technology* (UTAUT) [@venkatesh2003] bleibt der zentrale theoretische Orientierungsrahmen dieses Handbuchs. Sie integriert acht ältere Akzeptanzmodelle und erklärt die Nutzungsintention über vier Kernkonstrukte:
 
-- **Performance Expectancy**: Erwarteter Leistungsvorteil durch die Technologie
-- **Effort Expectancy**: Erwarteter Aufwand für die Nutzung
-- **Social Influence**: Sozialer Einfluss relevanter Bezugspersonen
-- **Facilitating Conditions**: Organisatorische und technische Rahmenbedingungen
+1. **Performance Expectancy:** Erwarteter Leistungs- und Arbeitsvorteil durch den Einsatz von VR.
+2. **Effort Expectancy:** Wahrgenommener Lern- und Bedienaufwand.
+3. **Social Influence:** Wahrgenommene Erwartung relevanter Bezugspersonen (Führungskräfte, Kollegen, Kunden).
+4. **Facilitating Conditions:** Verfügbarkeit technischer Infrastruktur, Support und Schulung im Betrieb.
 
-Diese Konstrukte werden durch Moderatoren wie Geschlecht, Alter, Erfahrung und Freiwilligkeit der Nutzung beeinflusst. Im vorliegenden Experiment wurde UTAUT als theoretischer Orientierungsrahmen genutzt, aber aus Gründen der Durchführbarkeit (Zeitdruck, Stichprobengröße n=15, primärer Fokus auf das Spielexperiment) nicht vollständig operationalisiert (QUELLE: venkatesh2003).
+Moderiert werden diese Effekte durch Alter, Geschlecht, Erfahrung und Freiwilligkeit der Nutzung. Die Erweiterung **UTAUT2** ergänzt unter anderem *Hedonic Motivation* (Freude/Erlebniswert) und *Habit* (Gewohnheit) [@venkatesh2012utaut2] — ein Konstrukt, das angesichts der extrem hohen hedonischen UEQ-S-Werte in unserer empirischen Studie (Kap. 6) für VR besonders erklärungskräftig ist.
 
-## Präsenz und Immersion
-
-Ein zentrales Konzept der VR-Forschung ist das Präsenzerleben: das Gefühl, "wirklich dort zu sein" in der virtuellen Umgebung. Slater (2018) unterscheidet zwischen:
-
-- **Place Illusion**: Die Illusion, sich an einem anderen Ort zu befinden
-- **Plausibility Illusion**: Die Illusion, dass die virtuellen Ereignisse real sind
-
-Höhere Immersion durch bessere Hardware (Auflösung, Sichtfeld, Tracking-Genauigkeit) führt in der Regel zu stärkerem Präsenzerleben, was wiederum die Effektivität von VR-Meetings und -Schulungen erhöht (QUELLE: slater2016).
-
-## Nonverbale Kommunikation in VR
-
-Bailenson (2021) zeigt, dass nonverbale Kommunikation in VR-Meetings qualitativ anders verläuft als in physischen oder Videokonferenz-Formaten. Avatare übertragen Körperbewegungen und Gestik, ermöglichen Blickkontakt und räumliche Nähe – Elemente, die in Videokonferenzen verloren gehen. Dies ist besonders relevant für Verhandlungen, Teambuilding und kreative Prozesse (QUELLE: bailenson2021nonverbal).
-
-## Technologieakzeptanz bei KMU
-
-Die Adoption neuer Technologien in KMU folgt spezifischen Mustern. Ramdani et al. (2013) identifizieren folgende Schlüsselfaktoren für die ERP-/CRM-Adoption in KMU, die auf VR übertragbar sind:
-
-- Relativer Vorteil der Technologie
-- Kompatibilität mit bestehenden Prozessen
-- Komplexität der Implementierung
-- Top-Management-Unterstützung
-- IT-Sophistikation des Unternehmens
-- Externe Druck durch Markt und Wettbewerb
-
-Ghobakhloo et al. (2011) betonen die Bedeutung von Ressourcenengpässen als zentralem Adoptionshemmnis bei KMU (QUELLE: ghobakhloo2011)(QUELLE: ramdani2013).
-
-## Wirksamkeit von VR-Schulungen
-
-Meta-Analysen zeigen konsistent, dass VR-basierte Schulungen in bestimmten Anwendungsfeldern effektiver sind als traditionelle Methoden:
-
-- Sitzmann (2011) zeigt 11% höhere Lernergebnisse bei simulationsbasierten Trainings gegenüber Instruktionsunterricht (QUELLE: sitzmann2011).
-- Für motorische und prozedurale Fähigkeiten sind die Vorteile besonders ausgeprägt.
-- Emotionale und empathische Dimensionen profitieren stark von der Immersion.
-
-## Wirtschaftlichkeit und ROI
-
-Die Forschungslage zum wirtschaftlichen Nutzen von VR in Unternehmenskontexten wächst. Berg et al. (2017) dokumentieren Kosteneinsparungen von 25–50% beim Prototyping im Maschinenbau. Bonetti et al. (2018) zeigen Konversionsraten-Steigerungen von 15–30% im Einzelhandel durch VR-Produktpräsentationen (QUELLE: berg2017)(QUELLE: bonetti2018).
+![Prinzip-Skizze der wissenschaftlichen Wirkungskette: Von technischer Immersion über Präsenzerleben (Place & Plausibility Illusion) und Akzeptanzfaktoren (UTAUT/UTAUT2) zur nachhaltigen Nutzung im Betrieb](assets/charts/utaut_praesenz_modell.svg){#fig-utaut-praesenz fig-alt="Wirkungsmodell von technischer Immersion über Präsenzerleben und UTAUT-Faktoren bis zur betrieblichen VR-Nutzung"}
 
 ---
 
-## Framework-Position und Querverweise
+## Präsenz, Immersion und nonverbale Kommunikation
 
-Diese Domäne deckt im Framework folgende Sub-Knoten ab: *Hypothesen*, *lit. Querverweise*, *Ergebnis*, *Evaluation*.
+### Place Illusion und Plausibility Illusion
 
-### Verbindungen zu anderen Domänen
+Ein Schlüsselkonzept der VR-Forschung ist das **Präsenzerleben** — das subjektive Gefühl, „wirklich dort zu sein“. Slater unterscheidet zwei komplementäre Illusionen [@slater2016enhancing; @slater2018immersion]:
 
-**→ Kap. 06: Empirische Untersuchung**
-*Hypothesen* (WB) werden im *Evaluationsworkshop* (EU) getestet, und die *Studienergebnisse* (EU) fließen zurück als neue *Ergebnisse und Evaluation* in WB ein. Beide Domänen stehen in einem wissenschaftlichen Kreislauf: Theorie → Experiment → Ergebnis → überarbeitete Theorie. Das spieltheoretische Modell (→ Workshop/spieltheorie.md) ist das formale Bindeglied: Es operationalisiert die Hypothesen zu Informationsasymmetrie und strategischem Verhalten so, dass sie im Workshop messbar werden.
+- **Place Illusion (PI):** Die sensorisch erzeugte Illusion, sich physisch an einem anderen Ort zu befinden (getrieben durch Display-Auflösung, Sichtfeld, Latenz und Tracking-Präzision).
+- **Plausibility Illusion (Psi):** Die Illusion, dass die in der virtuellen Welt ablaufenden Ereignisse und sozialen Reaktionen real und persönlich bedeutsam sind.
 
-**→ Kap. 03: Betriebswirtschaftlicher Nutzen**
-*Ergebnisse* aus Studien zu ROI, Produktivitätseffekten und Schulungswirksamkeit (alle in WB dokumentiert) liefern die wissenschaftliche Fundierung für die Zahlenwerte in Kap. 03. Ohne Forschungsbelege sind die Kosten-Nutzen-Tabellen in Kap. 03 illustrativ; mit ihnen werden sie zitierbar. Jede ROI-Zahl in Kap. 03 sollte einem *lit. Querverweis* in WB zugeordnet werden können.
+Erst das Zusammenspiel beider Illusionen führt dazu, dass Nutzende in VR-Meetings und -Simulationen realistisch reagieren — etwa spontan auf virtuelle Objekte zeigen oder in Verhandlungen emotional engagiert agieren [@slater2018immersion].
 
-**→ Kap. 04: VR-Anwendungsszenarien**
-*Lit. Querverweise* in WB umfassen empirische Studien zu spezifischen Anwendungsszenarien (Schulungen, Produktdesign, Meetings). Diese Studien bilden die wissenschaftliche Grundlage für die VR-Kompatibilitätsbewertungen in Kap. 04. Wenn WB z. B. belegt, dass VR-Schulungen für motorische Skills besonders wirksam sind (Sitzmann 2011), erhöht das die Bewertung des Anwendungstyps „Handwerk-Ausbildung" in Kap. 04 systematisch.
+### Nonverbale Kommunikation, Zoom Fatigue und Avatar-Effekte
 
-**→ Workshop/spieltheorie.md**
-Das spieltheoretische Modell ist ein spezifischer *lit. Querverweis* — ein formales theoretisches Modell, das für den eigenen Workshop entwickelt wurde. Es verbindet die Spieltheorie-Literatur (Folk-Theorem, Prinzipal-Agenten-Dilemma) mit der Akzeptanzforschung, indem es strategische Informationsasymmetrie und Verhandlungsverhalten als VR-spezifische Phänomene modelliert. Der Hypothesenkatalog (→ Workshop/spieltheorie.md, Abschnitt „Hypothesen") konkretisiert, welche theoretischen Vorhersagen im Workshop geprüft wurden.
+Klassische Videokonferenzen erzeugen durch unnatürlich große Nahaufnahmen von Gesichtern, dauerhaften direkten Blickkontakt, eingeschränkte Bewegungsfreiheit und die permanente Selbstansicht eine erhöhte kognitive Ermüdung (*Zoom Fatigue*) [@bailenson2021nonverbal]. VR-Umgebungen mit räumlichem Audio und Avataren lösen mehrere dieser Faktoren auf: Teilnehmende teilen einen virtuellen Raum, können Blickrichtungen und Zeigegesten räumlich zuordnen und erleben ein stärkeres Gefühl sozialer Ko-Präsenz [@short1976social; @daft1986organizational; @grabowski2024metaverse].
 
----
-
-## Praxisbeispiele
-
-Die folgenden Einträge dokumentieren wissenschaftliche Studien und Reviews, die die Wissensbasis dieser Domäne konstituieren.
+Gleichzeitig zeigt die Forschung zum **Proteus-Effekt**, dass die visuelle Gestaltung eines Avatars das eigene Verhalten und die Selbstwahrnehmung in Interaktionen systematisch beeinflussen kann [@yee2007proteus]. Fehlen hingegen feine Mimik- und Blicksignale, bleibt die soziale Präsenz in hochsensiblen Überzeugungs- oder Konfliktgesprächen hinter dem physischen Treffen zurück [@moser2020vr; @drolet2000rapport].
 
 ---
 
-**VR in Management: A Bibliometric Review — Eckhardt et al. (2023)**
+## Technologieakzeptanz bei KMU, Lernwirksamkeit und Wirtschaftlichkeit
+
+### Besonderheiten der Technologieadoption im Mittelstand
+
+KMU adoptieren neue Technologien nach anderen Gesetzmäßigkeiten als Großkonzerne. Das *Technology-Organization-Environment*-Framework (TOE) zeigt für mittelständische Betriebe sechs maßgebliche Einflussfaktoren [@ramdani2013; @oliveira2011]:
+
+- **Technologisch:** Wahrgenommener relativer Vorteil, Kompatibilität mit bestehenden Prozessen und Beherrschbarkeit der Komplexität [@rogers2003].
+- **Organisatorisch:** Rückhalt durch die Geschäftsführung, vorhandene IT-Kompetenz sowie finanzielle und zeitliche Ressourcen [@ghobakhloo2011].
+- **Umfeldbezogen:** Wettbewerbsdruck, Kundenanforderungen und Verfügbarkeit verlässlicher externer Partner.
+
+### Empirische Evidenz zu Wirksamkeit und ROI
+
+Die wissenschaftliche Literatur belegt den Nutzen von VR bislang deutlich stärker für **Training, Simulation und Produktentwicklung** als für alltägliche Büro-Meetings [@wohlgenannt2020virtual; @cipresso2018past]:
+
+- **Training und Bildung:** Eine Metaanalyse von Sitzmann (65 Studien, N = 6.476) zeigt im Mittel **11 % höheres deklaratives Wissen**, **14 % höheres prozedurales Handlungswissen** und **20 % höhere Selbstwirksamkeit** bei simulationsbasierten Trainings gegenüber klassischer Instruktion — wobei Simulationen am besten *ergänzend* zu anderen Lernformen wirken und die Autorin zugleich auf Publikationsverzerrungen (*Publication Bias*) in der Literatur hinweist [@sitzmann2011]. Systematische Reviews im Hochschul- und Weiterbildungsbereich bestätigen hohe Lerneffekte insbesondere für prozedurale, räumliche und sicherheitskritische Kompetenzen [@radianti2020systematic; @teichmann2023vr].
+- **Industrielles Prototyping:** Berg und Vance dokumentieren in ihrem Industriereview substanzielle Einsparungen bei physischen Prototypen und kürzere Design-Iterationszyklen [@berg2017].
+- **Handel und Customer Experience:** Bonetti et al. sowie Flavián et al. belegen positive Effekte immersiver Visualisierungen auf Kaufentscheidungen, Markenbindung und Produkterleben [@bonetti2018; @flavian2019impact].
+- **Forschungslücke VR-Meetings & KMU-Verhandlungen:** Während Training und Prototyping gut dokumentiert sind, sind komplexe, interessengeleitete Geschäftsmeetings (wie Verhandlungen mit asymmetrischer Information) in VR noch vergleichsweise wenig empirisch erforscht [@grabowski2024metaverse; @slapakova2025vr]. Genau diese Lücke adressiert das eigene Principal-Agent-Experiment (Kap. 6 und Workshop-Teil).
+
+---
+
+## Einordnung & nächste Schritte im Handbuch
+
+Dieses Kapitel liefert das theoretische und methodische Fundament für alle Empfehlungen dieses Handbuchs:
+
+- **→ Kap. 6 (Empirische Untersuchung):** Zeigt, wie sich die theoretischen Erwartungen in unseren eigenen VR-Workshops und Feldtests in Flensburg bewährt haben.
+- **→ Workshop / Spieltheoretisches Modell:** Vertieft die formalen Annahmen zu strategischer Verhandlung und Informationsasymmetrie (Hypothesen H1–H18).
+- **→ Kap. 3 & Kap. 4:** Übersetzt die Forschungsbefunde in konkrete Wirtschaftlichkeits- und Szenario-Entscheidungen für KMU.
+
+---
+
+## Zentrale wissenschaftliche Referenzwerke
+
+### Business & Information Systems Engineering: Virtual Reality — Wohlgenannt, Simons & Stieglitz (2020)
 
 | Eigenschaft | Wert |
 |---|---|
-| **Typ** | Systematischer Literaturreview (Forschungsprojekt) |
-| **Organisation** | Technische Universität Braunschweig |
-| **Branche** | VR-Forschung / Management |
-| **Region** | Deutschland |
-| **Link / Quelle** | Eckhardt et al. (2023), *Technological Forecasting and Social Change*, 186, 122146 (QUELLE: eckhardt2023) |
-| **Rolle von VR** | Metaebene: VR als Forschungsgegenstand; Bibliometrische Analyse von 2.847 Publikationen (2000–2022) |
-| **Relevanz für WB** | Lit. Querverweise (umfassendstes verfügbares Mapping der VR-Managementforschung), Ergebnis, Evaluation |
+| **Typ / Journal** | Grundlagen- und Forschungsagenda-Artikel · *Business & Information Systems Engineering (BISE)*, 62(5), 455–461 |
+| **Quelle** | Wohlgenannt, Simons & Stieglitz (2020), DOI: [10.1007/s12599-020-00658-9](https://doi.org/10.1007/s12599-020-00658-9) [@wohlgenannt2020virtual] |
+| **Relevanz für WB** | Wirtschaftsinformatik-Rahmen für VR im Unternehmen (Immersion, Präsenz, Interaktion, Anwendungsfelder) |
 
-**Beschreibung**: Eckhardt et al. analysieren per Bibliometrie die gesamte VR-Managementliteratur und identifizieren sechs Forschungscluster: VR-Akzeptanz, Training & Simulation, Marketing & Retail, Design & Prototyping, Gesundheit/Therapie und virtuelle Zusammenarbeit. Der Review identifiziert explizit Forschungslücken: KMU-spezifische VR-Adoption, langfristige ROI-Studien und die Kombination aus VR und KI sind untererforscht. Die Studie ist der aktuell umfassendste Überblick über das Feld und dient als primäres Navigationsinstrument für *lit. Querverweise* in diesem Framework.
-
-**Erkenntnisse**: Der Review liefert direkt verwertbare Hypothesensuggestionen für Kap. 06 (EU): KMU zeigen niedrigere VR-Adoptionsraten als Großunternehmen; Trainingswirksamkeit übersteigt Meeting-Anwendungen an empirischer Evidenz. Das eigene Projekt füllt eine der explizit genannten Lücken (KMU + VR-Meetings + Feldexperiment).
+**Kernaussage:** Der Beitrag systematisiert VR aus Sicht der Wirtschaftsinformatik und zeigt, dass der betriebliche Durchbruch weniger an der reinen Display-Hardware als an organisatorischer Integration, nutzerfreundlicher Gestaltung und belastbaren Geschäftsmodellen hängt. Gleichzeitig identifiziert er KMU-spezifische Adoptions- und Kollaborationsstudien als offenes Forschungsfeld.
 
 ---
 
-**User Acceptance of Information Technology: Toward a Unified View — Venkatesh et al. (2003)**
+### Systematic Review of Immersive VR in Education — Radianti et al. (2020)
 
 | Eigenschaft | Wert |
 |---|---|
-| **Typ** | Forschungsartikel (Grundlagenforschung) |
-| **Organisation** | University of Maryland, University of Minnesota |
-| **Branche** | Wirtschaftsinformatik / Technologieakzeptanz |
-| **Region** | USA |
-| **Link / Quelle** | Venkatesh et al. (2003), *MIS Quarterly*, 27(3), 425–478 (QUELLE: venkatesh2003) |
-| **Rolle von VR** | Kein direkter VR-Bezug — UTAUT ist ein allgemeines Technologieakzeptanzmodell, das auf VR übertragen wird |
-| **Relevanz für WB** | Hypothesen (UTAUT-Konstrukte als Hypothesenrahmen), Ergebnis (4 Kernkonstrukte mit > 70 % Varianzerklärung), Evaluation |
+| **Typ / Journal** | Systematisches Literaturreview · *Computers & Education*, 147, 103778 |
+| **Quelle** | Radianti et al. (2020), DOI: [10.1016/j.compedu.2019.103778](https://doi.org/10.1016/j.compedu.2019.103778) [@radianti2020systematic] |
+| **Relevanz für WB** | Systematisierung von Design-Elementen, Lernzielen und Evaluationsmethoden in VR-Studien |
 
-**Beschreibung**: UTAUT integriert acht frühere Technologieakzeptanzmodelle (TAM, TPB, TTF u. a.) in ein einheitliches Rahmenwerk. Vier Prädiktoren erklären zusammen 70 % der Varianz in der Nutzungsintention. Das Modell ist der meistzitierte Technologieakzeptanzansatz in der IS-Forschung. Im vorliegenden Experiment war eine vollständige UTAUT-Operationalisierung nicht durchführbar (Zeitdruck, n=15); es wurden stattdessen die Kurzinstrumente ATI-S, FMS und UEQ-S eingesetzt (→ Anhang/C_messinstrumente.md). Für VR-Anwendungen in KMU sind besonders *Effort Expectancy* (wahrgenommener Lernaufwand) und *Facilitating Conditions* (IT-Infrastruktur) kritische Konstrukte, da KMU oft weniger IT-Ressourcen haben als Großunternehmen (QUELLE: ghobakhloo2011).
-
-**Erkenntnisse**: UTAUT liefert theoretische Hypothesen für KMU-VR-Adoptionsstudien: Mitarbeiter mit höherer Performance Expectancy zeigen stärkere VR-Nutzungsintention; Facilitating Conditions moderieren den Effort-Expectancy-Effekt bei KMU-Mitarbeitern. Im eigenen Workshop sind diese Konstrukte nur indirekt messbar (ATI-S als Proxy für Effort Expectancy, UEQ-S-Nützlichkeitssubskala als Proxy für Performance Expectancy). Für eine vollständige Hypothesenprüfung wäre eine UTAUT-konforme Folgestudie erforderlich.
+**Kernaussage:** Die Analyse zeigt, dass ein erheblicher Teil früher VR-Studien stark technologiegetrieben war und pädagogische bzw. nutzerzentrierte Evaluationsstandards vernachlässigte. Die Autoren leiten klare Empfehlungen für den Einsatz validierter Usability- und Lernerfolgsmetriken ab — eine Leitlinie, der das vorliegende Projekt durch die Kombination aus ATI-S, FMS, UEQ-S, Verhaltensbeobachtung und Interviews folgt.
 
 ---
 
-**Past, Present, and Future of VR Research: Network and Cluster Analysis — Cipresso et al. (2018)**
+### User Acceptance of Information Technology (UTAUT) — Venkatesh et al. (2003)
 
 | Eigenschaft | Wert |
 |---|---|
-| **Typ** | Forschungsartikel (Systematischer Review) |
-| **Organisation** | IRCCS Istituto Auxologico Italiano, Mailand |
-| **Branche** | VR-Psychologie / Medizin |
-| **Region** | Italien |
-| **Link / Quelle** | Cipresso et al. (2018), *Frontiers in Psychology*, 9, 2086 (QUELLE: cipresso2018past) |
-| **Rolle von VR** | Metaebene: VR als Forschungsfeld; Netzwerkanalyse von 28.659 Publikationen (1993–2018) |
-| **Relevanz für WB** | Lit. Querverweise (historische und thematische Entwicklung des Feldes), Ergebnis |
+| **Typ / Journal** | Grundlagenartikel · *MIS Quarterly*, 27(3), 425–478 |
+| **Quelle** | Venkatesh et al. (2003), DOI: [10.2307/30036540](https://doi.org/10.2307/30036540) [@venkatesh2003] |
+| **Relevanz für WB** | Meistzitierter theoretischer Referenzrahmen zur Erklärung von Technologieakzeptanz im Unternehmenskontext |
 
-**Beschreibung**: Cipresso et al. analysieren die VR-Forschungsliteratur als Netzwerk aus Co-Autoren, Co-Zitierungen und Schlagworten. Das Ergebnis: VR-Forschung entwickelt sich von einer Engineering-dominierten Disziplin (Hardware, Grafik) hin zu einer anwendungsorientierten Disziplin mit Schwerpunkten in Therapie, Training, Education und — seit 2015 — Collaboration und Enterprise. Der Befund bestätigt, dass der vorliegende Forschungsansatz (VR + KMU + Meetings) im Zeitfenster des aktuellen Paradigmenwechsels liegt.
+**Kernaussage:** UTAUT vereint acht Adoptionsmodelle und erklärt rund 70 % der Varianz in der Nutzungsintention. Für KMU sind insbesondere *Effort Expectancy* (wahrgenommener Lernaufwand) und *Facilitating Conditions* (IT-Support und Infrastruktur) kritische Engpässe [@ghobakhloo2011].
 
-**Erkenntnisse**: Das Paradigmenwechsel-Befund stützt die Forschungsrelevanz des Projekts und kann als Einstiegsargument im Vorwort oder in der Einführung genutzt werden. Zudem zeigt die Netzwerkanalyse, dass interdisziplinäre Studien (Psychologie + Wirtschaft + Informatik) — wie das vorliegende Projekt — die höchste Zitierrate erzielen.
+---
+
+### Network and Cluster Analysis of VR Research — Cipresso et al. (2018)
+
+| Eigenschaft | Wert |
+|---|---|
+| **Typ / Journal** | Bibliometrische Netzwerkanalyse (28.659 Publikationen, 1993–2018) · *Frontiers in Psychology*, 9, 2086 |
+| **Quelle** | Cipresso et al. (2018), DOI: [10.3389/fpsyg.2018.02086](https://doi.org/10.3389/fpsyg.2018.02086) [@cipresso2018past] |
+| **Relevanz für WB** | Historische und thematische Kartierung des gesamten VR-Forschungsfeldes |
+
+**Kernaussage:** Die Netzwerkanalyse belegt den Paradigmenwechsel der VR-Forschung von einer rein ingenieurwissenschaftlichen Hardware-Disziplin hin zu anwendungsorientierter Forschung in Training, Therapie, Kollaboration und Unternehmenspraxis — und bestätigt die Relevanz interdisziplinärer Projekte an der Schnittstelle von Wirtschaft, Psychologie und Informatik.

@@ -1,14 +1,45 @@
 project:
   type: book
+  output-dir: _book
 
 book:
   title: "VR im Mittelstand: Investieren oder abwarten?"
   subtitle: "Eine praxisorientierte Entscheidungshilfe für mittelständische Unternehmen"
-  author: "Prof. Dr. Till Albert"
-  date: "2026"
+  author:
+    - "Prof. Dr. Till Albert"
+    - "Robin Grebe"
+    - "Phillip Jatzke"
+  date: "2026-12-21"
+  date-format: "MMMM YYYY"
   language: de
+  site-url: "https://www.tillalbert.de/vr-handbuch/"
+  cover-image: assets/cover/cover.jpg
+  cover-image-alt: "Buchcover: VR im Mittelstand – Investieren oder abwarten? von Prof. Dr. Till Albert, Robin Grebe und Phillip Jatzke"
+  sharing: [linkedin]
+  page-footer:
+    left: "Flensburger Hefte zu Unternehmertum und Mittelstand (ISSN 2196-3347) · Albert, Grebe & Jatzke · CC BY-SA 4.0"
+    center: "Gefördert durch das Land Schleswig-Holstein (FKZ III 504-15449/2023)"
+    right:
+      - text: "www.TillAlbert.de"
+        href: https://www.tillalbert.de
+  sidebar:
+    title: "VR im Mittelstand"
+    style: docked
+    search: true
+    collapse-level: 1
+    tools:
+      - icon: file-earmark-pdf
+        text: "Voll-PDF herunterladen"
+        href: VR-im-Mittelstand-Handbuch.pdf
+      - icon: file-earmark-text
+        text: "Executive Summary (2 S.)"
+        href: VR-im-Mittelstand-Executive-Summary.pdf
+      - icon: globe
+        text: "www.TillAlbert.de"
+        href: https://www.tillalbert.de
   chapters:
     - index.md
+    - 00_executive_summary.md
     - 01_einfuehrung.md
     - 02_framework.md
     - 03_betriebswirtschaftlicher_nutzen.md
@@ -19,26 +50,31 @@ book:
     - 08_technische_implementation.md
     - 09_trends.md
     - 10_implementierungsleitfaden.md
-    - part: "Workshop"
+    - part: "Empirischer Workshop & Modell"
       chapters:
         - Workshop/workshop_szenario.md
         - Workshop/spieltheorie.md
-    - part: "Anhang"
+    - part: "Praxis-Anhänge"
       chapters:
         - Anhang/A_glossar.md
         - Anhang/B_checklisten.md
-        - Anhang/C_utaut_fragebogen.md
+        - Anhang/C_messinstrumente.md
         - Anhang/D_ressourcen.md
+    - references.md
 
-bibliography: ../literatur.bib
+bibliography: literatur.bib
+lang: de
 
 format:
-  typst:
-    toc: true
-    number-sections: true
-    lang: de
   html:
-    theme: cosmo
+    theme:
+      - cosmo
+      - theme/custom.scss
     toc: true
+    toc-depth: 3
+    toc-title: "Auf dieser Seite"
     number-sections: true
     html-math-method: mathjax
+    smooth-scroll: true
+    link-external-newwindow: true
+    fig-responsive: true

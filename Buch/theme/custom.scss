@@ -1,0 +1,149 @@
+/*-- scss:defaults --*/
+$primary: #102A43;
+$secondary: #0F766E;
+$link-color: #0F766E;
+$body-color: #1F2933;
+$headings-color: #102A43;
+$body-bg: #FFFFFF;
+$sidebar-bg: #F4F7FA;
+$border-color: #D9E2EC;
+
+$font-family-sans-serif: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+$headings-font-weight: 700;
+$line-height-base: 1.68;
+
+/*-- scss:rules --*/
+body {
+  font-feature-settings: "kern" 1, "liga" 1;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1.title {
+  color: #102A43;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  border-bottom: 3px solid #0F766E;
+  padding-bottom: 0.45rem;
+  margin-bottom: 1.4rem;
+}
+
+h2 {
+  color: #102A43;
+  margin-top: 2.2rem;
+  padding-bottom: 0.25rem;
+  border-bottom: 1px solid #D9E2EC;
+}
+
+h3 {
+  color: #243B53;
+  margin-top: 1.6rem;
+}
+
+/* Cover image card on index */
+.cover-img {
+  float: right;
+  margin: 0 0 1.5rem 2rem;
+  border-radius: 6px;
+  box-shadow: 0 14px 32px rgba(16, 42, 67, 0.22);
+  border: 1px solid #D9E2EC;
+}
+
+@media (max-width: 768px) {
+  .cover-img {
+    float: none;
+    display: block;
+    margin: 0 auto 1.5rem auto;
+  }
+}
+
+/* Editorial tables */
+table {
+  font-size: 0.92rem;
+  border-collapse: collapse;
+  margin: 1.4rem 0;
+  width: 100%;
+}
+
+table thead th {
+  background-color: #102A43 !important;
+  color: #FFFFFF !important;
+  font-weight: 600;
+  padding: 0.65rem 0.8rem;
+  border-bottom: 2px solid #0F766E !important;
+}
+
+table tbody tr:nth-child(even) {
+  background-color: #F8FAFC;
+}
+
+table tbody td {
+  padding: 0.55rem 0.8rem;
+  border-bottom: 1px solid #E2E8F0;
+  vertical-align: top;
+}
+
+/* Figures & captions */
+figure.figure {
+  background: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  border-radius: 8px;
+  padding: 0.85rem;
+  margin: 1.6rem 0;
+  box-shadow: 0 2px 10px rgba(16, 42, 67, 0.05);
+}
+
+figure.figure figcaption {
+  font-size: 0.86rem;
+  color: #486581;
+  margin-top: 0.65rem;
+  line-height: 1.45;
+}
+
+/* Callout refinements */
+.callout {
+  border-radius: 6px !important;
+  margin: 1.4rem 0 !important;
+}
+
+.callout-tip {
+  border-left-color: #0F766E !important;
+}
+
+.callout-note {
+  border-left-color: #102A43 !important;
+}
+
+.callout-warning {
+  border-left-color: #B45309 !important;
+}
+
+.callout-important {
+  border-left-color: #B91C1C !important;
+}
+
+/* Sidebar polish */
+.sidebar-title {
+  font-weight: 800;
+  color: #102A43 !important;
+}
+
+.sidebar nav[role="doc-toc"] ul > li > a.active {
+  border-left: 2px solid #0F766E;
+  color: #0F766E !important;
+  font-weight: 600;
+}
+
+.nav-footer {
+  border-top: 1px solid #D9E2EC;
+  background-color: #F4F7FA;
+  color: #486581;
+  font-size: 0.84rem;
+}
+
+/* References hanging indent */
+#refs .csl-entry {
+  margin-bottom: 0.65rem;
+  padding-left: 1.8rem;
+  text-indent: -1.8rem;
+  font-size: 0.92rem;
+}

@@ -1,0 +1,1067 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="de" xml:lang="de"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.6.39">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>10&nbsp; Technische Implementation – VR im Mittelstand: Investieren oder abwarten?</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+  margin-bottom: 0em;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./09_trends.html" rel="next">
+<link href="./07_person_individuum.html" rel="prev">
+<script src="site_libs/quarto-html/quarto.js"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-e26003cea8cd680ca0c55a263523d882.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-2aa49a8086692ce0d140245c8d262e64.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "Keine Treffer",
+    "search-matching-documents-text": "Treffer",
+    "search-copy-link-title": "Link in die Suche kopieren",
+    "search-hide-matches-text": "Zusätzliche Treffer verbergen",
+    "search-more-match-text": "weitere Treffer in diesem Dokument",
+    "search-more-matches-text": "weitere Treffer in diesem Dokument",
+    "search-clear-button-title": "Zurücksetzen",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Abbrechen",
+    "search-submit-button-title": "Abschicken",
+    "search-label": "Suchen"
+  }
+}</script>
+<style>html{ scroll-behavior: smooth; }</style>
+
+
+</head>
+
+<body class="nav-sidebar docked">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Seitenleiste umschalten" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./08_technische_implementation.html"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Technische Implementation</span></a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Seitenleiste umschalten" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Suchen" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">VR im Mittelstand</a> 
+        <div class="sidebar-tools-main tools-wide">
+    <a href="./VR-im-Mittelstand-Handbuch.pdf" title="Voll-PDF herunterladen" class="quarto-navigation-tool px-1" aria-label="Voll-PDF herunterladen"><i class="bi bi-file-earmark-pdf"></i></a>
+    <a href="./VR-im-Mittelstand-Executive-Summary.pdf" title="Executive Summary (2 S.)" class="quarto-navigation-tool px-1" aria-label="Executive Summary (2 S.)"><i class="bi bi-file-earmark-text"></i></a>
+    <a href="https://www.tillalbert.de" title="www.TillAlbert.de" class="quarto-navigation-tool px-1" aria-label="www.TillAlbert.de"><i class="bi bi-globe"></i></a>
+    <a href="https://www.linkedin.com/sharing/share-offsite/?url=|url|" title="LinkedIn" class="quarto-navigation-tool px-1" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+</div>
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Suchen"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Vorwort</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./00_executive_summary.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Executive Summary: Investieren oder abwarten?</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./01_einfuehrung.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Einführung</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./02_framework.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Das Forschungsframework</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./03_betriebswirtschaftlicher_nutzen.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Betriebswirtschaftlicher Nutzen</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./04_anwendungsszenarien.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">VR-Anwendungsszenarien</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./05_wissenschaftliche_basis.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Wissenschaftliche Basis</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./06_empirische_untersuchung.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Empirische Untersuchung</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./07_person_individuum.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Person und Individuum</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./08_technische_implementation.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Technische Implementation</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./09_trends.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Trends und Zukunft</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./10_implementierungsleitfaden.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Implementierungsleitfaden</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="false">
+ <span class="menu-text">Empirischer Workshop &amp; Modell</span></a>
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="false" aria-label="Abschnitt umschalten">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Workshop/workshop_szenario.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Workshop-Szenario und Durchführung</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Workshop/spieltheorie.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">Spieltheoretisches Modell</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="false">
+ <span class="menu-text">Praxis-Anhänge</span></a>
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="false" aria-label="Abschnitt umschalten">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Anhang/A_glossar.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">15</span>&nbsp; <span class="chapter-title">Glossar</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Anhang/B_checklisten.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">16</span>&nbsp; <span class="chapter-title">Branchenspezifische Checklisten</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Anhang/C_messinstrumente.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">17</span>&nbsp; <span class="chapter-title">Messinstrumente des Workshops</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Anhang/D_ressourcen.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">18</span>&nbsp; <span class="chapter-title">Weiterführende Ressourcen &amp; Förderstellen</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./references.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">Literaturverzeichnis</span></span></a>
+  </div>
+</li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Auf dieser Seite</h2>
+   
+  <ul>
+  <li><a href="#einleitung" id="toc-einleitung" class="nav-link active" data-scroll-target="#einleitung"><span class="header-section-number">10.1</span> Einleitung</a></li>
+  <li><a href="#grundlegende-komponenten-moderner-vr-systeme" id="toc-grundlegende-komponenten-moderner-vr-systeme" class="nav-link" data-scroll-target="#grundlegende-komponenten-moderner-vr-systeme"><span class="header-section-number">10.2</span> Grundlegende Komponenten moderner VR-Systeme</a>
+  <ul class="collapse">
+  <li><a href="#hardware-kategorien-im-vergleich" id="toc-hardware-kategorien-im-vergleich" class="nav-link" data-scroll-target="#hardware-kategorien-im-vergleich"><span class="header-section-number">10.2.1</span> Hardware-Kategorien im Vergleich</a></li>
+  <li><a href="#zentrale-technische-kennzahlen-für-kmu" id="toc-zentrale-technische-kennzahlen-für-kmu" class="nav-link" data-scroll-target="#zentrale-technische-kennzahlen-für-kmu"><span class="header-section-number">10.2.2</span> Zentrale technische Kennzahlen für KMU</a></li>
+  <li><a href="#software-ökosystem-standards-und-3d-pipelines" id="toc-software-ökosystem-standards-und-3d-pipelines" class="nav-link" data-scroll-target="#software-ökosystem-standards-und-3d-pipelines"><span class="header-section-number">10.2.3</span> Software-Ökosystem, Standards und 3D-Pipelines</a></li>
+  <li><a href="#netzwerk-daten-und-hybrides-deployment" id="toc-netzwerk-daten-und-hybrides-deployment" class="nav-link" data-scroll-target="#netzwerk-daten-und-hybrides-deployment"><span class="header-section-number">10.2.4</span> Netzwerk, Daten und hybrides Deployment</a></li>
+  </ul></li>
+  <li><a href="#datenschutz-dsgvo-und-plattformwahl-im-mittelstand" id="toc-datenschutz-dsgvo-und-plattformwahl-im-mittelstand" class="nav-link" data-scroll-target="#datenschutz-dsgvo-und-plattformwahl-im-mittelstand"><span class="header-section-number">10.3</span> Datenschutz, DSGVO und Plattformwahl im Mittelstand</a>
+  <ul class="collapse">
+  <li><a href="#warum-vr-headsets-datenschutzrechtlich-besonders-sensibel-sind" id="toc-warum-vr-headsets-datenschutzrechtlich-besonders-sensibel-sind" class="nav-link" data-scroll-target="#warum-vr-headsets-datenschutzrechtlich-besonders-sensibel-sind"><span class="header-section-number">10.3.1</span> Warum VR-Headsets datenschutzrechtlich besonders sensibel sind</a></li>
+  <li><a href="#kritische-dsgvo-einordnung-meta-quest-im-unternehmenseinsatz" id="toc-kritische-dsgvo-einordnung-meta-quest-im-unternehmenseinsatz" class="nav-link" data-scroll-target="#kritische-dsgvo-einordnung-meta-quest-im-unternehmenseinsatz"><span class="header-section-number">10.3.2</span> Kritische DSGVO-Einordnung: Meta Quest im Unternehmenseinsatz</a></li>
+  <li><a href="#berufsgeheimnisschutz-kein-vr-verbot-sondern-eine-plattformfrage" id="toc-berufsgeheimnisschutz-kein-vr-verbot-sondern-eine-plattformfrage" class="nav-link" data-scroll-target="#berufsgeheimnisschutz-kein-vr-verbot-sondern-eine-plattformfrage"><span class="header-section-number">10.3.3</span> Berufsgeheimnisschutz: Kein VR-Verbot — sondern eine Plattformfrage</a></li>
+  <li><a href="#dsgvo-konforme-alternativen-und-hardware-entscheidungsbaum" id="toc-dsgvo-konforme-alternativen-und-hardware-entscheidungsbaum" class="nav-link" data-scroll-target="#dsgvo-konforme-alternativen-und-hardware-entscheidungsbaum"><span class="header-section-number">10.3.4</span> DSGVO-konforme Alternativen und Hardware-Entscheidungsbaum</a></li>
+  <li><a href="#regionale-anlaufstelle-uld-schleswig-holstein" id="toc-regionale-anlaufstelle-uld-schleswig-holstein" class="nav-link" data-scroll-target="#regionale-anlaufstelle-uld-schleswig-holstein"><span class="header-section-number">10.3.5</span> Regionale Anlaufstelle: ULD Schleswig-Holstein</a></li>
+  </ul></li>
+  <li><a href="#sicherheitsmaßnahmen-hygiene-konzept-für-den-alltag" id="toc-sicherheitsmaßnahmen-hygiene-konzept-für-den-alltag" class="nav-link" data-scroll-target="#sicherheitsmaßnahmen-hygiene-konzept-für-den-alltag"><span class="header-section-number">10.4</span> Sicherheitsmaßnahmen &amp; Hygiene-Konzept für den Alltag</a>
+  <ul class="collapse">
+  <li><a href="#technische-it-sicherheit-minimum-standard-für-kmu" id="toc-technische-it-sicherheit-minimum-standard-für-kmu" class="nav-link" data-scroll-target="#technische-it-sicherheit-minimum-standard-für-kmu"><span class="header-section-number">10.4.1</span> Technische IT-Sicherheit (Minimum-Standard für KMU)</a></li>
+  <li><a href="#praxis-check-hygiene-headset-sharing-im-betrieb" id="toc-praxis-check-hygiene-headset-sharing-im-betrieb" class="nav-link" data-scroll-target="#praxis-check-hygiene-headset-sharing-im-betrieb"><span class="header-section-number">10.4.2</span> Praxis-Check: Hygiene &amp; Headset-Sharing im Betrieb</a></li>
+  </ul></li>
+  <li><a href="#einordnung-nächste-schritte-im-handbuch" id="toc-einordnung-nächste-schritte-im-handbuch" class="nav-link" data-scroll-target="#einordnung-nächste-schritte-im-handbuch"><span class="header-section-number">10.5</span> Einordnung &amp; nächste Schritte im Handbuch</a></li>
+  <li><a href="#technische-referenzbeispiele" id="toc-technische-referenzbeispiele" class="nav-link" data-scroll-target="#technische-referenzbeispiele"><span class="header-section-number">10.6</span> Technische Referenzbeispiele</a>
+  <ul class="collapse">
+  <li><a href="#unity-openxr-meta-xr-sdk-architektur-der-eigenen-forschungsplattform" id="toc-unity-openxr-meta-xr-sdk-architektur-der-eigenen-forschungsplattform" class="nav-link" data-scroll-target="#unity-openxr-meta-xr-sdk-architektur-der-eigenen-forschungsplattform"><span class="header-section-number">10.6.1</span> Unity + OpenXR / Meta XR SDK — Architektur der eigenen Forschungsplattform</a></li>
+  <li><a href="#immersive-analytics-sichere-datenvisualisierung-chandler-et-al.-2015" id="toc-immersive-analytics-sichere-datenvisualisierung-chandler-et-al.-2015" class="nav-link" data-scroll-target="#immersive-analytics-sichere-datenvisualisierung-chandler-et-al.-2015"><span class="header-section-number">10.6.2</span> Immersive Analytics &amp; sichere Datenvisualisierung — Chandler et al.&nbsp;(2015)</a></li>
+  </ul></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Technische Implementation</span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<section id="einleitung" class="level2" data-number="10.1">
+<h2 data-number="10.1" class="anchored" data-anchor-id="einleitung"><span class="header-section-number">10.1</span> Einleitung</h2>
+<p>Die technische Umsetzung von Virtual Reality (VR) im Mittelstand entscheidet über zwei kritische Erfolgsfaktoren: <strong>Nutzbarkeit im Alltag</strong> (Bildqualität, Latenz, Einrichtungsaufwand) und <strong>Rechtssicherheit</strong> (Datenschutz, Betriebs- und Berufsgeheimnisse). Während Hardware und Software in den letzten Jahren deutlich reifer und erschwinglicher geworden sind <span class="citation" data-cites="wohlgenannt2020virtual slater2016enhancing">(<a href="references.html#ref-wohlgenannt2020virtual" role="doc-biblioref">Wohlgenannt, Simons, und Stieglitz 2020</a>; <a href="references.html#ref-slater2016enhancing" role="doc-biblioref">Slater und Sanchez-Vives 2016</a>)</span>, bleibt die Wahl des richtigen Ökosystems für KMU ohne große IT-Abteilung eine anspruchsvolle Weichenstellung.</p>
+<hr>
+</section>
+<section id="grundlegende-komponenten-moderner-vr-systeme" class="level2" data-number="10.2">
+<h2 data-number="10.2" class="anchored" data-anchor-id="grundlegende-komponenten-moderner-vr-systeme"><span class="header-section-number">10.2</span> Grundlegende Komponenten moderner VR-Systeme</h2>
+<section id="hardware-kategorien-im-vergleich" class="level3" data-number="10.2.1">
+<h3 data-number="10.2.1" class="anchored" data-anchor-id="hardware-kategorien-im-vergleich"><span class="header-section-number">10.2.1</span> Hardware-Kategorien im Vergleich</h3>
+<ol type="1">
+<li><strong>Standalone-VR-/MR-Headsets (autark, ohne PC):</strong> Recheneinheit, Akku, Kameras und Displays sind vollständig im Gerät integriert (z. B. <em>Meta Quest 3/3S</em>, <em>HTC Vive Focus Vision</em>, <em>Pico 4 Enterprise</em>). Geringer Aufbauaufwand, hohe Mobilität und Farb-Passthrough für Mixed Reality.</li>
+<li><strong>PC-gebundene VR-Systeme (PCVR):</strong> Das Headset wird per Kabel oder dediziertem Wi-Fi-6E-Link an eine leistungsstarke Workstation angebunden (z. B. <em>Varjo XR-4</em>, <em>HTC Vive Pro 2</em>, <em>HTC Vive Focus Vision im DisplayPort-Modus</em>). Höchste Grafik- und Textschärfe für CAD-Modelle sowie <strong>vollständige lokale Datenhaltung ohne Cloud-Zwang</strong>.</li>
+<li><strong>High-End Spatial Computing:</strong> Systeme wie <em>Apple Vision Pro</em> kombinieren ultrahochauflösende Micro-OLED-Displays mit präzisem Eye- und Hand-Tracking, liegen preislich (~3.500 €+) jedoch noch im Spezial- und Premiumsegment (vgl. Kap. 9).</li>
+</ol>
+<p><em>Hinweis zur Marktentwicklung:</em> Frühere Smartphone-Halterungen (z. B. Google Cardboard) sowie Windows Mixed Reality (WMR) sind heute abgekündigt und für Unternehmenseinsätze nicht mehr relevant.</p>
+</section>
+<section id="zentrale-technische-kennzahlen-für-kmu" class="level3" data-number="10.2.2">
+<h3 data-number="10.2.2" class="anchored" data-anchor-id="zentrale-technische-kennzahlen-für-kmu"><span class="header-section-number">10.2.2</span> Zentrale technische Kennzahlen für KMU</h3>
+<ul>
+<li><strong>Display &amp; Schärfe:</strong> Mindestens ~2.000 × 2.000 Pixel pro Auge (z. B. Pancake-Optik mit LCD oder Micro-OLED) sind heute erforderlich, damit Texte, Kennzahlen und CAD-Details ermüdungsfrei lesbar sind.</li>
+<li><strong>Bildwiederholrate &amp; Latenz:</strong> Mindestens <strong>90 Hz</strong> und eine Motion-to-Photon-Latenz <strong>unter 20 ms</strong> sind entscheidend zur Vermeidung von Motion Sickness <span class="citation" data-cites="slater2016enhancing">(<a href="references.html#ref-slater2016enhancing" role="doc-biblioref">Slater und Sanchez-Vives 2016</a>)</span>.</li>
+<li><strong>Tracking:</strong> <strong>Inside-Out-Tracking</strong> (integrierte Kameras im Headset) ist im KMU-Alltag Standard, da keine externen Basisstationen montiert werden müssen. <strong>Outside-In-Tracking</strong> (externe Sensoren) lohnt sich nur für stationäre Speziallabore mit höchsten Präzisionsanforderungen.</li>
+<li><strong>Interaktion:</strong> Handcontroller liefern präzises haptisches Feedback; <strong>Handtracking</strong> gewinnt an Reife und ist besonders hilfreich für Einmalnutzer oder wenn Schutzkleidung/Handschuhe getragen werden; <strong>Eye-Tracking</strong> ermöglicht <em>Foveated Rendering</em> (Rechenleistung wird auf den Blickpunkt konzentriert), ist aber zugleich hochgradig datenschutzsensibel.</li>
+</ul>
+</section>
+<section id="software-ökosystem-standards-und-3d-pipelines" class="level3" data-number="10.2.3">
+<h3 data-number="10.2.3" class="anchored" data-anchor-id="software-ökosystem-standards-und-3d-pipelines"><span class="header-section-number">10.2.3</span> Software-Ökosystem, Standards und 3D-Pipelines</h3>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Ebene</th>
+<th>Etablierte Lösungen (Stand 2026)</th>
+<th>Empfehlung für KMU</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Echtzeit-Engines</strong></td>
+<td><strong>Unity</strong> (breites Enterprise-/XR-Ökosystem, auch Basis unseres Workshops), <strong>Unreal Engine</strong> (höchster Fotorealismus)</td>
+<td>Nur bei Eigenentwicklung oder über spezialisierte Dienstleister</td>
+</tr>
+<tr class="even">
+<td><strong>Offene Standards</strong></td>
+<td><strong>OpenXR</strong> (herstellerübergreifende XR-API), <strong>WebXR</strong> (browserbasiert ohne App-Installation), <strong>glTF 2.0</strong> (offenes 3D-Austauschformat)</td>
+<td><strong>Zwingend bevorzugen</strong>, um Hersteller-Lock-in zu vermeiden</td>
+</tr>
+<tr class="odd">
+<td><strong>CAD / BIM → VR</strong></td>
+<td><strong>Enscape, Twinmotion, Hololight, Unity Reflect / V-Ray 7</strong></td>
+<td>Für Architektur und Maschinenbau deutlich wirtschaftlicher als Eigenbau</td>
+</tr>
+<tr class="even">
+<td><strong>3D-Modellierung &amp; Realitätserfassung</strong></td>
+<td><strong>Blender</strong> (Open Source), <strong>360°-Fotografie</strong>, <strong>Photogrammetrie</strong>, <strong>3D Gaussian Splatting (3DGS)</strong></td>
+<td>360° &amp; 3DGS als niedrigschwellige Alternative zu fehleranfälligem Smartphone-LiDAR (Kap. 6)</td>
+</tr>
+<tr class="odd">
+<td><strong>Gerätemanagement (MDM)</strong></td>
+<td>Enterprise-MDM-Lösungen (z. B. ArborXR, ManageXR, HTC VIVE Business+)</td>
+<td>Ab ca. 5 Headsets empfehlenswert für Kiosk-Modus, Updates und App-Verteilung</td>
+</tr>
+</tbody>
+</table>
+<p><em>Hinweis zu abgekündigten Diensten (Stand Ende 2026):</em> Ältere Leitfäden empfehlen häufig <em>Amazon Sumerian</em>, den gehosteten Dienst <em>Mozilla Hubs</em>, <strong>Meta Horizon Workrooms</strong> (zum 16. Februar 2026 dauerhaft abgeschaltet) oder das eigenständige <strong>Microsoft Mesh</strong> (zum 1. Dezember 2025 eingestellt; Teams Immersive Events abgekündigt für April 2027). KMU sollten sich nicht an proprietäre Einzel-Apps binden, sondern auf <strong>OpenXR-kompatible</strong> Lösungen, <strong>europäische B2B-Anbieter</strong> oder <strong>selbst gehostetes WebXR</strong> setzen.</p>
+</section>
+<section id="netzwerk-daten-und-hybrides-deployment" class="level3" data-number="10.2.4">
+<h3 data-number="10.2.4" class="anchored" data-anchor-id="netzwerk-daten-und-hybrides-deployment"><span class="header-section-number">10.2.4</span> Netzwerk, Daten und hybrides Deployment</h3>
+<ul>
+<li><strong>WLAN / Netzwerk:</strong> Für Multi-User-VR-Meetings genügen moderate Bandbreiten (10–30 Mbps stabil), entscheidend sind jedoch geringe <strong>Latenz (&lt; 20–50 ms)</strong> und minimaler Jitter. Für drahtloses PCVR-Streaming (z. B. CAD-Streaming) empfiehlt sich ein dedizierter <strong>Wi-Fi-6/6E-Access-Point</strong> im selben Raum.</li>
+<li><strong>Offline-Fähigkeit:</strong> In Werkhallen, auf Baustellen, Offshore oder in ländlichen Betrieben ohne verlässliches WLAN sind <strong>Standalone-Headsets mit vollständig lokal gespeicherten Inhalten</strong> klar im Vorteil.</li>
+<li><strong>3D-Optimierung:</strong> Konstruktionsdaten (CAD) müssen vor der VR-Darstellung über Tessellierung, Mesh-Kompression (z. B. Draco) und Level-of-Detail-Stufen (LOD) optimiert werden, sofern kein dediziertes Streaming (z. B. Hololight) eingesetzt wird.</li>
+</ul>
+<div id="fig-vr-architektur-kmu" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Systemarchitektur-Skizze für KMU-VR-Setups im segmentierten Firmennetz">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-vr-architektur-kmu-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="assets/charts/vr_systemarchitektur_kmu.svg" class="img-fluid figure-img" alt="Systemarchitektur-Skizze für KMU-VR-Setups im segmentierten Firmennetz">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-vr-architektur-kmu-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Abbildung&nbsp;10.1: Prinzip-Skizze: Drei typische KMU-Systemarchitekturen im geschützten Firmennetz — Standalone (VLAN), lokales PCVR ohne Cloud und selbst gehostetes WebXR
+</figcaption>
+</figure>
+</div>
+<hr>
+</section>
+</section>
+<section id="datenschutz-dsgvo-und-plattformwahl-im-mittelstand" class="level2" data-number="10.3">
+<h2 data-number="10.3" class="anchored" data-anchor-id="datenschutz-dsgvo-und-plattformwahl-im-mittelstand"><span class="header-section-number">10.3</span> Datenschutz, DSGVO und Plattformwahl im Mittelstand</h2>
+<p>Für deutsche KMU — und insbesondere für Betriebe mit Kunden-, Patienten-, Mandanten- oder sensiblen Konstruktionsdaten — ist <strong>Datenschutz kein juristisches Randthema, sondern das entscheidende Hardware-Auswahlkriterium</strong>.</p>
+<section id="warum-vr-headsets-datenschutzrechtlich-besonders-sensibel-sind" class="level3" data-number="10.3.1">
+<h3 data-number="10.3.1" class="anchored" data-anchor-id="warum-vr-headsets-datenschutzrechtlich-besonders-sensibel-sind"><span class="header-section-number">10.3.1</span> Warum VR-Headsets datenschutzrechtlich besonders sensibel sind</h3>
+<p>Moderne Headsets erfassen weit mehr als reine Nutzungsdaten:</p>
+<ol type="1">
+<li><strong>Biometrische und verhaltensbiometrische Daten (Art. 9 DSGVO):</strong> Kopf-, Hand- und Körperbewegungen, Stimmprofile sowie (bei entsprechenden Geräten) Blickverläufe und Pupillenreaktionen erlauben eine eindeutige Identifikation von Personen und Rückschlüsse auf Emotionen, Aufmerksamkeit oder gesundheitliche Merkmale.</li>
+<li><strong>Räumliche Umgebungsdaten (Passthrough &amp; Room-Mapping):</strong> Kameras vermessen kontinuierlich die reale Büro-, Produktions- oder Behandlungsumgebung — inklusive Whiteboards, Dokumenten, Prototypen oder anwesenden Dritten.</li>
+<li><strong>Verhaltens- und Interaktionsprofile:</strong> In virtuellen Meetings oder Messeständen lassen sich Aufenthaltsdauer, Blickfokus und soziale Interaktionen feingranular erfassen.</li>
+</ol>
+</section>
+<section id="kritische-dsgvo-einordnung-meta-quest-im-unternehmenseinsatz" class="level3" data-number="10.3.2">
+<h3 data-number="10.3.2" class="anchored" data-anchor-id="kritische-dsgvo-einordnung-meta-quest-im-unternehmenseinsatz"><span class="header-section-number">10.3.2</span> Kritische DSGVO-Einordnung: Meta Quest im Unternehmenseinsatz</h3>
+<p>Headsets wie <strong>Meta Quest 3 / 3S</strong> bieten zwar das derzeit günstigste Preis-Leistungs-Verhältnis auf dem Markt (~350–550 €), bringen jedoch gravierende datenschutzrechtliche Risiken für den geschäftlichen Einsatz in Europa mit sich:</p>
+<ul>
+<li><strong>US-Jurisdiktion und CLOUD Act:</strong> Meta Platforms Inc.&nbsp;ist ein US-Unternehmen; behördliche Zugriffsrechte nach US-Recht stehen im Spannungsfeld zu den europäischen Anforderungen (u. a. nach der <em>Schrems-II</em>-Rechtsprechung und den engen Bedingungen des EU-US Data Privacy Framework).</li>
+<li><strong>Datenverwertungs-Geschäftsmodell:</strong> Das Plattform-Ökosystem ist auf Telemetrie, Kontobindung und Nutzungsauswertung ausgelegt. Auch im regulären Consumer-Einsatz und bei Gastnutzung fließen Geräte- und Telemetriedaten an Meta-Server; eine vollständige, technisch garantierte On-Premise-Abschottung existiert im Consumer-Modus nicht.</li>
+<li><strong>Kunden- und Mitarbeiterkonten:</strong> Ein Zwang zu persönlichen Drittanbieter-Accounts ist für Kunden (z. B. Bauherren, Messebesucher) unzumutbar und für Beschäftigte arbeits- und datenschutzrechtlich hochproblematisch.</li>
+</ul>
+<div class="callout callout-style-default callout-warning callout-titled" title="Klare Empfehlung zu Meta Quest">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Klare Empfehlung zu Meta Quest
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Für <strong>vertrauliche Geschäftsgespräche, personenbezogene Kunden-/Patientendaten, schutzbedürftige Konstruktionsdaten (CAD) sowie regulierte Berufsgruppen</strong> ist Meta Quest als Consumer-Plattform <strong>datenschutzrechtlich nicht empfehlenswert</strong>. In Forschung, unverfänglichen Demo-Settings oder vollständig anonymisierten Tests (wie unserem Hochschul-Workshop mit fiktiven Szenariodaten) ist ein begrenzter Einsatz vertretbar — für den sensiblen Produktivbetrieb in KMU sollten datenschutzkonforme Alternativen gewählt werden.</p>
+</div>
+</div>
+</section>
+<section id="berufsgeheimnisschutz-kein-vr-verbot-sondern-eine-plattformfrage" class="level3" data-number="10.3.3">
+<h3 data-number="10.3.3" class="anchored" data-anchor-id="berufsgeheimnisschutz-kein-vr-verbot-sondern-eine-plattformfrage"><span class="header-section-number">10.3.3</span> Berufsgeheimnisschutz: Kein VR-Verbot — sondern eine Plattformfrage</h3>
+<p>Für regulierte Berufsgruppen gelten strenge, teils strafbewehrte Verschwiegenheitspflichten:</p>
+<ul>
+<li><strong>Rechtsanwälte</strong> (§ 43a BRAO i. V. m. § 203 StGB),</li>
+<li><strong>Ärzte, Zahnärzte und Pflegeeinrichtungen</strong> (§ 203 StGB; zusätzlich Medizinprodukteverordnung MDR bei therapeutischer Zweckbestimmung),</li>
+<li><strong>Steuerberater und Wirtschaftsprüfer</strong> (§ 57 Abs. 1 StBerG, § 30 AO).</li>
+</ul>
+<p><strong>Wichtige Einordnung:</strong> VR als Technologiekategorie schafft hier keine grundsätzlich neue Rechtslage — Berufsgeheimnisträger nutzen bereits heute verschlüsselte Telefonie, E-Mail und Videokonferenzen. Rechtlich maßgeblich ist insbesondere <strong>§ 203 Abs. 3 und 4 StGB</strong>: Externe IT- und Plattformdienstleister dürfen nur dann als <em>mitwirkende Personen</em> eingebunden werden, wenn sie vertraglich und strafbewehrt <strong>zur Geheimhaltung verpflichtet</strong> sind und verhältnismäßige technische Schutzmaßnahmen (TOM) greifen. Genau hier liegt der Unterschied zwischen einem neutralen EU-Infrastrukturanbieter (mit AVV und Geheimhaltungsvereinbarung) und einer datenverwertenden US-Consumer-Plattform, die eine solche Verpflichtung nicht eingeht. Die Lösung liegt daher in der <strong>Plattformwahl</strong>, nicht im pauschalen Verzicht auf VR.</p>
+</section>
+<section id="dsgvo-konforme-alternativen-und-hardware-entscheidungsbaum" class="level3" data-number="10.3.4">
+<h3 data-number="10.3.4" class="anchored" data-anchor-id="dsgvo-konforme-alternativen-und-hardware-entscheidungsbaum"><span class="header-section-number">10.3.4</span> DSGVO-konforme Alternativen und Hardware-Entscheidungsbaum</h3>
+<div id="fig-dsgvo-tree" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Visueller Entscheidungsbaum zur Auswahl datenschutzkonformer VR-Hardware je nach Schutzbedarf">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-dsgvo-tree-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="assets/charts/dsgvo_decision_tree.svg" class="img-fluid figure-img" alt="Visueller Entscheidungsbaum zur Auswahl datenschutzkonformer VR-Hardware je nach Schutzbedarf">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-dsgvo-tree-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Abbildung&nbsp;10.2: Entscheidungsbaum zur datenschutzkonformen Auswahl von VR-Hardware und -Plattformen für KMU
+</figcaption>
+</figure>
+</div>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Plattform / Setup</th>
+<th>Herkunft / Datenhoheit</th>
+<th>Datenschutz-Eignung</th>
+<th>Typischer KMU-Einsatzbereich</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Meta Quest 3 / 3S</strong> (Consumer)</td>
+<td>USA (Meta) · Cloud-Telemetrie</td>
+<td><strong>Nicht empfohlen</strong> bei sensiblen/personenbezogenen Daten</td>
+<td>Unverfängliche Demos, interne Experimente ohne Echtdaten</td>
+</tr>
+<tr class="even">
+<td><strong>Pico 4 Enterprise</strong></td>
+<td>China (ByteDance) · Enterprise-Offline-Modi</td>
+<td><strong>Eingeschränkt / prüfpflichtig</strong> (Eigentümerstruktur, Governance)</td>
+<td>Nur nach strenger eigener Datenschutzprüfung &amp; Offline-Betrieb</td>
+</tr>
+<tr class="odd">
+<td><strong>HTC Vive Focus Vision / Enterprise</strong></td>
+<td>Taiwan · Enterprise-MDM, lokaler/DisplayPort-Modus</td>
+<td><strong>Geeignet</strong> (bei lokalem Betrieb &amp; AVV)</td>
+<td>Trainings, Kiosk-Einsatz, Design-Reviews, Messen</td>
+</tr>
+<tr class="even">
+<td><strong>Varjo XR-4</strong></td>
+<td><strong>EU (Finnland)</strong> · voll offline/On-Premise möglich</td>
+<td><strong>Sehr gut geeignet</strong> (höchstes Schutzniveau)</td>
+<td>Engineering/CAD, Geheimhaltung, Medizin, Behörden</td>
+</tr>
+<tr class="odd">
+<td><strong>PCVR (OpenXR lokal)</strong></td>
+<td>Lokale Workstation im Firmennetz (kein Cloud-Zwang)</td>
+<td><strong>Sehr gut geeignet</strong></td>
+<td>CAD-Reviews, vertrauliche Simulationen, feste VR-Arbeitsplätze</td>
+</tr>
+<tr class="even">
+<td><strong>WebXR (Self-Hosted)</strong></td>
+<td>Eigener Server in DE/EU · kein Headset-Account nötig</td>
+<td><strong>Sehr gut geeignet</strong></td>
+<td>360°-Touren, Showrooms, niedrigschwellige Kundenpräsentationen</td>
+</tr>
+<tr class="odd">
+<td><strong>RAUM (DE) / Arthur One (DE) / Glue (EU)</strong></td>
+<td>Europäische B2B-Plattformen · DSGVO-Fokus, EU-Hosting &amp; AVV</td>
+<td><strong>Gut geeignet</strong> (in Kombination mit DSGVO-tauglicher Hardware / 2D-Browser)</td>
+<td>Verteilte Teams, Workshops, Kunden-Events &amp; hybride Meetings</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="regionale-anlaufstelle-uld-schleswig-holstein" class="level3" data-number="10.3.5">
+<h3 data-number="10.3.5" class="anchored" data-anchor-id="regionale-anlaufstelle-uld-schleswig-holstein"><span class="header-section-number">10.3.5</span> Regionale Anlaufstelle: ULD Schleswig-Holstein</h3>
+<p>Für Unternehmen in Schleswig-Holstein ist das <strong>Unabhängige Landeszentrum für Datenschutz Schleswig-Holstein (ULD)</strong> in Kiel die zuständige Aufsichtsbehörde (<a href="https://www.datenschutzzentrum.de">datenschutzzentrum.de</a>). Das ULD bietet Unternehmen und öffentlichen Stellen Orientierungshilfen sowie die Möglichkeit zu <strong>kostenlosen Vorab- und Beratungsanfragen</strong> — ein wertvoller Weg, um vor einer größeren VR-Beschaffung (insbesondere bei biometrischen Daten, Kundenkontakt oder regulierten Berufen) frühzeitig Rechtssicherheit herzustellen. Für grenzüberschreitende Projekte mit dänischen Standorten ist ergänzend die Praxis der dänischen Datenschutzbehörde (<em>Datatilsynet</em>) zu berücksichtigen.</p>
+<hr>
+</section>
+</section>
+<section id="sicherheitsmaßnahmen-hygiene-konzept-für-den-alltag" class="level2" data-number="10.4">
+<h2 data-number="10.4" class="anchored" data-anchor-id="sicherheitsmaßnahmen-hygiene-konzept-für-den-alltag"><span class="header-section-number">10.4</span> Sicherheitsmaßnahmen &amp; Hygiene-Konzept für den Alltag</h2>
+<section id="technische-it-sicherheit-minimum-standard-für-kmu" class="level3" data-number="10.4.1">
+<h3 data-number="10.4.1" class="anchored" data-anchor-id="technische-it-sicherheit-minimum-standard-für-kmu"><span class="header-section-number">10.4.1</span> Technische IT-Sicherheit (Minimum-Standard für KMU)</h3>
+<ol type="1">
+<li><strong>Netzwerksegmentierung:</strong> VR-Headsets in einem eigenen <strong>VLAN</strong> bzw. separaten Firmen-WLAN ohne direkten Zugriff auf produktive ERP-/Dateiserver betreiben.</li>
+<li><strong>Verschlüsselung &amp; Zugriffsschutz:</strong> Ende-zu-Ende-verschlüsselte Übertragung (TLS/AES-256), Geräte-PINs und rollenbasierte Zugriffsrechte für Multi-User-Räume.</li>
+<li><strong>Datensparsamkeit (<em>Privacy by Design</em>):</strong> Eye-Tracking, Raumscans und Sitzungsaufzeichnungen standardmäßig <strong>deaktivieren</strong>, sofern sie für den konkreten Anwendungsfall nicht zwingend erforderlich sind.</li>
+</ol>
+</section>
+<section id="praxis-check-hygiene-headset-sharing-im-betrieb" class="level3" data-number="10.4.2">
+<h3 data-number="10.4.2" class="anchored" data-anchor-id="praxis-check-hygiene-headset-sharing-im-betrieb"><span class="header-section-number">10.4.2</span> Praxis-Check: Hygiene &amp; Headset-Sharing im Betrieb</h3>
+<p>Sobald mehrere Mitarbeitende, Auszubildende, Kunden oder Messebesucher dieselben Headsets nutzen, ist ein simples Hygiene-Konzept entscheidend für die Akzeptanz:</p>
+<ul>
+<li><strong>Abwischbare Gesichtspolster (Pflicht):</strong> Serienmäßige Schaumstoffpolster sofort durch geschlossene <strong>PU-Leder- oder Silikon-Faceplates</strong> ersetzen (Schweiß- und Kosmetikreste lassen sich in Sekunden abwischen).</li>
+<li><strong>Desinfektion zwischen Nutzungen:</strong> Alkoholfreie, hautfreundliche Desinfektionstücher (kein aggressiver Alkohol auf empfindlichen Linsen!) oder bei hoher Taktung (Messe, Berufsschule, Praxis) eine <strong>UV-C-Desinfektionsbox</strong> (z. B. Cleanbox, Desinfektionszyklus ca. 60 Sekunden).</li>
+<li><strong>Linsenpflege &amp; Brillenträger:</strong> Ausschließlich trockene Mikrofasertücher für die Optik verwenden; Brillenträger-Abstandshalter bereitlegen.</li>
+<li><strong>Lade- und Lagerlogistik:</strong> Zentraler abschließbarer Ladeschrank (z. B. mobiler VR-Koffer) mit klarem 5-Minuten-Übergabeprotokoll (Akku &gt; 50 %, Polster gereinigt, Controller-Batterien geprüft).</li>
+</ul>
+<hr>
+</section>
+</section>
+<section id="einordnung-nächste-schritte-im-handbuch" class="level2" data-number="10.5">
+<h2 data-number="10.5" class="anchored" data-anchor-id="einordnung-nächste-schritte-im-handbuch"><span class="header-section-number">10.5</span> Einordnung &amp; nächste Schritte im Handbuch</h2>
+<p>Die technische und rechtliche Entscheidung bestimmt maßgeblich Budget und Zukunftssicherheit Ihres Projekts:</p>
+<ul>
+<li><strong>→ Kap. 3 (Betriebswirtschaftlicher Nutzen):</strong> Übernehmen Sie reale Enterprise-Hardware-, MDM-, Hygiene- und Supportkosten in Ihre TCO-Kalkulation.</li>
+<li><strong>→ Kap. 6 (Empirische Untersuchung):</strong> Zeigt am Beispiel unseres lokalen Apple-MLX-Voice-Stacks (Workshop II), wie moderne KI-VR-Systeme vollständig ohne Cloud-API betrieben werden können.</li>
+<li><strong>→ Kap. 10 (Implementierungsleitfaden):</strong> Verbindet Technik und Datenschutz mit Betriebsrat-Einbindung (§ 87 BetrVG) und praxistauglichem Risikomanagement.</li>
+</ul>
+<hr>
+</section>
+<section id="technische-referenzbeispiele" class="level2" data-number="10.6">
+<h2 data-number="10.6" class="anchored" data-anchor-id="technische-referenzbeispiele"><span class="header-section-number">10.6</span> Technische Referenzbeispiele</h2>
+<section id="unity-openxr-meta-xr-sdk-architektur-der-eigenen-forschungsplattform" class="level3" data-number="10.6.1">
+<h3 data-number="10.6.1" class="anchored" data-anchor-id="unity-openxr-meta-xr-sdk-architektur-der-eigenen-forschungsplattform"><span class="header-section-number">10.6.1</span> Unity + OpenXR / Meta XR SDK — Architektur der eigenen Forschungsplattform</h3>
+<p>Der eigene VR-Verhandlungsworkshop (Kap. 6 &amp; Workshop-Teil) wurde in <strong>Unity</strong> mit Mehrbenutzer-Synchronisation (<strong>Photon</strong>) für Standalone-Headsets umgesetzt (Quellcode-Architektur im Projekt-Repository). Das Setup zeigt die KMU-Realität sehr klar: Eine maßgeschneiderte Mehrbenutzer-Anwendung erfordert rund 200–400 Entwicklungsstunden — lohnt sich also für Forschungszwecke oder strategische Kernprozesse, während KMU für Standard-Meetings oder Trainings fast immer günstiger mit <strong>schlüsselfertigen SaaS- oder WebXR-Lösungen</strong> fahren <span class="citation" data-cites="greenwald2017multi">(<a href="references.html#ref-greenwald2017multi" role="doc-biblioref">Greenwald, Corning, und Maes 2017</a>)</span>.</p>
+</section>
+<section id="immersive-analytics-sichere-datenvisualisierung-chandler-et-al.-2015" class="level3" data-number="10.6.2">
+<h3 data-number="10.6.2" class="anchored" data-anchor-id="immersive-analytics-sichere-datenvisualisierung-chandler-et-al.-2015"><span class="header-section-number">10.6.2</span> Immersive Analytics &amp; sichere Datenvisualisierung — Chandler et al.&nbsp;(2015)</h3>
+<p>Das Forschungsfeld <em>Immersive Analytics</em> untersucht die kollaborative Echtzeit-Analyse komplexer Unternehmens- und Sensordaten in immersiven 3D-Umgebungen <span class="citation" data-cites="chandler2015immersive">(<a href="references.html#ref-chandler2015immersive" role="doc-biblioref">Chandler u.&nbsp;a. 2015</a>)</span>. Für mittelständische Anwendungen (z. B. Produktions- und Lieferketten-Dashboards) gilt dabei als Architekturprinzip: <strong>Datenzugriffskontrolle, Verschlüsselung und rollenbasierte Sichtbarkeit</strong> müssen von Beginn an Teil der Datenpipeline sein — nicht nachträglich ergänzt werden.</p>
+
+
+<div id="refs" class="references csl-bib-body hanging-indent" data-entry-spacing="0" role="list" style="display: none">
+<div id="ref-chandler2015immersive" class="csl-entry" role="listitem">
+Chandler, Tom, Maxime Cordeil, Tobias Czauderna, Tim Dwyer, Jaroslaw Glowacki, Cagatay Goncu, Matthias Klapperstueck, u.&nbsp;a. 2015. <span>„Immersive Analytics“</span>. In <em>2015 Big Data Visual Analytics (BDVA)</em>, 1–8. IEEE. <a href="https://doi.org/10.1109/BDVA.2015.7314296">https://doi.org/10.1109/BDVA.2015.7314296</a>.
+</div>
+<div id="ref-greenwald2017multi" class="csl-entry" role="listitem">
+Greenwald, Scott W., Wiley Corning, und Pattie Maes. 2017. <span>„Multi-User Framework for Collaboration and Co-Creation in Virtual Reality“</span>. In <em>Proceedings of the 12th International Conference on Computer Supported Collaborative Learning (CSCL 2017)</em>. International Society of the Learning Sciences.
+</div>
+<div id="ref-slater2016enhancing" class="csl-entry" role="listitem">
+Slater, Mel, und Maria V. Sanchez-Vives. 2016. <span>„Enhancing Our Lives with Immersive Virtual Reality“</span>. <em>Frontiers in Robotics and AI</em> 3: 74. <a href="https://doi.org/10.3389/frobt.2016.00074">https://doi.org/10.3389/frobt.2016.00074</a>.
+</div>
+<div id="ref-wohlgenannt2020virtual" class="csl-entry" role="listitem">
+Wohlgenannt, Isabell, Alexander Simons, und Stefan Stieglitz. 2020. <span>„Virtual Reality“</span>. <em>Business &amp; Information Systems Engineering</em> 62 (5): 455–61. <a href="https://doi.org/10.1007/s12599-020-00658-9">https://doi.org/10.1007/s12599-020-00658-9</a>.
+</div>
+</div>
+</section>
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+window.document.addEventListener("DOMContentLoaded", function (event) {
+  const toggleBodyColorMode = (bsSheetEl) => {
+    const mode = bsSheetEl.getAttribute("data-mode");
+    const bodyEl = window.document.querySelector("body");
+    if (mode === "dark") {
+      bodyEl.classList.add("quarto-dark");
+      bodyEl.classList.remove("quarto-light");
+    } else {
+      bodyEl.classList.add("quarto-light");
+      bodyEl.classList.remove("quarto-dark");
+    }
+  }
+  const toggleBodyColorPrimary = () => {
+    const bsSheetEl = window.document.querySelector("link#quarto-bootstrap");
+    if (bsSheetEl) {
+      toggleBodyColorMode(bsSheetEl);
+    }
+  }
+  toggleBodyColorPrimary();  
+  const icon = "";
+  const anchorJS = new window.AnchorJS();
+  anchorJS.options = {
+    placement: 'right',
+    icon: icon
+  };
+  anchorJS.add('.anchored');
+  const isCodeAnnotation = (el) => {
+    for (const clz of el.classList) {
+      if (clz.startsWith('code-annotation-')) {                     
+        return true;
+      }
+    }
+    return false;
+  }
+  const onCopySuccess = function(e) {
+    // button target
+    const button = e.trigger;
+    // don't keep focus
+    button.blur();
+    // flash "checked"
+    button.classList.add('code-copy-button-checked');
+    var currentTitle = button.getAttribute("title");
+    button.setAttribute("title", "Kopiert");
+    let tooltip;
+    if (window.bootstrap) {
+      button.setAttribute("data-bs-toggle", "tooltip");
+      button.setAttribute("data-bs-placement", "left");
+      button.setAttribute("data-bs-title", "Kopiert");
+      tooltip = new bootstrap.Tooltip(button, 
+        { trigger: "manual", 
+          customClass: "code-copy-button-tooltip",
+          offset: [0, -8]});
+      tooltip.show();    
+    }
+    setTimeout(function() {
+      if (tooltip) {
+        tooltip.hide();
+        button.removeAttribute("data-bs-title");
+        button.removeAttribute("data-bs-toggle");
+        button.removeAttribute("data-bs-placement");
+      }
+      button.setAttribute("title", currentTitle);
+      button.classList.remove('code-copy-button-checked');
+    }, 1000);
+    // clear code selection
+    e.clearSelection();
+  }
+  const getTextToCopy = function(trigger) {
+      const codeEl = trigger.previousElementSibling.cloneNode(true);
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+  }
+  const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+    text: getTextToCopy
+  });
+  clipboard.on('success', onCopySuccess);
+  if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+    const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+      text: getTextToCopy,
+      container: window.document.getElementById('quarto-embedded-source-code-modal')
+    });
+    clipboardModal.on('success', onCopySuccess);
+  }
+    var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+    var mailtoRegex = new RegExp(/^mailto:/);
+      var filterRegex = new RegExp("https:\/\/www\.tillalbert\.de\/vr-handbuch\/");
+    var isInternal = (href) => {
+        return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+    }
+    // Inspect non-navigation links and adorn them if external
+ 	var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+    for (var i=0; i<links.length; i++) {
+      const link = links[i];
+      if (!isInternal(link.href)) {
+        // undo the damage that might have been done by quarto-nav.js in the case of
+        // links that we want to consider external
+        if (link.dataset.originalHref !== undefined) {
+          link.href = link.dataset.originalHref;
+        }
+          // target, if specified
+          link.setAttribute("target", "_blank");
+          if (link.getAttribute("rel") === null) {
+            link.setAttribute("rel", "noopener");
+          }
+      }
+    }
+  function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+    const config = {
+      allowHTML: true,
+      maxWidth: 500,
+      delay: 100,
+      arrow: false,
+      appendTo: function(el) {
+          return el.parentElement;
+      },
+      interactive: true,
+      interactiveBorder: 10,
+      theme: 'quarto',
+      placement: 'bottom-start',
+    };
+    if (contentFn) {
+      config.content = contentFn;
+    }
+    if (onTriggerFn) {
+      config.onTrigger = onTriggerFn;
+    }
+    if (onUntriggerFn) {
+      config.onUntrigger = onUntriggerFn;
+    }
+    window.tippy(el, config); 
+  }
+  const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+  for (var i=0; i<noterefs.length; i++) {
+    const ref = noterefs[i];
+    tippyHover(ref, function() {
+      // use id or data attribute instead here
+      let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+      try { href = new URL(href).hash; } catch {}
+      const id = href.replace(/^#\/?/, "");
+      const note = window.document.getElementById(id);
+      if (note) {
+        return note.innerHTML;
+      } else {
+        return "";
+      }
+    });
+  }
+  const xrefs = window.document.querySelectorAll('a.quarto-xref');
+  const processXRef = (id, note) => {
+    // Strip column container classes
+    const stripColumnClz = (el) => {
+      el.classList.remove("page-full", "page-columns");
+      if (el.children) {
+        for (const child of el.children) {
+          stripColumnClz(child);
+        }
+      }
+    }
+    stripColumnClz(note)
+    if (id === null || id.startsWith('sec-')) {
+      // Special case sections, only their first couple elements
+      const container = document.createElement("div");
+      if (note.children && note.children.length > 2) {
+        container.appendChild(note.children[0].cloneNode(true));
+        for (let i = 1; i < note.children.length; i++) {
+          const child = note.children[i];
+          if (child.tagName === "P" && child.innerText === "") {
+            continue;
+          } else {
+            container.appendChild(child.cloneNode(true));
+            break;
+          }
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(container);
+        }
+        return container.innerHTML
+      } else {
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        return note.innerHTML;
+      }
+    } else {
+      // Remove any anchor links if they are present
+      const anchorLink = note.querySelector('a.anchorjs-link');
+      if (anchorLink) {
+        anchorLink.remove();
+      }
+      if (window.Quarto?.typesetMath) {
+        window.Quarto.typesetMath(note);
+      }
+      if (note.classList.contains("callout")) {
+        return note.outerHTML;
+      } else {
+        return note.innerHTML;
+      }
+    }
+  }
+  for (var i=0; i<xrefs.length; i++) {
+    const xref = xrefs[i];
+    tippyHover(xref, undefined, function(instance) {
+      instance.disable();
+      let url = xref.getAttribute('href');
+      let hash = undefined; 
+      if (url.startsWith('#')) {
+        hash = url;
+      } else {
+        try { hash = new URL(url).hash; } catch {}
+      }
+      if (hash) {
+        const id = hash.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note !== null) {
+          try {
+            const html = processXRef(id, note.cloneNode(true));
+            instance.setContent(html);
+          } finally {
+            instance.enable();
+            instance.show();
+          }
+        } else {
+          // See if we can fetch this
+          fetch(url.split('#')[0])
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.getElementById(id);
+            if (note !== null) {
+              const html = processXRef(id, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      } else {
+        // See if we can fetch a full url (with no hash to target)
+        // This is a special case and we should probably do some content thinning / targeting
+        fetch(url)
+        .then(res => res.text())
+        .then(html => {
+          const parser = new DOMParser();
+          const htmlDoc = parser.parseFromString(html, "text/html");
+          const note = htmlDoc.querySelector('main.content');
+          if (note !== null) {
+            // This should only happen for chapter cross references
+            // (since there is no id in the URL)
+            // remove the first header
+            if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+              note.children[0].remove();
+            }
+            const html = processXRef(null, note);
+            instance.setContent(html);
+          } 
+        }).finally(() => {
+          instance.enable();
+          instance.show();
+        });
+      }
+    }, function(instance) {
+    });
+  }
+      let selectedAnnoteEl;
+      const selectorForAnnotation = ( cell, annotation) => {
+        let cellAttr = 'data-code-cell="' + cell + '"';
+        let lineAttr = 'data-code-annotation="' +  annotation + '"';
+        const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+        return selector;
+      }
+      const selectCodeLines = (annoteEl) => {
+        const doc = window.document;
+        const targetCell = annoteEl.getAttribute("data-target-cell");
+        const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+        const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+        const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+        const lineIds = lines.map((line) => {
+          return targetCell + "-" + line;
+        })
+        let top = null;
+        let height = null;
+        let parent = null;
+        if (lineIds.length > 0) {
+            //compute the position of the single el (top and bottom and make a div)
+            const el = window.document.getElementById(lineIds[0]);
+            top = el.offsetTop;
+            height = el.offsetHeight;
+            parent = el.parentElement.parentElement;
+          if (lineIds.length > 1) {
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+            height = bottom - top;
+          }
+          if (top !== null && height !== null && parent !== null) {
+            // cook up a div (if necessary) and position it 
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            div.style.top = top - 2 + "px";
+            div.style.height = height + 4 + "px";
+            div.style.left = 0;
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            gutterDiv.style.top = top - 2 + "px";
+            gutterDiv.style.height = height + 4 + "px";
+          }
+          selectedAnnoteEl = annoteEl;
+        }
+      };
+      const unselectCodeLines = () => {
+        const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+        elementsIds.forEach((elId) => {
+          const div = window.document.getElementById(elId);
+          if (div) {
+            div.remove();
+          }
+        });
+        selectedAnnoteEl = undefined;
+      };
+        // Handle positioning of the toggle
+    window.addEventListener(
+      "resize",
+      throttle(() => {
+        elRect = undefined;
+        if (selectedAnnoteEl) {
+          selectCodeLines(selectedAnnoteEl);
+        }
+      }, 10)
+    );
+    function throttle(fn, ms) {
+    let throttle = false;
+    let timer;
+      return (...args) => {
+        if(!throttle) { // first call gets through
+            fn.apply(this, args);
+            throttle = true;
+        } else { // all the others get throttled
+            if(timer) clearTimeout(timer); // cancel #2
+            timer = setTimeout(() => {
+              fn.apply(this, args);
+              timer = throttle = false;
+            }, ms);
+        }
+      };
+    }
+      // Attach click handler to the DT
+      const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+      for (const annoteDlNode of annoteDls) {
+        annoteDlNode.addEventListener('click', (event) => {
+          const clickedEl = event.target;
+          if (clickedEl !== selectedAnnoteEl) {
+            unselectCodeLines();
+            const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+            if (activeEl) {
+              activeEl.classList.remove('code-annotation-active');
+            }
+            selectCodeLines(clickedEl);
+            clickedEl.classList.add('code-annotation-active');
+          } else {
+            // Unselect the line
+            unselectCodeLines();
+            clickedEl.classList.remove('code-annotation-active');
+          }
+        });
+      }
+  const findCites = (el) => {
+    const parentEl = el.parentElement;
+    if (parentEl) {
+      const cites = parentEl.dataset.cites;
+      if (cites) {
+        return {
+          el,
+          cites: cites.split(' ')
+        };
+      } else {
+        return findCites(el.parentElement)
+      }
+    } else {
+      return undefined;
+    }
+  };
+  var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+  for (var i=0; i<bibliorefs.length; i++) {
+    const ref = bibliorefs[i];
+    const citeInfo = findCites(ref);
+    if (citeInfo) {
+      tippyHover(citeInfo.el, function() {
+        var popup = window.document.createElement('div');
+        citeInfo.cites.forEach(function(cite) {
+          var citeDiv = window.document.createElement('div');
+          citeDiv.classList.add('hanging-indent');
+          citeDiv.classList.add('csl-entry');
+          var biblioDiv = window.document.getElementById('ref-' + cite);
+          if (biblioDiv) {
+            citeDiv.innerHTML = biblioDiv.innerHTML;
+          }
+          popup.appendChild(citeDiv);
+        });
+        return popup.innerHTML;
+      });
+    }
+  }
+});
+</script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="./07_person_individuum.html" class="pagination-link" aria-label="Person und Individuum">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Person und Individuum</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="./09_trends.html" class="pagination-link" aria-label="Trends und Zukunft">
+        <span class="nav-page-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Trends und Zukunft</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>Flensburger Hefte zu Unternehmertum und Mittelstand (ISSN 2196-3347) · Albert, Grebe &amp; Jatzke · CC BY-SA 4.0</p>
+</div>   
+    <div class="nav-footer-center">
+<p>Gefördert durch das Land Schleswig-Holstein (FKZ III 504-15449/2023)</p>
+</div>
+    <div class="nav-footer-right">
+      <ul class="footer-items list-unstyled">
+    <li class="nav-item">
+    <a class="nav-link active" href="https://www.tillalbert.de" aria-current="page">
+<p>www.TillAlbert.de</p>
+</a>
+  </li>  
+</ul>
+    </div>
+  </div>
+</footer>
+
+
+
+
+<script src="site_libs/quarto-html/zenscroll-min.js"></script>
+</body></html>

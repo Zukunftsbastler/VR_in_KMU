@@ -2,293 +2,238 @@
 title: "Empirische Untersuchung"
 ---
 
-## Studiendesign
+Dieses Kapitel dokumentiert die eigenen empirischen Untersuchungen und Praxistests, die im Rahmen des Projekts an der Hochschule Flensburg durchgeführt bzw. aus eng verwandten Vorläuferprojekten übertragen wurden. Neben dem zentralen VR-Verhandlungsworkshop (Workshop I) werden bewusst auch **Negativbefunde** (Smartphone-LiDAR, Consumer-EEG) und **praxisnahe Alternativen** (360°-Fotografie, 3D Gaussian Splatting, virtueller Messestand) dokumentiert, um KMU vor kostspieligen Fehlentscheidungen zu bewahren. Abschließend wird die technische und methodische Architektur des Folge-Workshops mit **lokalem KI-Voice-Avatar (Workshop II)** vorgestellt.
 
-Die empirische Untersuchung nutzt ein Principal-Agent-Experiment in einer VR-Multiplayer-Umgebung. Drei Teilnehmer übernehmen Rollen als Führungskräfte eines mittelständischen Technologieunternehmens und verhandeln über die Verteilung strategischer Ressourcen.
+::: {.callout-important title="Zeitstempel beachten: Warum der Zeitpunkt jedes Experiments entscheidend ist"}
+Im Feld von VR und KI verändern sich die technischen Möglichkeiten derzeit im Halbjahresrhythmus. Deshalb sind alle hier dokumentierten Befunde strikt mit ihrem **Erhebungszeitpunkt** verortet (@fig-projekt-zeitstrahl). Insbesondere Fortschritte bei **3D-Raumverständnis neuer Frontier-KI-Modelle** (wie jüngste multimodale Generationen à la *GPT-6.3 Astra*) sowie bei **generativen 3D-Modellen** (wie dem großen Upgrade *Microsoft TRELLIS.2*) relativieren ältere Hürden der 3D-Inhaltserstellung aus 2024/2025 erheblich — während menschliche und rechtliche Befunde (Motion Sickness, Benutzerführung, Datenschutz) zeitlos relevant bleiben.
+:::
 
-### Stichprobe
-
-Teilnehmer sind ausschließlich BWL-Erstsemesterstudierende des Studiengangs "Digitale Wirtschaft". Die Rekrutierung erfolgte auf Basis freiwilliger Teilnahme ohne monetäre Kompensation. VR-Vorerfahrung war bei nahezu allen Teilnehmern nicht vorhanden, was eine homogene Ausgangssituation sicherstellt.
-
-Die Gruppen wurden hinsichtlich ATI-Werte (Affinity for Technology Interaction) heterogen zusammengestellt, um Interaktionseffekte untersuchen zu können.
-
-### Ablauf
-
-1. **Pre-Test-Phase:** ATI-Fragebogen (3 Items, Kurzskala) und FMS-Fragebogen (Simulator Sickness Questionnaire)
-2. **Rollenzuweisung:** Jeder Teilnehmer erhält eine Rollenbeschreibung mit spezifischer Nutzenfunktion und privater Information
-3. **VR-Onboarding:** Einführung in die VR-Umgebung, Erklärung der Navigation und Interaktion
-4. **Experiment:** Mehrrunden-Verhandlung in separaten physischen Räumen (zur Aufrechterhaltung der Immersion)
-5. **Post-Test-Phase:** Erneuter FMS sowie UIQ (Usability and Interaction Questionnaire für VR)
-6. **Kurzinterview:** Qualitative Erfassung der Erlebnisse und Einschätzungen
-
-### Messinstrumente
-
-**ATI-Skala (Kurzform, 3 Items):** Erfasst die individuelle Technikaffinität als Moderator der Akzeptanz.
-
-**FMS (Fragebogen zu Motion Sickness):** Wird vor und nach dem Experiment erhoben, um VR-Sickness zu erfassen.
-
-**UIQ (Usability and Interaction Quality):** Erhebt die wahrgenommene Benutzerfreundlichkeit der VR-Umgebung.
-
-**CIPD-Variablen (Coded Interaction and Process Data):**
-- Technische Probleme (ausgezählte Häufigkeit)
-- Explizite Äußerungen über die VR-Erfahrung (qualitative Kodierung)
-- Gestikulation und auf andere Teilnehmer gerichtete Gesten
-
-## Besonderheiten der Durchführung
-
-Eine wichtige methodische Entscheidung war die räumliche Trennung der Teilnehmer in separate Räume. Obwohl die Verhandlung über VR stattfindet, sitzt jeder Teilnehmer allein in einem Zimmer. Dies soll die Illusion geografisch verteilter Kollaboration realitätsnah abbilden.
-
-Ein Teilnehmer wies starke Symptome von Motion Sickness auf, berichtete dies jedoch erst nach Abschluss des Experiments. Dieser Befund unterstreicht die Notwendigkeit proaktiver Screenings und expliziter Aufforderungen, Beschwerden sofort mitzuteilen.
-
-## Ergebnisse
-
-> **Datenbasis**: Dokumente_von_Robin/Auswertung/ (Stand: März 2026). Alle fünf Workshop-Gruppen vollständig ausgewertet. Rohdaten: ATI-S (n=15), FMS Pre/Post (n=13–15), UEQ-S (n=15), Verhaltensbeobachtungsprotokoll (5 Gruppen), qualitative Inhaltsanalyse (102 codierte Aussagen aus Kurzinterviews).
+![Chronologischer Projekt- und Technologiereife-Zeitstrahl (2024–2026+): Einordnung aller eigenen Experimente vor dem Hintergrund der rasanten KI- und 3D-Entwicklung](assets/charts/projekt_zeitstrahl.svg){#fig-projekt-zeitstrahl fig-alt="Chronologischer Zeitstrahl der Projekte und Experimente von 2024 bis Ende 2026 im Vergleich zur KI- und 3D-Technologiereife"}
 
 ---
 
-### Technikaffinität der Stichprobe (ATI-S)
+## Hauptstudie (Workshop I): VR-Verhandlung im Principal-Agent-Setting
 
-Die Technikaffinität wurde mit drei Items der ATI-Kurzskala (Skala 1–6) erhoben. Die Ergebnisse (n=15) zeigen ein heterogenes Bild mit mittlerer Gesamtaffinität:
+### Studiendesign, Stichprobe und Durchführung
 
-| Item | Formulierung | M | SD | Homogenität |
-|---|---|---|---|---|
-| 1 (beschäftige) | „Ich beschäftige mich gerne ausführlich mit technischen Systemen." | 2,73 | 1,53 | merklich heterogen |
-| 2 (probiere) | „Ich probiere gerne die Funktionen neuer technischer Systeme aus." | 4,07 | 1,53 | merklich heterogen |
-| 3 (teste) | „Ich teste gerne neue Technik, auch wenn sie noch nicht perfekt ist." | 4,07 | 1,62 | stark heterogen |
+Im Zeitraum vom **13. November bis 2. Dezember 2025** wurden fünf experimentelle Workshop-Durchgänge mit insgesamt **n = 15 Teilnehmenden** (5 Gruppen à 3 Personen) durchgeführt. Die Teilnehmenden übernahmen in einer selbst entwickelten Unity-VR-Multiplayer-Umgebung (Hardware: zwei Meta Quest Pro und eine Meta Quest 3) die Rollen eines Prinzipals (CEO) sowie zweier konkurrierender Agenten (Abteilungsleitungen) eines mittelständischen Technologieunternehmens.
 
-Item 1 liegt deutlich unter den anderen beiden: Viele Teilnehmer mögen technische Systeme nicht aktiv erkunden (4 von 15 gaben Wert 1, 4 weitere Wert 2), zeigen aber gleichzeitig Neugier für das Ausprobieren neuer Technik (Items 2 und 3: jeweils 4 von 15 Wählten Wert 6). Dieses Muster entspricht einem Nutzertyp, der neuen Technologien offen gegenübersteht, ohne sich als technisch versiert einzustufen — eine für KMU-Belegschaften typische Konstellation.
+- **Stichprobe:** BWL-Erstsemesterstudierende des Studiengangs *Digitale Wirtschaft* (freiwillige Teilnahme ohne monetäre Kompensation oder Prüfungsrelevanz). Bis auf eine Person verfügten alle Teilnehmenden über keinerlei VR-Vorerfahrung — dies gewährleistete eine homogene Ausgangslage. Die Gruppen wurden anhand ihrer Vorab-Werte zur Technikaffinität (ATI-S) bewusst heterogen zusammengestellt.
+- **Räumliche Trennung:** Während der VR-Verhandlung saß jede Person allein in einem separaten physischen Raum, um reale geografische Distanz und akustische Trennung authentisch abzubilden.
+- **Ablauf:** (1) Einwilligung & Pre-Test (ATI-S, FMS), (2) Briefing & quasi-zufällige Rollenzuweisung inkl. privater Nutzenfunktion (*Hidden Agenda*), (3) individuelles 1:1-VR-Onboarding, (4) mehrrundige VR-Verhandlung mit stochastischem Spielende und 3–5 Minuten Zeitdruck pro Runde, (5) Post-Test (FMS, UEQ-S) und (6) strukturiertes qualitatives Kurzinterview.
 
-Methodische Entscheidung: Die Gruppen wurden nach ATI-Wert heterogen zusammengesetzt, um Interaktionseffekte zwischen Technikaffinität und Verhandlungsverhalten untersuchen zu können.
+*Die vollständige operationale Dokumentation des Versuchsaufbaus findet sich im Kapitel [Workshop-Szenario](Workshop/workshop_szenario.md), das formale Verhandlungsmodell und der Hypothesenkatalog H1–H18 im Kapitel [Spieltheoretisches Modell](Workshop/spieltheorie.md).*
+
+![Übersicht der selbst entwickelten VR-Verhandlungsumgebung (Glasbox im Coworking-Office mit Live-Ergebniswand und drei Sitzplätzen)](assets/screenshots/overview_coworking.jpg){#fig-vr-coworking fig-alt="Screenshot der Unity-VR-Umgebung mit gläsernem Konferenzraum, großem Ergebnisbildschirm und rundem Verhandlungstisch"}
+
+![Perspektive am virtuellen Verhandlungstisch (Prinzipal-Sicht) mit Avataren, Live-Kennzahlen und rollenspezifischen Displays](assets/screenshots/ots_principal.jpg){#fig-vr-principal fig-alt="Über-die-Schulter-Perspektive des Prinzipals im VR-Meetingraum mit Avataren und individuellen Tischeinblendungen"}
 
 ---
 
-### Simulator Sickness / Motion Sickness (FMS)
+### Ergebnisse: Technikaffinität der Stichprobe (ATI-S)
 
-Der FMS (Fragebogen zur Erfassung von Simulator Sickness, Skala 0–20) wurde vor und nach dem Experiment erhoben.
+Die Technikaffinität wurde vor dem Experiment mit drei Items der ATI-Kurzskala (Skala 1–6) erhoben [@franke2019ati]. Die Ergebnisse (n = 15) zeigen eine mittlere Gesamtaffinität bei merklicher Streuung:
 
-**Baseline (Pre-Test):** Die überwiegende Mehrheit wies keine Ausgangssymptome auf (Median 0). Zwei Ausnahmen: ein Teilnehmer mit FMS=8 (Gruppe 3), einer mit FMS=4 (Gruppe 5) — beide als Vorbelastung bereits vor der VR-Session.
+| Item | Formulierung | M | SD | Verteilungsmuster |
+|---|---|---:|---:|---|
+| ATI-1 | „Ich beschäftige mich gerne ausführlich mit technischen Systemen.“ | 2,73 | 1,53 | Eher gering, breit gestreut |
+| ATI-2 | „Ich probiere gerne die Funktionen neuer technischer Systeme aus.“ | 4,07 | 1,53 | Überwiegend offen, heterogen |
+| ATI-3 | „Ich teste gerne neue Technik, auch wenn sie noch nicht perfekt ist.“ | 4,07 | 1,62 | Offen, aber stark heterogen |
 
-**Post-Test:** Deutliche Differenzierung zwischen den Gruppen:
+![Antwortverteilung der ATI-Kurzskala in der Workshop-Stichprobe (n = 15, Skala 1–6)](assets/charts/atis_distribution.svg){#fig-atis-chart fig-alt="Gestapeltes Balkendiagramm zur Technikaffinität ATI-S der 15 Workshop-Teilnehmenden"}
 
-| Gruppe | Teilnehmer mit FMS > 0 (Post) | Maximalwert | Auffälligkeiten |
-|---|---|---|---|
+Auffällig ist die Diskrepanz zwischen Item 1 (tiefgehende Auseinandersetzung, M = 2,73) und den Items 2 und 3 (Ausprobierfreude, M = 4,07): Viele Teilnehmende sehen sich selbst nicht als Technikspezialisten, sind aber neugierig genug, neue Systeme auszuprobieren — ein Profil, das typischen KMU-Belegschaften sehr nahekommt.
+
+---
+
+### Ergebnisse: Simulator Sickness / Motion Sickness (FMS)
+
+Die Fast Motion Sickness Scale (FMS, Skala 0–20) [@keshavarz2011fms] wurde vor und nach der VR-Session erhoben.
+
+- **Pre-Test (Baseline, n = 12 auswertbar):** Der Median lag bei 0 (keine Ausgangssymptome). Zwei Teilnehmende gaben bereits vor Beginn leichte Vorbelastungen an (FMS = 8 in Gruppe 3; FMS = 4 in Gruppe 5).
+- **Post-Test (n = 14 auswertbar; eine Person ohne Post-Angabe in Gruppe 5):** **9 Teilnehmende (64 %)** blieben völlig beschwerdefrei (FMS = 0), **5 Teilnehmende (36 %)** wiesen erhöhte Werte auf. Auffällig: Bei zwei der fünf Betroffenen lag bereits im Pre-Test eine Vorbelastung vor (Anstieg von 8 auf 20 in Gruppe 3 bzw. von 4 auf 6 in Gruppe 5).
+
+| Gruppe | Betroffene Personen (Post FMS > 0) | Maximalwert | Auffälligkeiten |
+|---|---|---:|---|
 | 1 | 0 von 3 | 0 | Kein Befund |
 | 2 | 0 von 3 | 0 | Kein Befund |
-| 3 | 1 von 3 | **20** | Extremfall; Teilnehmer meldete Symptome erst nach Abschluss |
-| 4 | 2 von 3 | 10 | Zwei Teilnehmer betroffen (FMS 10 und 5) |
-| 5 | 2 von 3 | 6 | Zwei Teilnehmer betroffen (FMS 6 und 2) |
+| 3 | 1 von 3 | **20** | Extremfall; Teilnehmende meldete starke Übelkeit erst nach Versuchsende |
+| 4 | 2 von 3 | 10 | Zwei Personen betroffen (FMS = 10 und FMS = 5) |
+| 5 | 2 von 3 | 6 | Zwei Personen betroffen (FMS = 6 und FMS = 2) |
 
-Von 13 auswertbaren Post-Test-Messungen zeigten 8 (62 %) keinen Befund (FMS=0); 5 (38 %) wiesen erhöhte Werte auf. Der Extremfall (FMS=20) ist der im Studiendesign dokumentierte Teilnehmer, der starke Symptome entwickelte, aber erst nach Versuchsende berichtete. Dieser Befund unterstreicht den Bedarf an proaktiven Screening-Protokollen und niedrigschwelligen Abbruchmöglichkeiten.
+![Veränderung der Motion-Sickness-Belastung (FMS) vor und nach dem VR-Workshop nach Gruppen](assets/charts/fms_pre_post.svg){#fig-fms-chart fig-alt="Vergleich der FMS-Werte vor und nach dem VR-Workshop mit Hervorhebung des Extremfalls FMS 20"}
 
----
-
-### User Experience (UEQ-S)
-
-Der UEQ-S (User Experience Questionnaire Short, 8 Items, Skala 1–7) wurde nach dem Experiment erhoben (n=15). Die Skala deckt pragmatische Qualität (Usability) und hedonische Qualität (Stimulation/Novität) ab.
-
-**Pragmatische Qualität (Usability, Items 1–4):**
-
-| Item | Kurzlabel | M | SD | Bewertung |
-|---|---|---|---|---|
-| behindernd / unterstützend | Unterstützung | 5,67 | 0,90 | klar unterstützend; relativ homogen |
-| kompliziert / einfach | Einfachheit | 5,53 | 1,41 | tendiert zu einfach; heterogen |
-| ineffizient / effizient | Effizienz | 6,00 | 1,07 | klar effizient |
-| verwirrend / übersichtlich | Übersichtlichkeit | 4,93 | **1,79** | gespalten; **höchste Streuung** |
-
-**Hedonische Qualität (Stimulation/Novität, Items 5–8):**
-
-| Item | Kurzlabel | M | SD | Bewertung |
-|---|---|---|---|---|
-| langweilig / spannend | Spannung | 6,00 | 1,20 | klar spannend |
-| uninteressant / interessant | Interesse | **6,33** | **0,72** | sehr interessant; homogen |
-| konventionell / originell | Originalität | 5,73 | 1,28 | überwiegend originell |
-| herkömmlich / neuartig | Novität | **6,67** | **0,49** | nahezu universell als neuartig bewertet |
-
-**Interpretation:** Die hedonische Qualität (∅ 6,18/7) übertrifft klar die pragmatische Qualität (∅ 5,53/7). Die VR-Erfahrung wird als hochwertiger Stimulus mit starker Anziehungskraft wahrgenommen, während die Usability-Dimension — insbesondere Übersichtlichkeit — deutliche Verbesserungspotenziale zeigt. Die hohe Streuung bei „verwirrend/übersichtlich" (SD=1,79) korrespondiert direkt mit qualitativen Berichten und Beobachtungsprotokollen über Verwirrung hinsichtlich der Szenariovariablen (Inputs/Outputs der Verhandlungssimulation) — also ein Szenario-Designproblem, kein VR-inhärentes Problem.
+::: {.callout-warning title="Praxiskonsequenz aus dem Extremfall (FMS = 20)"}
+Selbst im sitzenden VR-Setting trat ein starker Fall von Motion Sickness auf — und die betroffene Person brach aus Pflichtgefühl **nicht** von sich aus ab. Für den betrieblichen Einsatz in KMU sind proaktive Kurz-Check-ins während der Session sowie explizit kommunizierte, stigmasfreie Ausstiegsmöglichkeiten (z. B. Wechsel auf 2D-Desktop) unverzichtbar.
+:::
 
 ---
 
-### Verhaltensbeobachtung (CIPD-Kodierung)
+### Ergebnisse: User Experience (UEQ-S)
 
-Die Verhaltensbeobachtung erfolgte durch einen externen Beobachter mittels strukturiertem Protokoll. Codiert wurden: deiktische Gesten, Formen sozialer Zuwendung, Annäherungsbewegungen im VR-Raum, emotionale Gesten, technische Probleme sowie qualitative Flow- und Breakdown-Momente.
+Der User Experience Questionnaire Short (UEQ-S, 8 Items, Skala 1–7) [@schrepp2017ueqs] wurde unmittelbar nach der VR-Session erhoben (n = 15) und trennt zwischen **pragmatischer Qualität** (Usability/Aufgabenerfüllung) und **hedonischer Qualität** (Stimulation/Erlebniswert):
 
-**Gestikulation und soziale Interaktion:**
+| Dimension | Item (Pol 1 ↔ Pol 2) | M | SD | Einordnung |
+|---|---|---:|---:|---|
+| Pragmatisch | behindernd ↔ unterstützend | 5,67 | 0,90 | Klar unterstützend, homogen |
+| Pragmatisch | kompliziert ↔ einfach | 5,53 | 1,41 | Tendenz zu einfach, heterogen |
+| Pragmatisch | ineffizient ↔ effizient | 6,00 | 1,07 | Klar effizient |
+| Pragmatisch | verwirrend ↔ übersichtlich | **4,93** | **1,79** | Polarisiert, **höchste Streuung** |
+| Hedonisch | langweilig ↔ spannend | 6,00 | 1,20 | Klar spannend |
+| Hedonisch | uninteressant ↔ interessant | 6,33 | 0,72 | Sehr interessant, homogen |
+| Hedonisch | konventionell ↔ originell | 5,73 | 1,28 | Überwiegend originell |
+| Hedonisch | herkömmlich ↔ neuartig | **6,67** | **0,49** | Nahezu einstimmig neuartig |
 
-| Gruppe | Deiktische Gesten | Soziale Zuwendung | Annäherung | Emotionale Gesten |
-|---|---|---|---|---|
-| 1 | — | — | — | — |
-| 2 | — | — | — | — |
-| 3 | 7 | 9 | 4 | 3 |
-| 4 | 3 | 10 | 3 | 3 |
-| 5 | 2 | 6 | 1 | — |
+![UEQ-S-Ergebnisprofil der VR-Verhandlungsumgebung: Pragmatische Qualität (∅ 5,53) vs. Hedonische Qualität (∅ 6,18) bei n = 15](assets/charts/ueqs_profile.svg){#fig-ueqs-chart fig-alt="Balken- und Profildiagramm der acht UEQ-S-Items mit Mittelwerten und Standardabweichungen"}
 
-Gruppen 1 und 2 konnten bezüglich Gestikulation nicht valide codiert werden (technische Einschränkungen und frühzeitige Systemprobleme). In den auswertbaren Gruppen 3–5 wurden deiktische Gesten (zeigen, verweisen) und soziale Zuwendungen (Körper- und Kopfdrehung hin zu anderen Avataren) regelmäßig beobachtet, obwohl die Teilnehmer physisch voneinander getrennt saßen. Dies bestätigt, dass VR-Avatare natürliche Interaktionsmuster des Präsenztreffens aktivieren.
-
-**Technische Probleme:**
-
-| Gruppe | Controller-Probleme | HMD-Probleme | Fragen an Leitung |
-|---|---|---|---|
-| 1 | 3 | 1 | 3 |
-| 2 | — | — | 3 |
-| 3 | — | — | 2 |
-| 4 | 2 | — | 3 |
-| 5 | 1 | — | 1 |
-
-Technische Unterbrechungen waren in allen Gruppen vorhanden, jedoch kein dominierender Faktor. Die Fragen an die Versuchsleitung bezogen sich häufiger auf die Simulationsmechanik (Inputs, Outputs, Ziele) als auf VR-Hardware.
-
-**Flow- und Breakdown-Momente (qualitative Codes):**
-
-- *Gruppe 1:* Flow ab Runde 3 durch hitzig geführte Diskussion. Breakdown: Controller-Ausfall und Lautstärkenprobleme.
-- *Gruppe 2:* Flow durch intensive kognitive Suche nach Kausalzusammenhängen (Inputs/Outputs). Breakdown: Verwirrung durch versehentliche Nutzung der Speicherfunktion, Rollenunklarheit.
-- *Gruppe 3:* Flow ab Runde 2 durch ausgeprägte Wettbewerbsorientierung (Agenten) gegenüber dem Prinzipal. Vereinzelte Funktionsfragen, aber kein disruptives Breakdown.
-- *Gruppe 4:* Flow: Faszination durch VR-Umgebung (Neuheitsfaktor). Breakdown: Verwirrung und Langeweile durch fehlende Verständlichkeit der Simulationsvariablen.
-- *Gruppe 5:* Flow stark durch aktiven Prinzipal geleitet. Anfängliche Verwirrung über Simulation, später zielgerichtetes strategisches Handeln.
-
-**Strategische Nutzung:** In Gruppen 4 und 5 war strategisches Eigeninteresse (Nutzenmaximierung des eigenen Agenten) deutlich erkennbar. Gruppe 5 zeigte eine deutliche Ausrichtung am Unternehmensinteresse (CEO-Perspektive) kurz vor Rundenende.
+**Interpretation:** Die **hedonische Qualität (Spaß-, Reiz- und Neuheitswert: ∅ 6,18/7)** überragt die **pragmatische Qualität (Bedienbarkeit und Aufgabenerfüllung: ∅ 5,53/7)** deutlich. Die höchste Streuung bei *verwirrend ↔ übersichtlich* (SD = 1,79) deckt sich unmittelbar mit den Beobachtungsprotokollen und Interviews: Nicht die VR-Brille verwirrte die Teilnehmenden, sondern die bewusst komplexen Variablenbezeichnungen der Simulation. Für KMU gilt daher: **Eine klare, selbsterklärende Benutzerführung ist wichtiger als beeindruckende Grafik.**
 
 ---
 
-### Qualitative Inhaltsanalyse (Kurzinterviews)
+### Ergebnisse: Verhaltensbeobachtung (CIPD-Kodierung)
 
-Die qualitativen Kurzinterviews (5 Gruppen à 3 Teilnehmer = 15 Personen) wurden mittels strukturierender Inhaltsanalyse (induktives Kategoriensystem) ausgewertet. Insgesamt wurden **102 Aussagen** codiert und sechs Kategorien zugeordnet.
+Über die Aufzeichnungen des Master-Clients wurden strukturierte Verhaltens- und Prozessdaten (CIPD) kodiert. In den vollständig auswertbaren Gruppen 3 bis 5 traten natürliche Kommunikationsmuster des Präsenzmeetings zuverlässig auf, obwohl die Personen physisch getrennt saßen:
 
-**Häufigkeitsverteilung der codierten Aussagen:**
+| Gruppe | Deiktische Gesten (Zeigen) | Soziale Zuwendung (Kopf/Körper) | Annäherung | Emotionale Gesten | Controller-/HMD-Probleme | Fragen an Leitung |
+|---|---:|---:|---:|---:|---:|---:|
+| 1 | *n. a.* | *n. a.* | *n. a.* | *n. a.* | 4 | 3 |
+| 2 | *n. a.* | *n. a.* | *n. a.* | *n. a.* | 0 | 3 |
+| 3 | 7 | 9 | 4 | 3 | 0 | 2 |
+| 4 | 3 | 10 | 3 | 3 | 2 | 3 |
+| 5 | 2 | 6 | 1 | — | 1 | 1 |
 
-| Kategorie | Label | n | Anteil |
-|---|---|---|---|
-| Immersion | A | 29 | 28 % |
-| Soziale Präsenz | B | 20 | 20 % |
-| Technische Umsetzung | E | 19 | 19 % |
-| Praxispotenzial | D | 17 | 17 % |
-| Diskussionsszenario | F | 9 | 9 % |
-| Vergleich Online-Meeting | C | 8 | 8 % |
-| **Gesamt** | | **102** | **100 %** |
+*Hinweis: In den Gruppen 1 und 2 war die Gestik-Kodierung aufgrund technischer Aufzeichnungseinschränkungen nicht vollständig auswertbar.*
 
-**Immersion (n=29, 28 %)** — stärkste Kategorie
-
-Teilnehmer beschrieben wiederholt das Vergessen der realen Umgebung während der Session (*„Es ist mir erst beim Absetzen wieder eingefallen, dass ich in einem anderen Raum saß."*). Motorische Impulse wurden durch die VR-Umgebung ausgelöst (*„Ich wollte meine Hände wirklich auf dem Tisch ablegen."*). Das Stressniveau war in der Agentenrolle erhöht, beim Prinzipal eher niedrig — das Szenario verstärkt offenbar die emotionale Beteiligung je nach Rollenbelastung. Einschränkend ist ein möglicher Neuheitseffekt (alle Teilnehmer hatten kaum VR-Vorerfahrung).
-
-**Soziale Präsenz (n=20, 20 %)**
-
-Mehrheitlich positiv: das Gefühl eines gemeinsamen Raums wurde als qualitativ besser als Videocalls beschrieben. Einschränkend: Avatarmimik und subtile Körpersprache fehlten, was in Überzeugungsszenarien als Nachteil wahrgenommen wurde. Eine Stimme mit einem Avatar in Verbindung zu bringen wurde als Schlüssel für Vertrauensaufbau genannt (*„Das Vertrauen hat sich aufgebaut, nachdem man die Stimmen den Avataren zuordnen konnte."*).
-
-**Technische Umsetzung (n=19, 19 %)**
-
-Visualisierungsfeatures (z. B. dynamische Ergebnisgrafiken) wurden überwiegend positiv bewertet. Kritisch: Labels der Eingabevariablen waren unklar; die Ergebnisanzeige zu schnell. Fehlende Notizfunktion und Mimik-Übertragung wurden explizit als Mängel benannt. Die Software wurde teils als „zu spielartig" und nicht professionell genug für den Unternehmenskontext eingestuft.
-
-**Praxispotenzial (n=17, 17 %)**
-
-Genannte geeignete Szenarien: Kreativ-Workshops, Strategie-Meetings, interaktive Gruppenarbeit und Lernveranstaltungen. Klar weniger geeignet: Routine-Kommunikation und informeller Austausch (Aufwand überwiegt Mehrwert). Genannt wurden als Haupthürden: Anschaffungskosten, Rüstzeit, Schulungsaufwand und fehlendes IT-Support-Konzept.
-
-**Diskussionsszenario (n=9, 9 %)**
-
-Die Wettbewerbsdynamik des Prinzipal-Agenten-Szenarios wurde als intensiver erlebt als erwartet. VR entpersonalisiert den Wettbewerb nicht, sondern lädt ihn emotional auf. Aus Forschungsperspektive: VR-Simulationen eignen sich als Trainingsformat für strategische Verhandlungskompetenz.
-
-**Vergleich zu Online-Meetings (n=8, 8 %)**
-
-VR wurde als „intensiver" und „präsenter" als Zoom beschrieben. Fokus-Vorteil: in VR kein paralleles Handynutzen möglich (*„In Zoom kann man noch immer aufs Handy schauen, das ging hier nicht."*). Gleichzeitig: klassische Online-Meetings als niederschwelliger und alltagstauglicher eingestuft. Konsens: VR ergänzt, ersetzt nicht.
+- **Flow- und Breakdown-Dynamik:** Flow entstand meist ab Runde 2–3 durch intensiven Wettbewerb zwischen den Agenten oder aktive Moderation durch den Prinzipal. Breakdowns gingen deutlich häufiger auf Verständnisfragen zur Simulationslogik als auf Hardware-Störungen zurück.
 
 ---
 
-### Gesamtinterpretation
+### Ergebnisse: Qualitative Inhaltsanalyse (Kurzinterviews)
 
-Die empirischen Befunde zeigen konvergent: VR-Meetings erzielen im untersuchten Setting vor allem durch **Immersion**, **räumliche Ko-Präsenz** und **Neuheitswert** hohe Bewertungen. Die Nutzererfahrung ist hedonisch stark (UEQ-S ∅ 6,18/7), pragmatisch akzeptabel (∅ 5,53/7) mit einer klaren Schwachstelle bei Übersichtlichkeit.
+Die Kurzinterviews aller 15 Teilnehmenden wurden mittels strukturierender qualitativer Inhaltsanalyse ausgewertet (**102 codierte Einzelaussagen** in sechs Kategorien):
 
-**Stärken des VR-Formats (bestätigt durch mehrere Methoden):**
-- Erhöhte Immersion und situative Fokussierung (Qualitativ + UEQ-S + Beobachtung)
-- Aktivierung natürlicher Interaktionsmuster (Gesten, Zuwendung) auch ohne physischen Kontakt
-- Wettbewerbsdynamik und strategisches Verhalten werden durch VR verstärkt, nicht abgeschwächt
-- Novitätseffekt erzeugt hohe initiale Akzeptanz (UEQ-S Item 8: M=6,67)
+| Kategorie | Anzahl (n) | Anteil | Zentrale Erkenntnis |
+|---|---:|---:|---|
+| **Immersion** | 29 | 28 % | Starkes Vergessen der realen Umgebung; körperliche Reflexe (*„Ich wollte meine Hände wirklich auf dem Tisch ablegen“*) |
+| **Soziale Präsenz** | 20 | 20 % | Gemeinsames Raumgefühl klar stärker als im Videocall; fehlende Mimik bremst jedoch feine Überzeugungsarbeit |
+| **Technische Umsetzung** | 19 | 19 % | Live-Grafiken gelobt; fehlende Notizfunktion, unklare Variablenlabels und „spielartige“ Optik kritisiert |
+| **Praxispotenzial** | 17 | 17 % | Hoch für Kreativ-Workshops, Strategie-Meetings und Lernen; gering für Routine-Absprachen |
+| **Diskussionsszenario** | 9 | 9 % | Wettbewerbs- und Rollendynamik wurde durch VR emotional verstärkt, nicht entpersonalisiert |
+| **Vergleich Online-Meeting** | 8 | 8 % | Höherer Fokus (*„In Zoom kann man noch aufs Handy schauen, hier nicht“*), aber höhere Einstiegshürde |
+| **Gesamt** | **102** | **100 %** | **Konsens: VR ergänzt Videokonferenzen — ersetzt sie aber nicht** |
 
-**Einschränkungen und offene Fragen:**
-- Motion Sickness bei 38 % der Teilnehmer (Post-Test FMS > 0); ein Extremfall (FMS=20) — proaktives Screening erforderlich
-- Übersichtlichkeit der Simulationsoberfläche polarisiert (UEQ-S SD=1,79) — Szenario-Design-Problem, das VR-unabhängig gelöst werden sollte
-- Mimik- und Ausdrucksübertragung fehlt — für sensible Gespräche oder Überzeugungsprozesse kritisch
-- Neuheitseffekt (alle Teilnehmer: keine VR-Vorerfahrung) kann Positivbewertungen verzerren — Langzeitbeobachtung empfohlen
-- Stichprobe: Studierende im Erstsemester, keine KMU-Praxiserprobung; externe Validität eingeschränkt
+![Verteilung der 102 codierten Aussagen aus den qualitativen Kurzinterviews nach Kategorien](assets/charts/qualitative_categories.svg){#fig-qual-chart fig-alt="Horizontales Balkendiagramm der sechs Kategorien der qualitativen Inhaltsanalyse mit absoluten und prozentualen Anteilen"}
 
-**Implikation für den KMU-Kontext:**
-VR funktioniert im untersuchten Setting als **funktionale Erweiterung** bestehender Meetingformate — nicht als Ersatz. Besonders geeignet erscheinen: Strategie-Workshops, kollaborative Planungsprozesse, Verhandlungstrainings und interaktive Lernformate. Weniger geeignet: Routine-Kommunikation, ad-hoc-Abstimmungen und Gespräche mit hoher Anforderung an nonverbale Feinkommunikation.
+### Zwischenfazit Workshop I für den KMU-Kontext
 
----
-
-## Framework-Position und Querverweise
-
-Diese Domäne deckt im Framework folgende Sub-Knoten ab: *Evaluationsworkshop*, *Technologieakzeptanz*, *Anwendungsstudie*, *Studienergebnisse*, *Studienteilnehmer*, *Nutzerrückmeldungen*, *Methodische Triangulation*, *User Experience*.
-
-### Verbindungen zu anderen Domänen
-
-**→ Kap. 05: Wissenschaftliche Basis**
-*Technologieakzeptanz* (EU) wird mit standardisierten Kurzinstrumenten operationalisiert (ATI-S, FMS, UEQ-S; → Anhang/C_messinstrumente.md): Die ATI-Skala erfasst Technikaffinität als Moderatorvariable, der UEQ-S misst User Experience (pragmatische und hedonische Qualität). Das vollständige UTAUT-Modell (Venkatesh et al., 2003) wird als theoretischer Orientierungsrahmen genutzt (vgl. Kap. 05), konnte aber bei n=15 und begrenztem Zeitfenster nicht vollständig operationalisiert werden — die Kurzinstrumente ermöglichten eine bessere Antwortquote bei eingeschränkter Konstruktabdeckung. Die *Hypothesen* (WB, → Workshop/spieltheorie.md Abschnitt 3.9) bestimmen, welche CIPD-Variablen gemessen und wie Ergebnisse interpretiert werden.
-
-**→ Workshop/workshop_szenario.md**
-Der *Evaluationsworkshop* (EU) ist in Workshop/workshop_szenario.md vollständig dokumentiert: Szenariobeschreibung, Rollen, technische Umsetzung, Gruppenübersicht und Messinstrumente. Die vorliegende Domäne liefert den wissenschaftlichen Rahmen (was gemessen wird und warum); die Werkstattdokumentation liefert die operationale Durchführungsbeschreibung (wie es konkret ablief).
-
-**→ Workshop/spieltheorie.md**
-Das spieltheoretische Modell (→ Workshop/spieltheorie.md) ist die formale Grundlage des Experimentszenarios. Es legt die Nutzenfunktionen der Agenten, die Ressourcenallokationslogik und die Gleichgewichtsbedingungen des wiederholten Spiels fest. *Studienergebnisse* (EU) können nur dann sinnvoll interpretiert werden, wenn die theoretisch vorhergesagten Gleichgewichte bekannt sind (z. B. ob ein Agent kooperativ oder defektierend spielt).
-
-**→ Kap. 04: VR-Anwendungsszenarien**
-Die erhobenen *CIPD-Variablen* (Coded Interaction and Process Data) operationalisieren die in Kap. 04 definierten Meeting-Charakteristiken: Anzahl der technischen Unterbrechungen = Indikator für VR-Eignung; Gestikulation = Indikator für wahrgenommene Präsenz; explizite VR-Äußerungen = Indikator für Immersionsniveau. Die Messung in Kap. 06 validiert oder korrigiert die theoretischen VR-Kompatibilitätsbewertungen aus Kap. 04.
-
-**→ Kap. 07: Person und Individuum**
-*Studienteilnehmer* (EU) werden nach personenbezogenen Kriterien aus Kap. 07 ausgewählt und charakterisiert: ATI-Wert, VR-Vorerfahrung, Alter. Die heterogene Gruppenkomposition nach ATI (Kap. 07 → Kap. 06) erlaubt es, Interaktionseffekte zwischen individueller Technikaffinität und Verhandlungsoutcome zu untersuchen.
+Workshop I belegt konvergent über Fragebögen, Verhaltensbeobachtung und Interviews: **VR funktioniert im betrieblichen Kontext als fokussierende Ergänzung, nicht als genereller Ersatz für Videokonferenzen.** Die Technologie erzeugt hohe Aufmerksamkeit, räumliche Ko-Präsenz und natürliche Interaktion, stellt aber klare Anforderungen an UI-Klarheit, Motion-Sickness-Prävention und den Ausschluss von Neuheitseffekten bei langfristiger Nutzung. Einschränkend ist die externe Validität der studentischen Erstsemester-Stichprobe (n = 15) zu beachten.
 
 ---
 
-## Vergleichsstudien und Praxisbeispiele
+## Praxisexperiment H1: Smartphone-LiDAR (2024/2025, Negativbefund) & Ausblick 3DGS / TRELLIS.2
 
-Die folgenden Einträge dokumentieren verwandte empirische Untersuchungen, die als Vergleichsfolie dienen und methodische Entscheidungen begründen.
+### Zielsetzung und Versuchsaufbau (Zeitpunkt: 2024/2025)
 
----
+Im Rahmen des Projekts wurde geprüft, ob sich handelsübliche Consumer-Smartphones mit integriertem LiDAR-Sensor für einen niedrigschwelligen KMU-Workflow (*Scan → 3D-Mesh → VR*) eignen. Getestet wurden zwei Szenarien: (1) **virtuelle Produktvorstellung** kleiner Alltagsgegenstände (Tasse, Trinkglas, Kugelschreiber, Gitter-Stiftehalter, Telefonhörer) und (2) **virtuelle Gebäudetour** (Büroräume von 5–20 m²). Als Hardware dienten zwei **iPhone 15 Pro** mit der App *3D Scanner App* — bewusst gewählt, weil iPhones im Mittelstand weit verbreitet sind.
 
-**VR in Higher Education: Technology Acceptance — Fei et al. (2020)**
+### Beobachtungen: Warum reines Smartphone-LiDAR scheiterte
 
-| Eigenschaft | Wert |
-|---|---|
-| **Typ** | Forschungsprojekt (empirische Studie) |
-| **Organisation** | Universität / Hochschulkontext (China) |
-| **Branche** | Hochschulbildung |
-| **Region** | China |
-| **Link / Quelle** | Fei et al. (2020), *Journal of Educational Computing Research*, 58(7), 1243–1269 (QUELLE: fei2020virtual) |
-| **Rolle von VR** | Immersive VR-Lernumgebung für Hochschulstudierende; Messung von Technologieakzeptanz (UTAUT) und Lernoutcomes |
-| **Relevanz für EU** | Technologieakzeptanz, Studienteilnehmer (Studierende), Studienergebnisse, Methodische Triangulation (UTAUT-Survey + Lerntest) |
+In beiden Kategorien traten gravierende Qualitätsmängel auf, die einen direkten professionellen Einsatz verhinderten:
 
-**Beschreibung**: Fei et al. setzen eine vollimmersive VR-Lernumgebung im Hochschulkontext ein und erheben Technologieakzeptanz mit einem adaptierten UTAUT-Modell. Stichprobe: 168 Studierende ohne VR-Vorerfahrung. Ergebnis: Performance Expectancy ist der stärkste Prädiktor der Nutzungsintention; Effort Expectancy spielt bei technikaffinen Studierenden eine untergeordnde Rolle. Die Studie verwendet eine kombinierte Methodik (Pre/Post-Fragebogen + Lerntest + qualitative Beobachtung) — analog zur *Methodischen Triangulation* im eigenen Workshop.
+- **Detailverlust bei Feinstrukturen:** Feine Geometrien (z. B. Gitterstrukturen, Beschriftungen) überschreiten die räumliche Auflösung des Smartphone-LiDAR-Rasters.
+- **Konkave Formen und Hohlräume:** Innenflächen (z. B. Tasseninneres, Henkel, verdeckte Kanten) wurden unvollständig oder stark verzerrt erfasst.
+- **Loch-Artefakte und schwache Möbelqualität:** An glänzenden Oberflächen sowie Wand-Boden-Übergängen entstanden sichtbare Löcher im Mesh; Möbel wirkten verformt und nicht präsentationstauglich.
+- **Physikalisches Transparenzproblem:** Glasscheiben, Fenster und Trinkgläser werden von Infrarot-LiDAR-Strahlen durchdrungen statt reflektiert — sie verschwinden im Scan oder erzeugen massive Artefakte.
+- **Hoher Nachbearbeitungsaufwand:** Ohne manuelle Korrektur in 3D-Software (z. B. Blender) waren die Ergebnisse nicht vorzeigbar — damit war die Kernprämisse „einfach für Nicht-Spezialisten“ verfehlt.
 
-**Erkenntnisse**: Die Vergleichbarkeit mit dem eigenen Design ist hoch: ähnliche Stichprobe (Studierende, kein VR-Vorwissen), ähnliche Messlogik (ATI + VR-Erlebnisqualität). Im eigenen Workshop wurde der vollständige UTAUT-Fragebogen zugunsten kürzerer Instrumente (UEQ-S, ATI-S) ersetzt, was die direkte Vergleichbarkeit der Akzeptanzkonstrukte einschränkt; Fei et al. liefern jedoch den theoretischen Referenzpunkt: Gilt der Performance-Expectancy-Befund auch für strategische Verhandlungsszenarien ohne explizites Lernziel?
+::: {.callout-important title="Handlungsempfehlung (Negativbefund LiDAR-Mesh)"}
+**Direktes Smartphone-LiDAR-Scanning ist für professionelle VR-Produkt- oder Raumpräsentationen derzeit nicht empfehlenswert.** Für grobe Grundriss-Aufmaße ist es brauchbar; für hochwertige 3D-Objekte benötigen KMU bislang dedizierte Photogrammetrie (z. B. RealityCapture, Metashape) oder professionelle 3D-Laserscan-Dienstleister.
+:::
 
----
+### Technologischer Wendepunkt 2025/2026: 3D Gaussian Splatting (3DGS) & Generative 3D-KI (TRELLIS.2)
 
-**Multi-User Framework for Collaboration in VR — Greenwald et al. (2017)**
+Der Negativbefund aus 2024/2025 gilt spezifisch für klassische Polygon-Meshes aus dem Smartphone-LiDAR. Zwei technologische Durchbrüche der Jahre 2025/2026 verändern die Praxisbewertung jedoch grundlegend (@fig-lidar-vergleich):
 
-| Eigenschaft | Wert |
-|---|---|
-| **Typ** | Forschungsprojekt / Konferenzbeitrag |
-| **Organisation** | MIT Media Lab u. a. (internationales Konsortium) |
-| **Branche** | HCI / Collaborative Computing |
-| **Region** | USA / UK / Deutschland |
-| **Link / Quelle** | Greenwald et al. (2017), *12th Int. Conf. on Computer Supported Collaborative Learning (CSCL)* (QUELLE: greenwald2017multi) |
-| **Rolle von VR** | Multi-User-VR-Plattform für kollaborative Aufgaben; Untersuchung von Koordination, Kommunikation und Aufgabenerfolg |
-| **Relevanz für EU** | Anwendungsstudie, Studienteilnehmer (kollaborative Gruppen), Nutzerrückmeldungen, User Experience |
+1. **LiDAR + 3D Gaussian Splatting (3DGS):** 3DGS rekonstruiert Räume und Objekte KI-gestützt und fotorealistisch aus normalem Videomaterial. Der LiDAR-Sensor dient dabei nicht mehr als Endprodukt, sondern als **komplementäres Tiefengerüst** — er beschleunigt die Initialisierung (*Point Cloud Prior*), garantiert **absolute Maßstabstreue** und verankert kontrastarme weiße Wände, während die 48-MP-Kamera die fotorealistische Oberfläche liefert. Kommerzielle Lösungen wie *Zillow SkyTour* (Drohnenvideo zu 3D-Gebäude), native 3DGS-Unterstützung in *Chaos V-Ray 7* sowie Smartphone-Apps (*Luma AI*, *Splat Studio*) machen diesen Weg für KMU rasch zugänglich.
+2. **Generative 3D-Asset-Modelle (z. B. Microsoft TRELLIS.2):** Parallel ermöglichen moderne Open-Source-3D-Generatoren wie das Ende 2025/2026 stark weiterentwickelte **TRELLIS.2** (4-Mrd.-Parameter-Modell auf *O-Voxel*-Basis) die Erzeugung vollwertiger 3D-Objekte aus einzelnen Fotos oder Textbeschreibungen binnen Sekunden bis einer Minute — inklusive realistischer Oberflächenmaterialien (*PBR*: Metall, Rauheit und sogar **Transparenz/Glas**, genau jener Schwachstelle, an der reines LiDAR physikalisch scheiterte!).
+3. **Verbessertes 3D-Raumverständnis neuer KI-Modelle:** Jüngste multimodale KI-Generationen (wie *GPT-6.3 Astra* und vergleichbare Spatial-AI-Systeme) verstehen dreidimensionale Raumbeziehungen, Objektanordnungen und Perspektiven spürbar präziser — ein unmittelbarer Beschleuniger für interaktive VR-Assistenten und automatisierte Szenenaufbereitung.
 
-**Beschreibung**: Greenwald et al. entwickeln und testen ein Framework für Multiplayer-VR-Collaboration: mehrere Nutzer bearbeiten gemeinsam physisch-räumliche Aufgaben in derselben VR-Welt. Zentrale Befunde: Räumliches Audio und persistente virtuelle Objekte erhöhen Koordinationsqualität signifikant. Körpersprache (Avatar-Gesten) wird von Teilnehmern aktiv zur Kommunikation genutzt — auch ohne explizites Training. Diese Befunde sind direkt relevant für das eigene Workshop-Design, das auf räumliche Co-Präsenz am virtuellen Konferenztisch setzt.
-
-**Erkenntnisse**: Die Studie begründet eine Designentscheidung des eigenen Workshops: die räumliche Anordnung der Avatare am elliptischen Tisch mit klarer Prinzipal-Agenten-Positionierung. Greenwald et al. zeigen, dass räumliche Hierarchie in VR intuitiv von Teilnehmern gelesen wird — was die Glaubwürdigkeit des Szenarios erhöht. Zugleich liefert die Studie Benchmark-Werte für Koordinationszeit und Fehlerrate, gegen die eigene Beobachtungen verglichen werden können.
+![Prinzip-Vergleich: Vier Wege von der realen Umgebung ins VR-Erlebnis — Aufwand, Qualität, Bewegungsfreiheit und KMU-Reife (Stand Ende 2026)](assets/charts/lidar_vs_3dgs_vs_360.svg){#fig-lidar-vergleich fig-alt="Vergleichende Prinzip-Skizze der vier 3D-Erfassungsmethoden: Smartphone-LiDAR, 360°-Fotografie, LiDAR + 3DGS und Generative 3D-KI wie TRELLIS.2"}
 
 ---
 
-**Assessing VR Assessment Metrics — Langer et al. (2020)**
+## Methodenreflexion: Consumer-EEG zur Stressmessung (Muse S — Negativbefund)
 
-| Eigenschaft | Wert |
-|---|---|
-| **Typ** | Systematischer Review (Forschungsprojekt) |
-| **Organisation** | Deutsche Sporthochschule Köln u. a. |
-| **Branche** | VR-Forschungsmethodologie |
-| **Region** | Deutschland |
-| **Link / Quelle** | Langer et al. (2020), *Virtual Reality*, 24(4), 611–623 (QUELLE: langer2020we) |
-| **Rolle von VR** | Kritische Metaanalyse der Messinstrumente, die in VR-Studien eingesetzt werden |
-| **Relevanz für EU** | Methodische Triangulation, Evaluation (Selbstreflexion der Messmethodik) |
+Im Zuge der Versuchsplanung wurde geprüft, ob sich Stress und kognitive Belastung während VR-Verhandlungen objektiv über ein günstiges Consumer-EEG-Stirnband (**Muse S**, InteraXon) messen lassen. Nach systematischer Prüfung wurde dieser Ansatz **begründet verworfen**:
 
-**Beschreibung**: Langer et al. analysieren 119 VR-Studien und zeigen, dass 70 % selbstentwickelte oder unstandardisierte Messinstrumente verwenden — was Vergleichbarkeit und Replikation erschwert. Die Autoren empfehlen standardisierte Skalen: für Präsenz den IPQ (Igroup Presence Questionnaire), für Usability den SUS (System Usability Scale) oder den UIQ. Für Motion Sickness empfehlen sie den FMS oder den SSQ (Simulator Sickness Questionnaire). Das eigene Experiment folgt diesen Empfehlungen (ATI-Kurzskala, FMS, UIQ) und ist damit methodisch auf der Höhe des Fachs.
+1. **Konzeptionelle Fehlanpassung:** Das Muse S ist auf Ruhe- und Meditationszustände kalibriert, nicht auf aktive, kognitiv komplexe Interaktionsaufgaben.
+2. **Kanalzahl und Bewegungsartefakte:** Mit nur 4 Elektroden (Fp1, Fp2, TP9, TP10) statt der in der Stressforschung üblichen 32–64 Kanäle überlagern Kopfbewegungen und Muskelaktivität (EMG) im VR-Meeting das schwache EEG-Signal massiv.
+3. **Fehlende synchrone VR-Anbindung:** Eine zeitsynchrone Kopplung von EEG-Daten und VR-Verhandlungsereignissen hätte erhebliche Middleware-Entwicklung bei unzureichender Signalqualität erfordert.
 
-**Erkenntnisse**: Der Review liefert die Begründung für die Wahl der eigenen Messinstrumente: FMS statt SSQ (kürzer, valide), UIQ statt Selbstentwicklung (standardisiert). Gleichzeitig benennt Langer et al. eine zentrale Schwäche vieler VR-Studien — fehlende Triangulation —, die das eigene Design mit dem qualitativen Kurzinterview (CIPD-Kodierung + Befragung) explizit adressiert.
+**Ausblick für KMU und Folgeforschung:** Für betriebliche VR-Evaluationen ist Consumer-EEG ungeeignet. Realistischere physiologische Alternativen sind **Herzratenvariabilität (HRV)** per Brustgurt sowie — künftig besonders vielversprechend — in Enterprise-Headsets **integriertes Eye-Tracking** (Pupillendurchmesser als Belastungsindikator ohne Zusatzhardware, z. B. Varjo XR-4), sofern datenschutz- und mitbestimmungsrechtliche Vorgaben (Kap. 8 & 10) gewahrt bleiben.
+
+---
+
+## Übertragene Praxisfallstudien aus Vorläuferprojekten (anonymisiert)
+
+Ergänzend zu den Kernexperimenten dieses Projekts fließen zwei übertragbare Praxiserfahrungen aus vorangegangenen Transferprojekten am Standort Flensburg ein (Partnernamen vorbehaltlich abschließender Freigabe anonymisiert):
+
+### Fallstudie A: 360°-Fotografie als niedrigschwellige Objekt- und Bootsinspektion
+
+Als pragmatischer Gegenentwurf zum fehleranfälligen LiDAR-Scanning (H1) wurde gemeinsam mit einem **regionalen Sportbootgutachter aus Schleswig-Holstein** erprobt, wie sich ein Motorboot mittels sphärischer 360°-Fotografie (*Insta360*-Kamera) für VR-gestützte Ferninspektionen aufbereiten lässt.
+
+- **Umsetzung in Unity:** Equirektangulare 360°-Aufnahmen verschiedener Positionen (u. a. Cockpit, Vorschiff, Maschinenraum) wurden als **Skybox** eingebunden. Über **Points of Interest (POI)** lassen sich Befunde, technische Details und Zustandsbewertungen direkt im Sichtfeld verankern; eine **Controller-Navigation nach dem Street-View-Prinzip** erlaubt das schrittweise Begehen der Aufnahmepositionen.
+- **Erkenntnis für KMU:** Wo es um die visuelle Dokumentation eines realen Ist-Zustands geht (Schadensgutachten, Immobilien, Anlagenbegehungen, Onboarding), bietet 360°-Fotografie mit minimaler Hardware und ohne 3D-Modellierungs-Know-how einen sofort produktiv nutzbaren Einstieg. Die Grenze liegt dort, wo freie 3D-Bewegung um Objekte herum oder millimetergenaue Geometrieprüfung erforderlich ist.
+
+### Fallstudie B: Virtuelles Messeszenario und Gestenperzeptionstest
+
+In einem weiteren Transferprojekt mit **regionalen Industrie-, Marketing- und Medienpartnern aus dem Raum Flensburg** wurde eine Unity-basierte virtuelle Messehalle aufgebaut, in der Unternehmen Produkte anhand vorhandener 3D-Modelle an virtuellen Messeständen präsentierten.
+
+Ein strukturiertes Begleitexperiment innerhalb der Messehalle untersuchte eine für VR-Messen und Meetings zentrale Praxisfrage: **Können Teilnehmende Gesten korrekt erkennen, wenn Consumer-VR-Avatare nur Kopf und zwei Hände darstellen (ohne Arme und Torso)?**
+
+- **Versuchsprotokoll:** Fünf Personen in farbkodierten Minimal-Avataren führten in zwei Runden strukturierte Gestenbeschreibungen mit Bestätigungsschleife durch — systematisch variiert nach kurzer (~2,5 m) und größerer Distanz (~6,5 m) sowie mit Rollenwechsel zwischen Moderator und Beschreibendem.
+- **Empirisches Ergebnis (N = 12 Auswertungsdurchläufe, 45 Gesten):** Alle 45 gezeigten Gesten wurden korrekt erkannt (**0 % Fehlerquote**).
+- **Erkenntnis für KMU:** Selbst minimalistische Avatare (Kopf + Hände) transportieren räumliche Zeige- und Haltungsgesten über mehrere Meter hinweg überraschend zuverlässig. Für einfache Produkt- und Messepräsentationen ist daher kein teures Full-Body-Tracking erforderlich; entscheidend bleiben jedoch saubere 3D-Produktmodelle auf Ausstellerseite.
+
+---
+
+## Abschlussstudie (Workshop II, Ende 2026): Lokaler KI-Voice-Avatar als Verhandlungspartner
+
+Aufbauend auf den Befunden aus Workshop I (November–Dezember 2025) wird die Unity-Verhandlungsplattform im abschließenden Experiment (**Durchführung Ende 2026**) um eine zentrale Innovation erweitert: **Die Rolle des Prinzipals (CEO) wird durch einen lokal betriebenen, multimodalen KI-Sprachagenten übernommen.** Damit adressiert das Projekt gezielt zwei KMU-relevante Zukunftsfragen: (1) Wie verändern KI-Avatare soziale Präsenz, Vertrauen und Verhandlungsstrategien im Vergleich zu menschlichen Gesprächspartnern? (2) Lässt sich ein reaktionsschneller Sprach-Avatar **vollständig lokal und DSGVO-konform** (ohne US-Cloud-APIs) betreiben?
+
+*Zeitliche Einordnung:* Das hier dokumentierte Setup nutzt bewusste lokale Open-Weights-Modelle (Apple MLX) zur Sicherung voller Datenhoheit. Gleichzeitig versprechen neueste Frontier-KI-Modelle Ende 2026 (wie etwa *GPT-6.3 Astra* mit deutlich verbessertem 3D-Raum- und Kontextverständnis), dass KI-Avatare künftig nicht nur Sprache und strukturierte JSON-Werte verarbeiten, sondern virtuelle 3D-Räume, Gesten und Blickrichtungen der Teilnehmenden unmittelbar mitverstehen können. Workshop II liefert damit die empirische Basis genau an diesem technologischen Übergang.
+
+### Technische Architektur: Episodischer Multi-User-VR-Voice-Agent
+
+Um Datenschutz, geringe Latenz und stabile Mehrrunden-Verhandlungen mit zwei gleichzeitig anwesenden menschlichen Agenten zu gewährleisten, wurde ein vollständig lokaler Inferenz-Stack auf Apple Silicon (**Mac Studio M3 Ultra, 512 GB Unified Memory**) konzipiert:
+
+![Systemarchitektur des lokalen KI-Voice-Agents für Workshop II: Unity-Client, FastAPI/Silero-VAD-Middleware, Mistral-Voxtral-24B und episodische Zustandssicherung via Llama-3-70B](assets/charts/ki_avatar_architecture.svg){#fig-ki-architektur fig-alt="Architekturdiagramm des lokalen Multi-User-VR-Voice-Agents mit Unity, FastAPI, Silero VAD, Voxtral-24B und Llama-3-70B"}
+
+Die Architektur löst vier technische Kernherausforderungen produktiver KI-VR-Meetings:
+
+1. **Multimodale Echtzeitverarbeitung (Audio + JSON):** Ein lokal laufendes End-to-End-Voice-Modell (`Mistral-Voxtral-24B-Instruct`, MLX-quantisiert) verarbeitet gesprochene Sprache der Teilnehmenden und strukturierte Spiel-/Maschinenzustände (JSON aus Unity) im selben Kontextfenster.
+2. **Multi-Speaker-Trennung über Hardware-Kanäle:** Die Mikrofone von Agent A und Agent B werden getrennt gestreamt; `Silero VAD` (< 2 ms Latenz) in einer `FastAPI`-Middleware erkennt aktive Sprecher, unterdrückt Übersprechen und markiert Sprecherwechsel sauber.
+3. **Aktive Unterbrechung (Preemption):** Meldet Unity ein kritisches Zustandsereignis (z. B. Gebotsabgabe oder Rundenende), bricht die Middleware laufende Audio-Generierung sofort ab (`StopGeneration`), damit der KI-Avatar verzögerungsfrei reagiert.
+4. **Überlappendes episodisches Gedächtnis (Rolling 5-Minute Reset):** Um Latenzspitzen und Kontext-Aufblähung über 4–5 Verhandlungsrunden zu vermeiden, fasst ein parallel im Arbeitsspeicher gehaltenes Textmodell (`Meta-Llama-3-70B-Instruct`) ab Minute 4 den bisherigen Verlauf im Hintergrund zusammen und initialisiert den KV-Cache der Folgerunde nahtlos mit dem kompakten `STATE_INJECT`.
+
+### Erweitertes Evaluationsdesign (Workshop II)
+
+Gegenüber Workshop I werden zwei zentrale methodische Erweiterungen umgesetzt:
+
+- **Direkter Vergleich Mensch-Prinzipal vs. KI-Prinzipal:** Überprüfung ausgewählter Hypothesen (H1–H18, insbesondere Vertrauen, Cheap Talk, soziale Präsenz und wahrgenommene Fairness) in Mensch–Mensch–KI-Konstellationen.
+- **Vollständige UTAUT-Integration:** Da Zeitbudget und Ablauf nach Workshop I stabil erprobt sind, wird der Erhebungsrahmen um zentrale UTAUT-Konstrukte (Performance Expectancy, Effort Expectancy, Nutzungsintention) ergänzt.
+
+::: {.callout-note title="Ergebnis-Slot Workshop II (in Auswertung)"}
+**Status:** Die Durchführung und Datenaufbereitung des abschließenden KI-Avatar-Workshops befinden sich aktuell im Abschluss. Die quantitativen und qualitativen Auswertungen (Vergleich UEQ-S, FMS, UTAUT-Skalen, Verhaltensbeobachtung und Interview-Kategorien zwischen Workshop I und Workshop II) werden unmittelbar nach Finalisierung an dieser Stelle ergänzt und in der Online-Ausgabe unter [www.tillalbert.de/vr-handbuch/](https://www.tillalbert.de/vr-handbuch/) sowie in Version 1.0 des PDFs veröffentlicht.
+:::
+
+---
+
+## Einordnung anhand externer Vergleichsstudien
+
+| Studie / Projekt | Fokus & Stichprobe | Relevanz für unsere Empirie |
+|---|---|---|
+| **API-KMU (Teichmann et al., 2023)** [@teichmann2023vr] | BMBF-Feldstudie zur Gestaltung und Evaluation von VR-Weiterbildungsräumen in zwei deutschen KMU | Bestätigt praxisnah: Didaktische Einbettung, UI-Klarheit und organisatorische Unterstützung sind entscheidender als maximale Grafikpracht. |
+| **Greenwald, Corning & Maes (2017)** [@greenwald2017multi] | Multi-User-VR-Kollaborationsframework (MIT Media Lab, CSCL 2017) | Belegt den Wert von räumlichem Audio, geteilten Objekten und spontaner Avatar-Gestik — deckt sich unmittelbar mit unseren CIPD-Befunden. |
+| **Moser et al. (2020)** [@moser2020vr] | Experiment zu Gruppenentscheidungen in VR vs. Video vs. F2F (n = 174) | Bestätigt unsere Beobachtung, dass fehlende Avatar-Mimik die soziale Präsenz begrenzt, ohne die sachliche Entscheidungsqualität zu zerstören. |
+| **Keshavarz & Hecht (2011) / Schrepp et al. (2017)** [@keshavarz2011fms; @schrepp2017ueqs] | Validierungsstudien zu FMS (0–20) und UEQ-S (8 Items) | Methodische Grundlage unserer kurzen, hochakzeptierten Erhebungsbatterie im Feldexperiment. |

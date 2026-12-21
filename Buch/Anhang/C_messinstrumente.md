@@ -2,28 +2,26 @@
 title: "Messinstrumente des Workshops"
 ---
 
-## Eingesetzte Messinstrumente (Workshop April 2026)
+## Eingesetzte Messinstrumente (Workshop I, November–Dezember 2025)
 
-Aus Gründen der Durchführbarkeit — kurze Interventionszeit, Stichprobengröße n=15, primärer Fokus auf das Spielexperiment — wurden statt eines vollständigen UTAUT-Fragebogensets (Venkatesh et al., 2003) standardisierte **Kurzinstrumente** eingesetzt. Dies erhöhte die Antwortquote und reduzierte Ermüdungseffekte, schränkt jedoch die Aussagekraft bezüglich vollständiger Technologieakzeptanzprognosen ein (vgl. Kap. 05, Abschnitt „Methodische Implikationen").
+Aus Gründen der Durchführbarkeit — kurze Interventionszeit, Stichprobengröße n = 15, primärer Fokus auf das Verhandlungsexperiment — wurden statt einer vollständigen UTAUT-Fragebogenbatterie [@venkatesh2003] standardisierte, international validierte **Kurzinstrumente** eingesetzt. Dies sicherte eine hohe Antwortquote und verhinderte Ermüdungseffekte vor der eigentlichen Verhandlung, schränkt jedoch die direkte Vorhersage langfristiger Adoptionsentscheidungen ein (vgl. Kap. 5).
 
-**Übersicht der Erhebungsphasen:**
+| Zeitpunkt | Instrument | Erfasstes Konstrukt | Dauer |
+|---|---|---|---:|
+| Pre-Test | **ATI-S** (3 Items) | Technikaffinität (Moderator) | ca. 2 min |
+| Pre-Test | **FMS** (Pre) | Simulator Sickness Baseline | ca. 1 min |
+| Während VR | **CIPD-Protokoll** | Interaktion, Gesten, Störungen | laufend |
+| Post-Test | **FMS** (Post) | Simulator Sickness nach VR | ca. 1 min |
+| Post-Test | **UEQ-S** (8 Items) | User Experience (pragmatisch + hedonisch) | ca. 3 min |
+| Post-Test | **Kurzinterview** | Erleben, Praxispotenzial, Vergleich zu Video | ca. 5–8 min |
 
-| Zeitpunkt | Instrument | Konstrukt |
-|---|---|---|
-| Pre-Test | ATI-S (3 Items) | Technikaffinität (Moderator) |
-| Pre-Test | FMS (Kurzform) | Simulator Sickness Baseline |
-| Post-Test | FMS (Kurzform) | Simulator Sickness nach VR |
-| Post-Test | UEQ-S (8 Items) | User Experience (pragm. + hedon.) |
-| Beobachtung | CIPD-Protokoll | Interaktion, Gesten, Verhalten |
-| Qualitativ | Kurzinterview | Erleben, Praxispotenzial, Vergleich |
+*Alle Fragebögen wurden pseudonymisiert über einen selbstgenerierten Teilnehmercode zugeordnet.*
 
 ---
 
 ## ATI-S — Affinity for Technology Interaction (Kurzskala)
 
-Die ATI-Kurzskala (3 Items) erfasst die individuelle Technikaffinität als stabiles Persönlichkeitsmerkmal. Sie dient als Moderatorvariable: Teilnehmer mit hoher Technikaffinität gewöhnen sich schneller an VR-Interfaces und zeigen weniger Nutzungswiderstände.
-
-**Skala:** 6-stufige Likert-Skala (1 = stimme gar nicht zu, 6 = stimme voll zu)
+Die ATI-Kurzskala (3 Items aus der validierten ATI-Skala nach Franke, Attig & Wessel) [@franke2019ati] misst die individuelle Technikaffinität auf einer **6-stufigen Likert-Skala** (1 = *stimme gar nicht zu* bis 6 = *stimme voll zu*):
 
 | Nr. | Item |
 |---|---|
@@ -31,124 +29,63 @@ Die ATI-Kurzskala (3 Items) erfasst die individuelle Technikaffinität als stabi
 | ATI-2 | Ich probiere gerne die Funktionen neuer technischer Systeme aus. |
 | ATI-3 | Ich teste gerne neue Technik, auch wenn sie noch nicht perfekt ist. |
 
-**Auswertung:** Mittelwert über alle 3 Items. Hohe Werte (≥ 4,5) indizieren hohe Technikaffinität; niedrige Werte (≤ 2,5) indizieren geringe Affinität.
-
-**Quelle:** Franke et al. (2019), *International Journal of Human-Computer Studies*; deutsche Validierung.
-
-**Methodische Einschränkung:** 3 Items ermöglichen keine Subskalen-Differenzierung. Der Kurzwert ist für Gruppenvergleiche und Moderationsanalysen geeignet, aber nicht für präzise Persönlichkeitsdiagnostik.
+**Auswertung:** Mittelwert über alle 3 Items. Hohe Werte (≥ 4,5) indizieren hohe Technikaffinität; niedrige Werte (≤ 2,5) geringe Affinität.
 
 ---
 
-## FMS — Fast Motion Sickness Scale (Kurzform)
+## FMS — Fast Motion Sickness Scale
 
-Der FMS wird **vor und nach** dem VR-Experiment erhoben. Die Differenz (Post − Pre) zeigt den durch die VR-Nutzung ausgelösten Sickness-Effekt.
+Die **Fast Motion Sickness Scale (FMS)** nach Keshavarz und Hecht [@keshavarz2011fms] erfasst VR-induziertes Unwohlsein ökonomisch auf einer **21-stufigen Skala von 0 bis 20** (0 = *keine Übelkeit / keinerlei Beschwerden*, 20 = *maximale Übelkeit / Abbruch*).
 
-**Skala:** 0–20 (0 = keine Symptome, 20 = maximale Übelkeit/Schwindel)
+| Nr. | Item | Skala |
+|---|---|---|
+| FMS-1 | Wie stark empfinden Sie aktuell allgemeines Unwohlsein, Schwindel oder Übelkeit? | 0 – 20 |
 
-| Nr. | Item |
-|---|---|
-| FMS-1 | Allgemeines Unwohlsein (0–20) |
-
-> **Hinweis:** Der im Workshop eingesetzte FMS ist ein Einzel-Item-Instrument aus dem Umfeld des SSQ (Simulator Sickness Questionnaire). Die im Ergebnisbericht (Kap. 06) genannte 16-Item-Variante ist eine erweiterte Fassung für detailliertere Symptomerfassung; im Workshop selbst wurde die Kurzversion (Summen-Symptomskala 0–20) eingesetzt.
-
-**Quelle:** Weech et al. (2019), *Frontiers in Virtual Reality*; Langer et al. (2020) empfehlen FMS für VR-Studien als kürzer als SSQ bei vergleichbarer Validität.
-
-**Methodische Einschränkung:** Einzel-Item-Instrumente haben geringere interne Reliabilität als Mehritem-Skalen. Für Screeningzwecke im Feldexperiment ausreichend; für klinische Sickness-Diagnose nicht geeignet.
+Die Differenz (*Post − Pre*) misst den durch die VR-Exposition ausgelösten Belastungseffekt. Gegenüber dem 16-Item-Simulator-Sickness-Questionnaire (SSQ) [@kennedy1993ssq] eignet sich der FMS besonders für schnelle Feld- und Workshop-Screenings.
 
 ---
 
 ## UEQ-S — User Experience Questionnaire Short
 
-Der UEQ-S (8 Items) wurde nach dem Experiment erhoben. Er erfasst zwei Dimensionen der User Experience:
-
-**Skala:** 7-stufige Bipolar-Skala (semantisches Differential, z. B. „behindernd ↔ unterstützend")
+Der **UEQ-S** nach Schrepp, Hinderks und Thomaschewski [@schrepp2017ueqs] erfasst nach der Nutzung auf einer **7-stufigen bipolaren Skala** (semantisches Differential) zwei zentrale UX-Dimensionen:
 
 ### Pragmatische Qualität (Usability, Items 1–4)
 
-| Nr. | Pol 1 | Pol 2 |
+| Nr. | Linker Pol (1) | Rechter Pol (7) |
 |---|---|---|
 | UEQ-1 | behindernd | unterstützend |
 | UEQ-2 | kompliziert | einfach |
 | UEQ-3 | ineffizient | effizient |
 | UEQ-4 | verwirrend | übersichtlich |
 
-### Hedonische Qualität (Stimulation/Novität, Items 5–8)
+### Hedonische Qualität (Stimulation & Novität, Items 5–8)
 
-| Nr. | Pol 1 | Pol 2 |
+| Nr. | Linker Pol (1) | Rechter Pol (7) |
 |---|---|---|
 | UEQ-5 | langweilig | spannend |
 | UEQ-6 | uninteressant | interessant |
 | UEQ-7 | konventionell | originell |
 | UEQ-8 | herkömmlich | neuartig |
 
-**Auswertung:** Mittelwert je Subskala (1–7). Benchmark-Vergleich mit dem UEQ-S-Datensatz (> 5.000 Bewertungen) möglich.
-
-**Quelle:** Schrepp et al. (2017), *Journal of Open Access to Science*; Laugwitz et al. (2008).
-
-**Methodische Einschränkung:** Der UEQ-S erfasst keine Nutzungsintention und deckt UTAUT-Konstrukte (Social Influence, Facilitating Conditions) nicht ab. Er ist auf die Momentaufnahme der Nutzungserfahrung beschränkt, nicht auf Adoptionsentscheidungen.
-
 ---
 
 ## CIPD-Protokoll — Coded Interaction and Process Data
 
-Die Verhaltensbeobachtung erfolgte durch strukturierte Kodierung von Videoaufnahmen und Live-Beobachtung durch einen externen Beobachter.
+Anhand der Master-Client-Aufzeichnungen wurden beobachtbare Interaktions- und Prozessvariablen strukturiert kodiert:
 
-**Kodierte Variablen:**
-
-| Variable | Typ | Beschreibung |
+| Variable | Erfassungsart | Beschreibung |
 |---|---|---|
-| Deiktische Gesten | Häufigkeit | Zeige- und Verweisbewegungen in VR |
-| Soziale Zuwendung | Häufigkeit | Körper-/Kopfdrehung zum Sprecher |
-| Annäherungsbewegungen | Häufigkeit | Bewegung des Avatars auf andere zu |
-| Emotionale Gesten | Häufigkeit | Armheben, Schulterzucken etc. |
-| Controller-Probleme | Häufigkeit | Verlust der Kontrolle, Verbindungsabbruch |
-| HMD-Probleme | Häufigkeit | Tracking-Verlust, Displayfehler |
-| Fragen an Leitung | Häufigkeit | Verwirrung über Szenario oder VR |
-
-**Methodische Einschränkung:** CIPD-Daten aus Gruppen 1 und 2 konnten wegen technischer Einschränkungen nicht vollständig ausgewertet werden. Interrater-Reliabilität wurde nicht formal geprüft (Einzelkodierer). Verhaltensbeobachtung ergänzt Fragebogendaten, ersetzt sie aber nicht.
+| Deiktische Gesten | Häufigkeit | Zeige- und Verweisbewegungen im VR-Raum |
+| Soziale Zuwendung | Häufigkeit | Kopf- und Körperdrehung zum aktiven Sprecher |
+| Annäherungsbewegungen | Häufigkeit | Räumliche Bewegung des Avatars auf andere zu |
+| Emotionale Gesten | Häufigkeit | Armheben, Schulterzucken, emphatische Gestik |
+| Controller- / HMD-Probleme | Häufigkeit | Bedienfehler, Verbindungs- oder Tracking-Störungen |
+| Fragen an Versuchsleitung | Häufigkeit | Rückfragen zu Spielmechanik oder VR-Bedienung |
 
 ---
 
-## Qualitatives Kurzinterview
+## Qualitatives Kurzinterview & Erweiterung für Workshop II
 
-Nach dem Experiment wurden alle 15 Teilnehmer in strukturierten Kurzinterviews befragt (5 Gruppen à 3 Personen).
+Der halbstrukturierte Interviewleitfaden deckte vier Themenfelder ab: (1) initiales Bauchgefühl, (2) Vergleich zu klassischen Videokonferenzen, (3) Usability und Arbeitswert sowie (4) Praxisübertragbarkeit und Hürden im Mittelstand. Die Auswertung erfolgte mittels strukturierender qualitativer Inhaltsanalyse (102 codierte Aussagen in 6 Kategorien, Kap. 6).
 
-**Leitfaden-Kategorien:**
-
-1. Initiales Bauchgefühl (erste Reaktion auf die VR-Erfahrung)
-2. Vergleich mit traditionellen Videokonferenzen (Zoom, Teams)
-3. Usability und Arbeitswert (Bedienbarkeit, Nützlichkeit für Meetings)
-4. Übertragbarkeit auf die Praxis (Hürden, geeignete Szenarien)
-
-**Auswertung:** Strukturierende qualitative Inhaltsanalyse (induktives Kategoriensystem); 102 codierte Aussagen, 6 Kategorien (vgl. Kap. 06, Abschnitt „Qualitative Inhaltsanalyse").
-
----
-
-## Hinweise zur Durchführungsreihenfolge
-
-| Schritt | Zeitpunkt | Instrument | Dauer |
-|---|---|---|---|
-| 1 | Vor VR | ATI-S | ca. 2 min |
-| 2 | Vor VR | FMS (Pre) | ca. 1 min |
-| 3 | Während VR | CIPD-Beobachtung | laufend |
-| 4 | Nach VR | FMS (Post) | ca. 1 min |
-| 5 | Nach VR | UEQ-S | ca. 3 min |
-| 6 | Nach VR | Kurzinterview | ca. 5–8 min |
-
-**Alle Instrumente werden anonym ausgewertet.** Zuordnung von Pre- und Post-Messungen erfolgt über einen selbstgenerierten Code (z. B. erste 2 Buchstaben des Geburtsorts + Geburtstag).
-
----
-
-## Abgrenzung zum UTAUT-Modell
-
-Das UTAUT (Venkatesh et al., 2003) wurde als Referenzrahmen für Technologieakzeptanz geprüft, aber im Workshop nicht vollständig eingesetzt. Die folgende Tabelle zeigt die Abdeckung:
-
-| UTAUT-Konstrukt | Im Workshop gemessen? | Ersatz / Proxy |
-|---|---|---|
-| Performance Expectancy | Nein (direkt) | UEQ-S Nützlichkeit (indirekt) |
-| Effort Expectancy | Nein (direkt) | UEQ-S Usability (indirekt) |
-| Social Influence | Nein | — |
-| Facilitating Conditions | Nein | — |
-| Nutzungsintention | Nein | — |
-
-**Empfehlung für Folgestudien:** Um Adoptionsprognosen zu ermöglichen, sollte eine Nachbefragung (4–6 Wochen nach dem Workshop) mit einem adaptierten UTAUT-2-Kurzfragebogen (Venkatesh et al., 2012; ~12 Items) durchgeführt werden. UTAUT-2 enthält zusätzlich *Hedonic Motivation* und *Habit* als Prädiktoren — besonders relevant für VR, da der hedonische Aspekt in vorliegenden Daten (UEQ-S hedonisch ∅ 6,18) besonders ausgeprägt ist.
+**Erweiterung im Folge-Workshop (Workshop II — KI-Avatar):** Aufbauend auf dem stabilen Zeitbudget aus Workshop I wird die Erhebungsbatterie um ausgewählte **UTAUT-/UTAUT2-Konstrukte** (*Performance Expectancy*, *Effort Expectancy*, *Hedonic Motivation*, *Behavioral Intention*) [@venkatesh2003; @venkatesh2012utaut2] erweitert, um direkte Technologieakzeptanz-Prognosen zu ermöglichen.

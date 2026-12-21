@@ -4,9 +4,9 @@ title: "Branchenspezifische Checklisten"
 
 ## Einleitung
 
-Die Implementierung von Virtual Reality (VR) in Unternehmen verspricht signifikante Vorteile in Bereichen wie Produktivität, Schulung und Kundeninteraktion (QUELLE: eckhardt2023). Jedoch stehen insbesondere kleine und mittlere Unternehmen (KMU) vor der Herausforderung, VR effektiv und effizient in ihre spezifischen Geschäftsprozesse zu integrieren.
+Die Implementierung von Virtual Reality (VR) in Unternehmen verspricht signifikante Vorteile (z. B. Produktivität, Schulung und Kundeninteraktion) [@wohlgenannt2020virtual]. Jedoch stehen insbesondere kleine und mittlere Unternehmen (KMU) vor der Herausforderung, VR effektiv und effizient in ihre spezifischen Geschäftsprozesse zu integrieren.
 
-Die Komplexität dieser Aufgabe ergibt sich aus der Vielfalt der VR-Anwendungen, den unterschiedlichen technischen Anforderungen und den branchenspezifischen Besonderheiten (QUELLE: slater2016). Was in einem Industriezweig als Best Practice gilt, kann in einem anderen irrelevant oder sogar hinderlich sein.
+Die Komplexität dieser Aufgabe ergibt sich aus der Vielfalt der VR-Anwendungen, den unterschiedlichen technischen Anforderungen und den branchenspezifischen Besonderheiten [@slater2016enhancing]. Was in einem Industriezweig als Best Practice gilt, kann in einem anderen irrelevant oder sogar hinderlich sein.
 
 Die folgenden Checklisten sind auf die besonderen Bedürfnisse und Herausforderungen verschiedener Sektoren zugeschnitten. Sie unterstützen KMU dabei, den Implementierungsprozess zu strukturieren, potenzielle Fallstricke zu vermeiden und den maximalen Nutzen aus VR-Technologien zu ziehen.
 
@@ -14,7 +14,7 @@ Die folgenden Checklisten sind auf die besonderen Bedürfnisse und Herausforderu
 
 ## Checkliste für die Fertigungsindustrie
 
-Die Fertigungsindustrie steht vor der Herausforderung, Produktionsprozesse zu optimieren, Innovationszyklen zu verkürzen und gleichzeitig die Produktqualität zu verbessern. VR-Technologien versprechen, diese Ziele durch verbesserte Visualisierung, Simulation und Schulung zu unterstützen (QUELLE: berg2017).
+Die Fertigungsindustrie steht vor der Herausforderung, Produktionsprozesse zu optimieren, Innovationszyklen zu verkürzen und gleichzeitig die Produktqualität zu verbessern. VR-Technologien versprechen, diese Ziele durch verbesserte Visualisierung, Simulation und Schulung zu unterstützen [@berg2017].
 
 | Bereich | Checkpunkte |
 |---|---|
@@ -42,16 +42,16 @@ Die Fertigungsindustrie steht vor der Herausforderung, Produktionsprozesse zu op
 
 **Besonders hervorzuheben:**
 
-1. **Produktdesign:** VR ermöglicht eine immersive und kollaborative Designumgebung, die den Innovationsprozess beschleunigen kann (QUELLE: berg2017).
+1. **Produktdesign:** VR ermöglicht eine immersive und kollaborative Designumgebung, die den Innovationsprozess beschleunigen kann [@berg2017].
 2. **Fertigungsplanung:** Durch VR-basierte Layoutplanung und Prozesssimulation können Fertigungsunternehmen Ineffizienzen frühzeitig erkennen und beheben.
-3. **Qualitätskontrolle:** VR-gestützte Fehleranalyse und virtuelle Inspektionsverfahren können die Produktqualität signifikant verbessern (QUELLE: eckhardt2023).
-4. **Mitarbeiterschulung:** VR-Trainingsmodule ermöglichen sicheres und effektives Lernen, insbesondere für komplexe oder gefährliche Aufgaben (QUELLE: slater2016).
+3. **Qualitätskontrolle:** VR-gestützte Fehleranalyse und virtuelle Inspektionsverfahren können die Produktqualität signifikant verbessern [@berg2017].
+4. **Mitarbeiterschulung:** VR-Trainingsmodule ermöglichen sicheres und effektives Lernen, insbesondere für komplexe oder gefährliche Aufgaben [@slater2016enhancing; @sitzmann2011].
 
 ---
 
 ## Checkliste für den Einzelhandel
 
-Der Einzelhandel steht vor der Herausforderung, Kunden in einer zunehmend digitalisierten Welt ein einzigartiges und überzeugendes Einkaufserlebnis zu bieten. VR-Technologien bieten hier innovative Möglichkeiten zur Kundeninteraktion und Produktpräsentation (QUELLE: flavian2019impact).
+Der Einzelhandel steht vor der Herausforderung, Kunden in einer zunehmend digitalisierten Welt ein einzigartiges und überzeugendes Einkaufserlebnis zu bieten. VR-Technologien bieten hier innovative Möglichkeiten zur Kundeninteraktion und Produktpräsentation [@flavian2019impact].
 
 | Bereich | Checkpunkte |
 |---|---|
@@ -82,10 +82,10 @@ Der Einzelhandel steht vor der Herausforderung, Kunden in einer zunehmend digita
 
 **Besonders hervorzuheben:**
 
-1. **Virtuelle Showrooms:** VR ermöglicht es Kunden, Produkte in einer immersiven Umgebung zu erleben, was besonders für großformatige oder konfigurierbare Produkte vorteilhaft ist (QUELLE: bonetti2018augmented).
-2. **Personalisierte Einkaufserlebnisse:** Durch die Kombination von VR und KI können Einzelhändler hochgradig personalisierte und interaktive Einkaufserlebnisse schaffen (QUELLE: flavian2019impact).
-3. **Omnichannel-Integration:** VR kann als Brücke zwischen Online- und Offline-Einkaufserlebnissen dienen und so eine nahtlose Omnichannel-Strategie unterstützen (QUELLE: bonetti2018augmented).
-4. **Kundenanalyse:** VR-Umgebungen bieten einzigartige Möglichkeiten, Kundenverhalten zu analysieren und tiefere Einblicke in Präferenzen und Entscheidungsprozesse zu gewinnen (QUELLE: flavian2019impact).
+1. **Virtuelle Showrooms:** VR ermöglicht es Kunden, Produkte in einer immersiven Umgebung zu erleben, was besonders für großformatige oder konfigurierbare Produkte vorteilhaft ist [@bonetti2018].
+2. **Personalisierte Einkaufserlebnisse:** Durch die Kombination von VR und KI können Einzelhändler hochgradig personalisierte und interaktive Einkaufserlebnisse schaffen [@flavian2019impact].
+3. **Omnichannel-Integration:** VR kann als Brücke zwischen Online- und Offline-Einkaufserlebnissen dienen und so eine nahtlose Omnichannel-Strategie unterstützen [@bonetti2018].
+4. **Kundenanalyse:** VR-Umgebungen bieten einzigartige Möglichkeiten, Kundenverhalten zu analysieren und tiefere Einblicke in Präferenzen und Entscheidungsprozesse zu gewinnen [@flavian2019impact].
 
 ---
 
@@ -131,7 +131,7 @@ Das Gesundheitswesen steht vor der Herausforderung, die Qualität der medizinisc
 
 ## Checkliste für die Bildungsbranche
 
-Die Bildungsbranche steht vor der Herausforderung, Lernerfahrungen zu verbessern, Engagement zu steigern und gleichzeitig auf die zunehmende Digitalisierung und Globalisierung zu reagieren. VR-Technologien bieten hier innovative Möglichkeiten für immersive Lernumgebungen, interaktive Simulationen und globale Kollaboration (QUELLE: radianti2020systematic).
+Die Bildungsbranche steht vor der Herausforderung, Lernerfahrungen zu verbessern, Engagement zu steigern und gleichzeitig auf die zunehmende Digitalisierung und Globalisierung zu reagieren. VR-Technologien bieten hier innovative Möglichkeiten für immersive Lernumgebungen, interaktive Simulationen und globale Kollaboration [@radianti2020systematic].
 
 | Bereich | Checkpunkte |
 |---|---|
@@ -162,9 +162,9 @@ Die Bildungsbranche steht vor der Herausforderung, Lernerfahrungen zu verbessern
 
 **Besonders hervorzuheben:**
 
-1. **Interaktive Lernumgebungen:** VR ermöglicht die Schaffung immersiver und interaktiver Lernszenarien, die das Engagement und die Retention der Lernenden erhöhen können (QUELLE: radianti2020systematic).
+1. **Interaktive Lernumgebungen:** VR ermöglicht die Schaffung immersiver und interaktiver Lernszenarien, die das Engagement und die Retention der Lernenden erhöhen können [@radianti2020systematic].
 2. **Virtuelle Laboratorien:** VR-basierte Laboratorien bieten sichere und kostengünstige Möglichkeiten für Experimente und wissenschaftliche Visualisierungen.
-3. **Globales Lernen:** VR kann geografische Barrieren überwinden und kulturelle Immersionserfahrungen ermöglichen, die sonst nicht zugänglich wären (QUELLE: radianti2020systematic).
+3. **Globales Lernen:** VR kann geografische Barrieren überwinden und kulturelle Immersionserfahrungen ermöglichen, die sonst nicht zugänglich wären [@radianti2020systematic].
 4. **Inklusive Bildung:** Durch personalisierte und barrierefreie VR-Lernumgebungen kann die Inklusion in der Bildung gefördert werden.
 
 ---

@@ -2,121 +2,118 @@
 title: "Person und Individuum"
 ---
 
-## Individuelle Einflussfaktoren auf VR-Akzeptanz
+## Individuelle Einflussfaktoren auf die VR-Akzeptanz
 
-Die Akzeptanz und Nutzungsintention von VR-Technologie variiert erheblich zwischen Individuen. Das UTAUT-Modell (QUELLE: venkatesh2003) identifiziert Alter, Geschlecht und Erfahrung als zentrale Moderatoren. Für den Unternehmenskontext sind folgende individuelle Faktoren besonders relevant:
+Ob eine VR-Initiative im Mittelstand erfolgreich angenommen wird, entscheidet sich selten allein an der Technik — sondern maßgeblich an den Menschen, die das Headset aufsetzen sollen. Akzeptanzmodelle wie UTAUT und UTAUT2 [@venkatesh2003; @venkatesh2012utaut2] zeigen, dass individuelle Merkmale wie Technikaffinität, Alter, Vorerfahrung und wahrgenommener Bedienaufwand die Nutzungsbereitschaft stark moderieren.
 
-## Technikaffinität (ATI)
+### Technikaffinität (ATI)
 
-Die Affinity for Technology Interaction (ATI) nach Franke et al. (2019) misst die intrinsische Motivation, sich mit technischen Systemen auseinanderzusetzen. Personen mit hoher ATI:
+Die *Affinity for Technology Interaction* (ATI) nach Franke, Attig und Wessel erfasst die stabile Persönlichkeitsneigung, sich aktiv und konstruktiv mit technischen Systemen auseinanderzusetzen [@franke2019ati]. Mitarbeitende mit hohen ATI-Werten:
 
-- Lernen neue Technologien schneller
-- Erleben weniger Frustration bei technischen Problemen
-- Sind bereit, länger mit unbekannten Systemen zu experimentieren
+- finden sich schneller in neuen VR-Bedienkonzepten zurecht,
+- tolerieren anfängliche Software- oder Tracking-Hürden mit weniger Frustration und
+- eignen sich hervorragend als **Pilotnutzer und interne Multiplikatoren (VR-Champions)**.
 
-Für VR-Implementierungen in KMU empfiehlt sich, ATI bei der Auswahl von Pilotnutzern zu berücksichtigen.
+Unsere eigene Erhebung (Kap. 6) zeigt jedoch ein für KMU typisches Bild: Viele Beschäftigte sind durchaus neugierig auf das Ausprobieren neuer Technik (ATI-Items 2 und 3), möchten sich aber nicht tiefgehend in komplexe Systeme einarbeiten (ATI-Item 1). Für den Rollout bedeutet das: **Systeme müssen ohne Konfigurationsaufwand sofort startbereit sein.**
 
-## VR-Erfahrung und Lernkurve
+### VR-Erfahrung, Onboarding und Sonderfall „Einmalnutzer“
 
-Erstnutzer benötigen eine Eingewöhnungsphase von typischerweise 10–20 Minuten. Mit zunehmender Erfahrung sinkt die kognitive Last der Bedienung, und Nutzer können sich stärker auf die inhaltliche Aufgabe konzentrieren. Unternehmen sollten ausreichend Zeit für VR-Onboarding einplanen.
+Erstnutzer benötigen typischerweise **10 bis 20 Minuten** geführte Eingewöhnung, um Steuerung, Blickorientierung und Raumgefühl sicher zu beherrschen. Erst danach sinkt die kognitive Bedienlast so weit, dass die inhaltliche Arbeitsaufgabe im Vordergrund steht.
 
-## Simulator Sickness / Motion Sickness
+Ein für Handwerk, Handel, Architektur und Messen besonders wichtiger Sonderfall ist der **Kunde oder Bauherr als Einmalnutzer**: Anders als interne Mitarbeitende durchlaufen externe Kunden keine mehrtägige Lernkurve. Hier gelten strenge Gestaltungsregeln:
 
-VR-Sickness (auch Cybersickness) ist ein bedeutendes Adoptionshemmnis. Symptome umfassen Übelkeit, Schwindel und Orientierungslosigkeit. Auslöser sind:
+- **Kurze Sessions (3–8 Minuten)** statt langer Begehungen,
+- **Sitzende Nutzung oder geführte Teleportation** ohne komplexe Controller-Kombinationen,
+- **Aktive Begleitung durch Mitarbeitende** mit Live-Spiegelung des Headset-Bildes auf ein Tablet oder einen Monitor, damit gemeinsam über das Gesehene gesprochen werden kann.
 
-- Hohe Latenz zwischen Kopfbewegung und Bildaktualisierung (>20ms kritisch)
-- Niedrige Bildwiederholrate (<90Hz problematisch)
-- Aggressive Locomotion (künstliche Fortbewegung in VR)
+### Simulator Sickness / Motion Sickness
 
-Etwa 5–10% der Bevölkerung reagieren stark sensibel. Proaktive Screenings mit dem FMS-Fragebogen sind empfehlenswert (QUELLE: sitzmann2011).
+VR-Sickness (Cybersickness) entsteht durch einen sensorischen Konflikt zwischen visuell wahrgenommener Bewegung und dem Gleichgewichtssinn im Innenohr. Typische Symptome sind Übelkeit, Schwindel, Kopfschmerzen, Schwitzen und Augenbelastung [@kennedy1993ssq].
 
-## Alter und Generationsunterschiede
+![Prinzip-Skizze: Wie Motion Sickness durch den Konflikt zwischen Auge und Gleichgewichtsorgan entsteht — und die vier wirksamsten Stellschrauben im Betrieb](assets/charts/motion_sickness_prinzip.svg){#fig-motion-sickness fig-alt="Prinzip-Skizze zur Entstehung von Motion Sickness und vier praktischen Gegenmaßnahmen für KMU"}
 
-Ältere Nutzer zeigen im Durchschnitt höheren Effort Expectancy (größerer wahrgenommener Aufwand), profitieren aber gleichzeitig von spezifischen VR-Anwendungen wie immersiven Trainings. Angepasste Schulungsformate für verschiedene Altersgruppen sind wichtig (QUELLE: venkatesh2003).
+**Hauptauslöser und Gegenmaßnahmen:**
 
-## Psychologische Sicherheit
+| Auslöser | Kritischer Bereich | Praktische Gegenmaßnahme |
+|---|---|---|
+| **Anzeigelatenz & Bildrate** | Latenz > 20 ms oder Bildrate < 72–90 Hz | Leistungsfähige Hardware / stabile 90-Hz-Darstellung |
+| **Künstliche Fortbewegung** | Kontinuierliches Gleiten per Joystick | **Teleportation** oder stationäres/sitzendes Setting nutzen |
+| **Enge oder bewegte Räume** | Schiffsräume, Seegang, schnelle Kamerafahrten | Fester Referenzhorizont, geringe Rotationsgeschwindigkeit |
+| **Session-Dauer bei Erstnutzern** | > 25–30 Minuten am Stück | Kurze Blöcke (15–20 Min.) mit festen Pausen |
 
-Die Bereitschaft, Fehler in VR zu machen und zu lernen, hängt stark von der psychologischen Sicherheit im Team ab. VR bietet hier einen Vorteil: Das Scheitern in der virtuellen Umgebung hat keine realen Konsequenzen, was Lernbereitschaft und Risikofreude fördert.
+In unserem eigenen Workshop (Kap. 6) wiesen trotz sitzender Durchführung **36 % der auswertbaren Teilnehmenden (5 von 14)** nach der Session erhöhte FMS-Werte auf — inklusive eines Extremfalls (FMS = 20), der Beschwerden erst nach Versuchsende meldete. Proaktives Kurz-Screening mit der Fast Motion Sickness Scale (FMS) [@keshavarz2011fms] und eine explizit enttabuisierte Ausstiegsmöglichkeit sind daher im Betrieb unverzichtbar.
 
-## Empfehlungen für KMU
+### Alter, Generationen und körperliche Zugänglichkeit
 
-- Erheben Sie ATI und VR-Vorerfahrung vor Pilotprojekten
-- Starten Sie mit technikaffinen Early Adopters als Multiplikatoren
-- Planen Sie ausreichend Onboarding-Zeit ein
-- Bieten Sie Opt-out-Möglichkeiten bei Unwohlsein ohne Stigma
-- Entwickeln Sie altersgerechte Schulungsformate
+Studien zeigen altersbezogene Unterschiede im Umgang mit immersiver VR: Ältere Nutzende schätzen den erwarteten Bedienaufwand häufig höher ein und zeigen teils unterschiedliche kognitive Belastungsmuster bei komplexer räumlicher Navigation [@venkatesh2003; @plechata2019age]. Gleichzeitig profitieren ältere und erfahrene Fachkräfte stark von intuitiven, visuell klaren Trainings- und Visualisierungsumgebungen, wenn das Onboarding wertschätzend und ohne Leistungsdruck gestaltet wird.
 
----
+Zusätzlich sind **körperliche Ausprägungen** mitzudenken:
 
-## Framework-Position und Querverweise
+- **Brillenträger:** Abstandshalter, ausreichender Pupillenabstand (IPD-Einstellung) oder korrigierende Linseneinsätze bereithalten.
+- **Körpergröße & Bewegungseinschränkungen:** Plattformen wählen, die sitzende Bedienung und automatische Höhenkalibrierung unterstützen [@piumsomboon2018mini].
+- **Klaustrophobie & Angst:** Insbesondere bei engen virtuellen Umgebungen (z. B. Arbeiten unter Deck oder in Schächten) vorab Transparenz schaffen und Mixed-Reality-Passthrough als schnelle „Ausstiegstür“ erklären.
 
-Diese Domäne deckt im Framework folgende Sub-Knoten ab: *Person*, *Körperliche Ausprägungen*, *Mentale Einschränkung*, *Technische Einschränkung*, *Alter*, *Offenheit*, *VR Adaptionsfähigkeit*.
+### Mehrsprachigkeit und interkulturelle Teams
 
-### Verbindungen zu anderen Domänen
+Gerade für KMU in Schleswig-Holstein und dem **deutsch-dänischen Grenzraum** sowie für Betriebe mit internationalen Fach- und Saisonkräften (z. B. Werften, Windenergie, Logistik, Landwirtschaft) spielt die sprachliche und kulturelle Dimension eine wachsende Rolle [@koehler2023culture]:
 
-**→ Kap. 04: VR-Anwendungsszenarien**
-*VR Adaptionsfähigkeit* ist ein geteilter Framework-Knoten. In Kap. 04 bezeichnet er die Eignung eines *Szenarios* für VR (Merkmal des Meetings). In Kap. 07 bezeichnet er die Fähigkeit einer *Person*, VR zu nutzen (Merkmal des Individuums). Die praktische Verbindung: Das VR-Kompatibilitätsurteil über ein Szenario (Kap. 04) muss mit dem Personenprofil der Teilnehmer (Kap. 07) abgeglichen werden. Ein hochgeeignetes Szenario wird scheitern, wenn ein relevanter Anteil der Belegschaft geringe ATI-Werte oder hohe Motion-Sickness-Anfälligkeit aufweist — und umgekehrt kann ein eher mittelmäßig geeignetes Szenario mit gut vorbereiteten, technikaffinen Teilnehmern erfolgreich sein.
+- **Sprachbarrieren senken:** Visuelle 3D-Schritt-für-Schritt-Anleitungen in VR-Trainings sind deutlich weniger textabhängig als klassische Handbücher; moderne Plattformen erlauben zudem leicht austauschbare Tonspuren und Untertitel in mehreren Sprachen.
+- **Kulturelle Skripte in Meetings:** Erwartungen an Gesprächsführung, Hierarchie und persönliche Distanz (Proxemik) unterscheiden sich auch im virtuellen Raum und sollten bei grenzüberschreitenden Teams bewusst moderiert werden [@koehler2023culture].
 
-**→ Kap. 03: Betriebswirtschaftlicher Nutzen**
-*Individuelle VR Adaptionsfähigkeit* ist bei BN ein Sub-Knoten unter *Personalressourcen*. In Kap. 07 wird dieser Faktor detailliert. Was in Kap. 03 als Kostenfaktor erscheint (Kompetenzentwicklungsmaßnahmen, Schulungsaufwand), lässt sich nur dann realistisch kalkulieren, wenn bekannt ist, wie weit die Belegschaft von VR-Kompetenz entfernt ist. *Offenheit* und *Alter* (Kap. 07) modulieren den Schulungsbedarf und damit die Investitionsplanung in Kap. 03.
+### Psychologische Sicherheit und Fehlerkultur
 
-**→ Kap. 06: Empirische Untersuchung**
-*Studienteilnehmer* (EU) werden nach P-Kriterien ausgewählt und charakterisiert: ATI-Wert und VR-Vorerfahrung als Auswahlkriterien; Altersverteilung und Geschlecht als Kontrollvariablen. Die heterogene Gruppenkomposition nach ATI im eigenen Workshop (Kap. 06) basiert direkt auf dem in Kap. 07 beschriebenen Befund, dass ATI ein signifikanter Moderator der Eingewöhnungsgeschwindigkeit ist. Nur wenn P-Variablen im Studiendesign kontrolliert werden, sind Verhaltensdaten aus EU interpretierbar.
-
----
-
-## Praxisbeispiele
+Ein oft unterschätzter Vorteil von VR liegt in der **psychologischen Sicherheit**: In virtuellen Trainings- und Verhandlungsszenarien bleiben Fehler folgenlos — es gehen weder Maschinen noch Kundenbeziehungen verloren. Voraussetzung ist jedoch, dass Mitarbeitende die Gewissheit haben, dass VR-Sessions **nicht zur verdeckten Leistungsüberwachung** genutzt werden (vgl. Betriebsrat & Mitbestimmung, Kap. 10).
 
 ---
 
-**Adaptive Avatar-Repräsentation in VR — Piumsomboon et al. (2018)**
+## Praxisleitlinien für den Umgang mit dem Faktor Mensch
+
+1. **Vorab-Check statt Kaltstart:** Technikaffinität (ATI-S) und VR-Vorerfahrung im Pilotteam kurz erheben und mit interessierten *Early Adopters* beginnen.
+2. **Realistisches Onboarding einplanen:** Mindestens 15–20 Minuten reine Eingewöhnung ohne fachlichen Leistungsdruck vor dem ersten produktiven Einsatz.
+3. **Sickness-Protokoll etablieren:** Kurze Erstsessions, sitzende Nutzung, Teleportation, proaktive Nachfrage nach 10 Minuten und jederzeit mögliche 2D-Teilnahme ohne Stigma.
+4. **Kunden-Sessions radikal vereinfachen:** Bei externen Gästen (Messe, Beratung, Bauherren) max. 5–8 Minuten Dauer, Live-Monitor-Begleitung und klare Hygiene-Übergabe (Kap. 8).
+
+---
+
+## Einordnung & nächste Schritte im Handbuch
+
+Technik allein schafft noch keine produktive Nutzung — erst die Passung zur Belegschaft macht VR im Mittelstand erfolgreich:
+
+- **→ Kap. 4 (VR-Anwendungsszenarien):** Prüfen Sie stets gemeinsam, ob das gewünschte Szenario *und* Ihre Zielgruppe (Mitarbeitende oder Kunden) zusammenpassen.
+- **→ Kap. 3 (Betriebswirtschaftlicher Nutzen):** Rechnen Sie realistischen Onboarding- und Schulungsaufwand von Beginn an in Ihr Projektbudget ein.
+- **→ Kap. 10 (Implementierungsleitfaden):** Zeigt, wie Sie über freiwillige Pilotgruppen und transparente Einbindung (inkl. Betriebsrat) nachhaltige Akzeptanz aufbauen.
+
+---
+
+## Wissenschaftliche Vertiefung: Schlüsselstudien zum Faktor Mensch
+
+### Adaptive Avatare bei körperlichen Unterschieden — Piumsomboon et al. (2018)
 
 | Eigenschaft | Wert |
 |---|---|
-| **Typ** | Forschungsprojekt |
-| **Organisation** | University of Canterbury, Neuseeland |
-| **Branche** | HCI / Mixed Reality |
-| **Region** | Neuseeland / Australien |
-| **Link / Quelle** | Piumsomboon et al. (2018), *CHI 2018*, ACM (QUELLE: piumsomboon2018mini) |
-| **Rolle von VR** | VR-Avatar-System, das sich adaptiv an die Körpergröße und Blickrichtung des Gegenübers anpasst — „Mini-Me": der eigene Avatar erscheint für den anderen Teilnehmer skaliert und ausgerichtet |
-| **Relevanz für P** | VR Adaptionsfähigkeit, Körperliche Ausprägungen (Körpergröße, Bewegungsradius), Technische Einschränkung |
+| **Typ / Publikation** | Forschungsartikel · *ACM CHI 2018*, Paper 46, S. 1–13 |
+| **Quelle** | Piumsomboon et al. (2018), DOI: [10.1145/3173574.3173620](https://doi.org/10.1145/3173574.3173620) [@piumsomboon2018mini] |
 
-**Beschreibung**: Das Mini-Me-System ermöglicht Mixed-Reality-Collaboration zwischen einem VR-Nutzer und einem AR-Nutzer (HoloLens): Der VR-Nutzer erscheint dem AR-Nutzer als skalierbarer kleiner Avatar auf dem realen Arbeitsplatz, während der AR-Nutzer dem VR-Nutzer als lebensgroße holographische Projektion erscheint. Das System reagiert auf die individuelle Körpergröße, Griffweite und Armlänge der Nutzer. Piumsomboon et al. zeigen, dass adaptive Avatare die wahrgenommene Präsenz und Aufgabenkoordination signifikant verbessern — insbesondere wenn physische Größenunterschiede zwischen Teilnehmern bestehen.
-
-**Erkenntnisse für KMU**: Körperliche Ausprägungen sind in VR-Meetings nicht neutral. Mitarbeiter mit körperlichen Einschränkungen (Sehbehinderung, Bewegungseinschränkung, Größenextreme) werden durch schlecht kalibrierte Avatarsysteme benachteiligt. Für KMU bedeutet das: VR-Plattformwahl sollte die Anpassbarkeit von Avataren und Interaktionsradius explizit berücksichtigen. Das Mini-Me-System zeigt zudem das Potenzial hybrider VR/AR-Settings — relevant für KMU, die nicht alle Mitarbeiter mit Headsets ausstatten können (→ Kap. 04: Microsoft Mesh).
+**Erkenntnis für KMU:** Das *Mini-Me*-System zeigt, wie adaptive Avatare Körpergröße, Blickrichtung und Interaktionsradius zwischen VR- und AR-Nutzenden ausgleichen und die Koordination deutlich verbessern. Für KMU unterstreicht die Studie, dass Barrierefreiheit, Kalibrierung und hybride Teilnahmeformate (Headset + Desktop/AR) aktiv bei der Plattformwahl geprüft werden sollten.
 
 ---
 
-**Cultural Awareness in VR-based Simulations — Mascarenhas et al. (2019)**
+### Altersunterschiede in immersiver VR — Plechatá et al. (2019)
 
 | Eigenschaft | Wert |
 |---|---|
-| **Typ** | Forschungsprojekt |
-| **Organisation** | INESC-ID / Universidade de Lisboa |
-| **Branche** | HCI / Interkulturelles Training |
-| **Region** | Portugal / Deutschland |
-| **Link / Quelle** | Mascarenhas et al. (2019), *International Journal of Human-Computer Studies*, 126, 14–28 (QUELLE: mascarenhas2019cultural) |
-| **Rolle von VR** | VR-Simulationen für interkulturelles Bewusstseinstraining; Avatare repräsentieren verschiedene Kulturen mit spezifischen Kommunikationsmustern |
-| **Relevanz für P** | Offenheit (kulturelle Offenheit als Prädiktor der VR-Akzeptanz), Mentale Einschränkung (kulturell bedingte Technikskepsis), Alter |
+| **Typ / Publikation** | Empirische Studie · *Frontiers in Psychology*, 10, 1330 |
+| **Quelle** | Plechatá, Sahula, Fayette & Fajnerová (2019), DOI: [10.3389/fpsyg.2019.01330](https://doi.org/10.3389/fpsyg.2019.01330) [@plechata2019age] |
 
-**Beschreibung**: Mascarenhas et al. entwickeln VR-Crowd-Simulationen, in denen Avatare kulturell differenzierte Verhaltensweisen zeigen (Proxemik, Blickkontakt, Gesprächsrhythmus). Teilnehmer aus verschiedenen Kulturen erleben kulturell bekannte und fremde Verhaltensweisen in VR und geben Feedback zur Authentizität. Ergebnis: Kulturell kodierte Körpersprache wird auch in VR (über einfache Avatare) zuverlässig erkannt und löst kulturspezifische Reaktionen aus.
-
-**Erkenntnisse für KMU**: Für KMU im deutsch-dänischen Grenzgebiet (geographischer Fokus des Projekts) oder mit internationalem Kundenstamm ist die Erkenntnis zentral: VR-Meetings sind nicht kulturell neutral. Avatarkörpersprache, Raumdistanzen und Kommunikationsrhythmen können kulturell missverstanden werden. *Offenheit* als Framework-Variable (Kap. 07) beschreibt nicht nur Technikoffenheit, sondern auch kulturelle Flexibilität — beides Prädiktoren erfolgreicher VR-Adoption in internationalen Teams.
+**Erkenntnis für KMU:** Der Vergleich jüngerer und älterer Teilnehmender in immersiver vs. nicht-immersiver VR zeigt, dass ältere Nutzende bei hoher Bedienkomplexität stärker durch das Interface beansprucht werden. Altersgerechte Schulungsformate, reduzierte Bedienelemente und klare visuelle Führung schließen diese Lücke wirksam.
 
 ---
 
-**We Are Using the Wrong Assessment Metrics for VR — Langer et al. (2020)**
+### Der Proteus-Effekt — Yee & Bailenson (2007)
 
 | Eigenschaft | Wert |
 |---|---|
-| **Typ** | Systematischer Review |
-| **Organisation** | Deutsche Sporthochschule Köln |
-| **Branche** | VR-Forschungsmethodologie |
-| **Region** | Deutschland |
-| **Link / Quelle** | Langer et al. (2020), *Virtual Reality*, 24(4), 611–623 (QUELLE: langer2020we) |
-| **Rolle von VR** | Metastudie über Messinstrumente für VR-Wirkungen auf Körper und Wohlbefinden |
-| **Relevanz für P** | Körperliche Ausprägungen (Motion Sickness, VR-Sickness), Technische Einschränkung (Headset-Komfort), Messmethodik |
+| **Typ / Publikation** | Grundlagenstudie · *Human Communication Research*, 33(3), 271–290 |
+| **Quelle** | Yee & Bailenson (2007), DOI: [10.1111/j.1468-2958.2007.00299.x](https://doi.org/10.1111/j.1468-2958.2007.00299.x) [@yee2007proteus] |
 
-**Beschreibung**: Neben seiner Relevanz für EU (→ Kap. 06) liefert dieser Review wichtige Erkenntnisse für die P-Domäne: Die häufigsten körperlichen Nebenwirkungen in VR-Studien sind Übelkeit (30–40 % der Stichproben), Schwindel (20–30 %) und Augenbelastung (40–60 %). Die Schwere variiert stark zwischen Personen und wird von Faktoren wie Geschlecht (Frauen tendenziell anfälliger), Alter (jüngere Nutzer adaptieren schneller) und Vorerfahrung (mit jeder Session sinkt Anfälligkeit) moderiert.
-
-**Erkenntnisse für KMU**: *Körperliche Ausprägungen* sind kein Randthema — sie sind ein primärer Adoptionshemmschuh. Langer et al. empfehlen für Unternehmenseinsatz: Sitzende Bedienung statt stehend, Teleportation statt Locomotion, Session-Länge unter 30 Minuten für Erstnutzer, proaktives Monitoring. Für KMU bedeutet das konkret: Vor einem VR-Rollout sollte ein kurzes Screening der Belegschaft (FMS-Basismessung) eingeplant werden, um Hochrisikopersonen zu identifizieren und alternative Teilnahmeformate vorzubereiten.
+**Erkenntnis für KMU:** Nutzende passen ihr Kommunikations- und Verhandlungsverhalten unbewusst an Eigenschaften ihres Avatars (z. B. Größe, Auftreten) an. In betrieblichen Meetings und Verhandlungstrainings sollte die Avatar-Gestaltung daher professionell, konsistent und frei von unbeabsichtigten Hierarchie-Verzerrungen gewählt werden.

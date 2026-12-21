@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <defs>
+    <linearGradient id="bgFade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F8FAFC"/>
+    </linearGradient>
+    <linearGradient id="lensGlow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#DBEAFE" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#CCFBF1" stop-opacity="0.55"/>
+    </linearGradient>
+    <linearGradient id="hullGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F0F4F8"/>
+      <stop offset="100%" stop-color="#E2E8F0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Pure White Canvas -->
+  <rect width="1200" height="675" fill="#FFFFFF"/>
+
+  <!-- Subtle Northern Harbor Cranes Silhouette in Far Background -->
+  <g stroke="#CBD5E1" stroke-width="2" fill="none" opacity="0.55">
+    <line x1="80" y1="535" x2="1120" y2="535" stroke-dasharray="6,6"/>
+    <!-- Harbor Crane 1 -->
+    <path d="M890,535 L910,360 L930,535 M910,360 L985,320 M910,360 L860,375 M900,420 L920,420 M896,470 L924,470"/>
+    <line x1="972" y1="327" x2="972" y2="395" stroke-dasharray="3,3"/>
+    <!-- Harbor Crane 2 -->
+    <path d="M1000,535 L1016,390 L1032,535 M1016,390 L1080,358 M1016,390 L976,402"/>
+    <!-- Water wave lines -->
+    <path d="M110,560 Q145,550 180,560 T250,560 T320,560" stroke="#94A3B8" stroke-width="1.6"/>
+    <path d="M860,565 Q895,555 930,565 T1000,565 T1070,565" stroke="#94A3B8" stroke-width="1.6"/>
+  </g>
+
+  <!-- Isometric Ship Engine Room Wireframe Cutaway -->
+  <g transform="translate(115, 75)">
+    <!-- Outer Hull Frame -->
+    <polygon points="110,385 480,490 870,350 870,130 480,45 110,165" fill="url(#hullGrad)" stroke="#102A43" stroke-width="2.6" stroke-linejoin="round"/>
+    <!-- Floor Deck -->
+    <polygon points="110,385 480,490 870,350 510,260" fill="#F8FAFC" stroke="#486581" stroke-width="1.6"/>
+    <!-- Structural Hull Ribs (Left & Right Walls) -->
+    <g stroke="#627D98" stroke-width="1.5" fill="none">
+      <line x1="205" y1="135" x2="205" y2="352"/>
+      <line x1="305" y1="103" x2="305" y2="318"/>
+      <line x1="405" y1="70" x2="405" y2="285"/>
+      <line x1="590" y1="70" x2="590" y2="282"/>
+      <line x1="700" y1="95" x2="700" y2="308"/>
+      <line x1="790" y1="114" x2="790" y2="330"/>
+      <!-- Deck Grating Grid -->
+      <line x1="220" y1="350" x2="580" y2="452" stroke="#CBD5E1" stroke-width="1.1"/>
+      <line x1="330" y1="318" x2="690" y2="415" stroke="#CBD5E1" stroke-width="1.1"/>
+      <line x1="430" y1="286" x2="785" y2="380" stroke="#CBD5E1" stroke-width="1.1"/>
+    </g>
+
+    <!-- Marine Engine Block & Cylinders (Center-Right) -->
+    <g transform="translate(470, 175)">
+      <polygon points="0,95 160,145 270,102 110,55" fill="#DBEAFE" stroke="#102A43" stroke-width="2"/>
+      <polygon points="0,95 0,165 160,215 160,145" fill="#BFDBFE" stroke="#102A43" stroke-width="2"/>
+      <polygon points="160,145 160,215 270,172 270,102" fill="#93C5FD" stroke="#102A43" stroke-width="2"/>
+      <!-- Cylinder Caps -->
+      <ellipse cx="75" cy="86" rx="22" ry="11" fill="#FFFFFF" stroke="#102A43" stroke-width="1.8"/>
+      <ellipse cx="132" cy="103" rx="22" ry="11" fill="#FFFFFF" stroke="#102A43" stroke-width="1.8"/>
+      <ellipse cx="188" cy="120" rx="22" ry="11" fill="#FFFFFF" stroke="#102A43" stroke-width="1.8"/>
+      <!-- Pressure Tank -->
+      <rect x="200" y="-12" width="54" height="92" rx="22" fill="#F0FDFA" stroke="#0F766E" stroke-width="2.2"/>
+      <line x1="200" y1="15" x2="254" y2="15" stroke="#0F766E" stroke-width="1.4"/>
+      <line x1="200" y1="55" x2="254" y2="55" stroke="#0F766E" stroke-width="1.4"/>
+    </g>
+
+    <!-- Piping Network (Teal & Navy) -->
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M165,245 L320,198 L320,275 L470,275" stroke="#0F766E" stroke-width="9"/>
+      <path d="M165,245 L320,198 L320,275 L470,275" stroke="#5EEAD4" stroke-width="2.5"/>
+      <path d="M185,295 L385,235 L490,265" stroke="#243B53" stroke-width="7"/>
+      <path d="M680,175 L760,150 L760,285 L715,300" stroke="#0F766E" stroke-width="8"/>
+      <!-- Valve Wheel -->
+      <circle cx="320" cy="236" r="14" fill="#FFFFFF" stroke="#102A43" stroke-width="2.4"/>
+      <line x1="310" y1="236" x2="330" y2="236" stroke="#102A43" stroke-width="2"/>
+      <line x1="320" y1="226" x2="320" y2="246" stroke="#102A43" stroke-width="2"/>
+    </g>
+
+    <!-- Red-Coral Defect Joint Highlight -->
+    <g transform="translate(555, 250)">
+      <circle cx="0" cy="0" r="24" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.4" stroke-dasharray="5,3"/>
+      <circle cx="0" cy="0" r="9" fill="#DC2626"/>
+      <path d="M-12,-14 L12,14 M12,-14 L-12,14" stroke="#DC2626" stroke-width="2" opacity="0.7"/>
+    </g>
+
+    <!-- Floating Holographic Magnifying Lens over Defect -->
+    <g transform="translate(555, 250)">
+      <circle cx="0" cy="0" r="64" fill="url(#lensGlow)" stroke="#0F766E" stroke-width="3.2"/>
+      <circle cx="0" cy="0" r="54" fill="none" stroke="#FFFFFF" stroke-width="1.5" opacity="0.85"/>
+      <!-- Crosshair ticks -->
+      <line x1="-44" y1="0" x2="-28" y2="0" stroke="#DC2626" stroke-width="2"/>
+      <line x1="28" y1="0" x2="44" y2="0" stroke="#DC2626" stroke-width="2"/>
+      <line x1="0" y1="-44" x2="0" y2="-28" stroke="#DC2626" stroke-width="2"/>
+      <line x1="0" y1="28" x2="0" y2="44" stroke="#DC2626" stroke-width="2"/>
+      <!-- Lens Handle -->
+      <line x1="46" y1="46" x2="88" y2="88" stroke="#102A43" stroke-width="8" stroke-linecap="round"/>
+      <line x1="46" y1="46" x2="88" y2="88" stroke="#14B8A6" stroke-width="2.5" stroke-linecap="round"/>
+      <!-- Floating Diagnostics Callout Card (abstract bars, zero text) -->
+      <rect x="78" y="-92" width="122" height="68" rx="8" fill="#FFFFFF" stroke="#0F766E" stroke-width="2"/>
+      <circle cx="98" cy="-68" r="7" fill="#DC2626"/>
+      <rect x="114" y="-73" width="68" height="8" rx="4" fill="#102A43"/>
+      <rect x="92" y="-50" width="90" height="7" rx="3.5" fill="#CBD5E1"/>
+      <rect x="92" y="-37" width="64" height="7" rx="3.5" fill="#94A3B8"/>
+      <line x1="46" y1="-46" x2="78" y2="-58" stroke="#0F766E" stroke-width="1.8" stroke-dasharray="4,3"/>
+    </g>
+
+    <!-- Maritime Inspector with VR Headset (Foreground Left-Center) -->
+    <g transform="translate(275, 215)">
+      <!-- Subtle Floor Shadow -->
+      <ellipse cx="26" cy="212" rx="42" ry="13" fill="#CBD5E1" opacity="0.65"/>
+      <!-- Legs / Trousers -->
+      <path d="M10,132 L6,204 L20,204 L26,145 L32,204 L46,204 L42,132 Z" fill="#102A43"/>
+      <!-- Shoes -->
+      <ellipse cx="11" cy="206" rx="11" ry="5" fill="#0F172A"/>
+      <ellipse cx="42" cy="206" rx="11" ry="5" fill="#0F172A"/>
+      <!-- Smart Business Blazer -->
+      <path d="M4,62 Q26,52 48,62 L54,136 L-2,136 Z" fill="#243B53" stroke="#102A43" stroke-width="2"/>
+      <!-- Crisp Shirt & Teal Tie -->
+      <polygon points="18,60 34,60 26,95" fill="#FFFFFF"/>
+      <polygon points="24,64 28,64 29,92 26,98 23,92" fill="#0F766E"/>
+      <!-- Pointing Arm toward Magnifying Lens -->
+      <path d="M44,74 L92,86 L124,72" fill="none" stroke="#243B53" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="126" cy="71" r="7" fill="#F1C2A0" stroke="#102A43" stroke-width="1.5"/>
+      <!-- Holographic Laser Ray from Controller/Hand to Defect -->
+      <line x1="132" y1="69" x2="225" y2="38" stroke="#14B8A6" stroke-width="2.2" stroke-dasharray="6,4"/>
+      <!-- Left Arm holding VR Controller -->
+      <path d="M6,74 L-12,112 L10,122" fill="none" stroke="#243B53" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="12" cy="122" r="6.5" fill="#F1C2A0" stroke="#102A43" stroke-width="1.5"/>
+      <!-- Head -->
+      <circle cx="26" cy="36" r="19" fill="#F1C2A0" stroke="#102A43" stroke-width="1.8"/>
+      <!-- Hair -->
+      <path d="M8,32 Q12,12 30,15 Q44,17 44,30 Q36,23 22,24 Q14,25 8,32 Z" fill="#102A43"/>
+      <!-- Sleek White VR Headset & Strap -->
+      <rect x="24" y="25" width="24" height="16" rx="5" fill="#FFFFFF" stroke="#102A43" stroke-width="2"/>
+      <rect x="42" y="28" width="5" height="10" rx="2" fill="#0F766E"/>
+      <line x1="8" y1="33" x2="24" y2="33" stroke="#102A43" stroke-width="4.5"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,6 @@
+---
+title: "Literaturverzeichnis"
+---
+
+::: {#refs}
+:::

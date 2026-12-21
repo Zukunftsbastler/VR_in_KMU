@@ -1,0 +1,1407 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="de" xml:lang="de"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.6.39">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>14&nbsp; Spieltheoretisches Modell – VR im Mittelstand: Investieren oder abwarten?</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<link href="../Anhang/A_glossar.html" rel="next">
+<link href="../Workshop/workshop_szenario.html" rel="prev">
+<script src="../site_libs/quarto-html/quarto.js"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-e26003cea8cd680ca0c55a263523d882.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-2aa49a8086692ce0d140245c8d262e64.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "Keine Treffer",
+    "search-matching-documents-text": "Treffer",
+    "search-copy-link-title": "Link in die Suche kopieren",
+    "search-hide-matches-text": "Zusätzliche Treffer verbergen",
+    "search-more-match-text": "weitere Treffer in diesem Dokument",
+    "search-more-matches-text": "weitere Treffer in diesem Dokument",
+    "search-clear-button-title": "Zurücksetzen",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Abbrechen",
+    "search-submit-button-title": "Abschicken",
+    "search-label": "Suchen"
+  }
+}</script>
+<style>html{ scroll-behavior: smooth; }</style>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN") {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+</head>
+
+<body class="nav-sidebar docked">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Seitenleiste umschalten" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../Workshop/workshop_szenario.html">Empirischer Workshop &amp; Modell</a></li><li class="breadcrumb-item"><a href="../Workshop/spieltheorie.html"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">Spieltheoretisches Modell</span></a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Seitenleiste umschalten" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Suchen" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="../">VR im Mittelstand</a> 
+        <div class="sidebar-tools-main tools-wide">
+    <a href="../VR-im-Mittelstand-Handbuch.pdf" title="Voll-PDF herunterladen" class="quarto-navigation-tool px-1" aria-label="Voll-PDF herunterladen"><i class="bi bi-file-earmark-pdf"></i></a>
+    <a href="../VR-im-Mittelstand-Executive-Summary.pdf" title="Executive Summary (2 S.)" class="quarto-navigation-tool px-1" aria-label="Executive Summary (2 S.)"><i class="bi bi-file-earmark-text"></i></a>
+    <a href="https://www.tillalbert.de" title="www.TillAlbert.de" class="quarto-navigation-tool px-1" aria-label="www.TillAlbert.de"><i class="bi bi-globe"></i></a>
+    <a href="https://www.linkedin.com/sharing/share-offsite/?url=|url|" title="LinkedIn" class="quarto-navigation-tool px-1" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+</div>
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Suchen"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Vorwort</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../00_executive_summary.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Executive Summary: Investieren oder abwarten?</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../01_einfuehrung.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Einführung</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../02_framework.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Das Forschungsframework</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../03_betriebswirtschaftlicher_nutzen.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Betriebswirtschaftlicher Nutzen</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../04_anwendungsszenarien.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">VR-Anwendungsszenarien</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../05_wissenschaftliche_basis.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Wissenschaftliche Basis</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../06_empirische_untersuchung.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Empirische Untersuchung</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../07_person_individuum.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Person und Individuum</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../08_technische_implementation.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Technische Implementation</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../09_trends.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Trends und Zukunft</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../10_implementierungsleitfaden.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Implementierungsleitfaden</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true">
+ <span class="menu-text">Empirischer Workshop &amp; Modell</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="Abschnitt umschalten">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../Workshop/workshop_szenario.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Workshop-Szenario und Durchführung</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../Workshop/spieltheorie.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">Spieltheoretisches Modell</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="false">
+ <span class="menu-text">Praxis-Anhänge</span></a>
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="false" aria-label="Abschnitt umschalten">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../Anhang/A_glossar.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">15</span>&nbsp; <span class="chapter-title">Glossar</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../Anhang/B_checklisten.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">16</span>&nbsp; <span class="chapter-title">Branchenspezifische Checklisten</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../Anhang/C_messinstrumente.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">17</span>&nbsp; <span class="chapter-title">Messinstrumente des Workshops</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../Anhang/D_ressourcen.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">18</span>&nbsp; <span class="chapter-title">Weiterführende Ressourcen &amp; Förderstellen</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../references.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">Literaturverzeichnis</span></span></a>
+  </div>
+</li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Auf dieser Seite</h2>
+   
+  <ul>
+  <li><a href="#einleitung" id="toc-einleitung" class="nav-link active" data-scroll-target="#einleitung"><span class="header-section-number">14.1</span> Einleitung</a></li>
+  <li><a href="#modellbeschreibung" id="toc-modellbeschreibung" class="nav-link" data-scroll-target="#modellbeschreibung"><span class="header-section-number">14.2</span> Modellbeschreibung</a>
+  <ul class="collapse">
+  <li><a href="#akteure-und-rollen" id="toc-akteure-und-rollen" class="nav-link" data-scroll-target="#akteure-und-rollen"><span class="header-section-number">14.2.1</span> Akteure und Rollen</a></li>
+  <li><a href="#budget-und-entscheidungsraum" id="toc-budget-und-entscheidungsraum" class="nav-link" data-scroll-target="#budget-und-entscheidungsraum"><span class="header-section-number">14.2.2</span> Budget und Entscheidungsraum</a></li>
+  <li><a href="#verschuldung" id="toc-verschuldung" class="nav-link" data-scroll-target="#verschuldung"><span class="header-section-number">14.2.3</span> Verschuldung</a></li>
+  <li><a href="#spielende" id="toc-spielende" class="nav-link" data-scroll-target="#spielende"><span class="header-section-number">14.2.4</span> Spielende</a></li>
+  </ul></li>
+  <li><a href="#unternehmensdynamik" id="toc-unternehmensdynamik" class="nav-link" data-scroll-target="#unternehmensdynamik"><span class="header-section-number">14.3</span> Unternehmensdynamik</a>
+  <ul class="collapse">
+  <li><a href="#funktionale-zusammenhänge" id="toc-funktionale-zusammenhänge" class="nav-link" data-scroll-target="#funktionale-zusammenhänge"><span class="header-section-number">14.3.1</span> Funktionale Zusammenhänge</a></li>
+  <li><a href="#unternehmensvariablen" id="toc-unternehmensvariablen" class="nav-link" data-scroll-target="#unternehmensvariablen"><span class="header-section-number">14.3.2</span> Unternehmensvariablen</a></li>
+  </ul></li>
+  <li><a href="#private-nutzenfunktionen-der-agenten" id="toc-private-nutzenfunktionen-der-agenten" class="nav-link" data-scroll-target="#private-nutzenfunktionen-der-agenten"><span class="header-section-number">14.4</span> Private Nutzenfunktionen der Agenten</a>
+  <ul class="collapse">
+  <li><a href="#berechnung" id="toc-berechnung" class="nav-link" data-scroll-target="#berechnung"><span class="header-section-number">14.4.1</span> Berechnung</a></li>
+  <li><a href="#konfliktstruktur" id="toc-konfliktstruktur" class="nav-link" data-scroll-target="#konfliktstruktur"><span class="header-section-number">14.4.2</span> Konfliktstruktur</a></li>
+  </ul></li>
+  <li><a href="#verhandlungsmechanismus" id="toc-verhandlungsmechanismus" class="nav-link" data-scroll-target="#verhandlungsmechanismus"><span class="header-section-number">14.5</span> Verhandlungsmechanismus</a></li>
+  <li><a href="#designentscheidungen" id="toc-designentscheidungen" class="nav-link" data-scroll-target="#designentscheidungen"><span class="header-section-number">14.6</span> Designentscheidungen</a>
+  <ul class="collapse">
+  <li><a href="#zufällige-elemente" id="toc-zufällige-elemente" class="nav-link" data-scroll-target="#zufällige-elemente"><span class="header-section-number">14.6.1</span> Zufällige Elemente</a></li>
+  <li><a href="#komplexität" id="toc-komplexität" class="nav-link" data-scroll-target="#komplexität"><span class="header-section-number">14.6.2</span> Komplexität</a></li>
+  </ul></li>
+  <li><a href="#einordnung-in-die-principal-agent-theorie" id="toc-einordnung-in-die-principal-agent-theorie" class="nav-link" data-scroll-target="#einordnung-in-die-principal-agent-theorie"><span class="header-section-number">14.7</span> Einordnung in die Principal-Agent-Theorie</a></li>
+  <li><a href="#spieltheoretische-einordnung-des-implementierten-experiment-designs" id="toc-spieltheoretische-einordnung-des-implementierten-experiment-designs" class="nav-link" data-scroll-target="#spieltheoretische-einordnung-des-implementierten-experiment-designs"><span class="header-section-number">14.8</span> Spieltheoretische Einordnung des implementierten Experiment-Designs</a>
+  <ul class="collapse">
+  <li><a href="#abweichungen-vom-theoretischen-modell" id="toc-abweichungen-vom-theoretischen-modell" class="nav-link" data-scroll-target="#abweichungen-vom-theoretischen-modell"><span class="header-section-number">14.8.1</span> Abweichungen vom theoretischen Modell</a></li>
+  <li><a href="#gleichgewichtsanalyse-des-implementierten-designs" id="toc-gleichgewichtsanalyse-des-implementierten-designs" class="nav-link" data-scroll-target="#gleichgewichtsanalyse-des-implementierten-designs"><span class="header-section-number">14.8.2</span> Gleichgewichtsanalyse des implementierten Designs</a></li>
+  </ul></li>
+  <li><a href="#hypothesenkatalog" id="toc-hypothesenkatalog" class="nav-link" data-scroll-target="#hypothesenkatalog"><span class="header-section-number">14.9</span> Hypothesenkatalog</a>
+  <ul class="collapse">
+  <li><a href="#cluster-i-wiederholtes-spiel-und-reputationsaufbau" id="toc-cluster-i-wiederholtes-spiel-und-reputationsaufbau" class="nav-link" data-scroll-target="#cluster-i-wiederholtes-spiel-und-reputationsaufbau"><span class="header-section-number">14.9.1</span> Cluster I: Wiederholtes Spiel und Reputationsaufbau</a></li>
+  <li><a href="#cluster-ii-drei-spieler-und-moral-hazard" id="toc-cluster-ii-drei-spieler-und-moral-hazard" class="nav-link" data-scroll-target="#cluster-ii-drei-spieler-und-moral-hazard"><span class="header-section-number">14.9.2</span> Cluster II: Drei Spieler und Moral Hazard</a></li>
+  <li><a href="#cluster-iii-zeitdruck-und-kognitive-belastung" id="toc-cluster-iii-zeitdruck-und-kognitive-belastung" class="nav-link" data-scroll-target="#cluster-iii-zeitdruck-und-kognitive-belastung"><span class="header-section-number">14.9.3</span> Cluster III: Zeitdruck und kognitive Belastung</a></li>
+  <li><a href="#cluster-iv-informationsasymmetrie-und-cheap-talk" id="toc-cluster-iv-informationsasymmetrie-und-cheap-talk" class="nav-link" data-scroll-target="#cluster-iv-informationsasymmetrie-und-cheap-talk"><span class="header-section-number">14.9.4</span> Cluster IV: Informationsasymmetrie und Cheap Talk</a></li>
+  <li><a href="#cluster-v-soziale-präferenzen-und-vertrauen" id="toc-cluster-v-soziale-präferenzen-und-vertrauen" class="nav-link" data-scroll-target="#cluster-v-soziale-präferenzen-und-vertrauen"><span class="header-section-number">14.9.5</span> Cluster V: Soziale Präferenzen und Vertrauen</a></li>
+  <li><a href="#cluster-vi-vr-spezifische-effekte" id="toc-cluster-vi-vr-spezifische-effekte" class="nav-link" data-scroll-target="#cluster-vi-vr-spezifische-effekte"><span class="header-section-number">14.9.6</span> Cluster VI: VR-spezifische Effekte</a></li>
+  <li><a href="#hypothesen-übersichtstabelle" id="toc-hypothesen-übersichtstabelle" class="nav-link" data-scroll-target="#hypothesen-übersichtstabelle"><span class="header-section-number">14.9.7</span> Hypothesen: Übersichtstabelle</a></li>
+  </ul></li>
+  <li><a href="#vergleich-modellvorhersagen-vs.-beobachtetes-verhalten" id="toc-vergleich-modellvorhersagen-vs.-beobachtetes-verhalten" class="nav-link" data-scroll-target="#vergleich-modellvorhersagen-vs.-beobachtetes-verhalten"><span class="header-section-number">14.10</span> Vergleich: Modellvorhersagen vs.&nbsp;beobachtetes Verhalten</a>
+  <ul class="collapse">
+  <li><a href="#beobachtungen-zu-h1-folk-theorem-kooperation" id="toc-beobachtungen-zu-h1-folk-theorem-kooperation" class="nav-link" data-scroll-target="#beobachtungen-zu-h1-folk-theorem-kooperation"><span class="header-section-number">14.10.1</span> Beobachtungen zu H1 (Folk-Theorem-Kooperation)</a></li>
+  <li><a href="#beobachtungen-zu-h4-relative-performance-evaluation" id="toc-beobachtungen-zu-h4-relative-performance-evaluation" class="nav-link" data-scroll-target="#beobachtungen-zu-h4-relative-performance-evaluation"><span class="header-section-number">14.10.2</span> Beobachtungen zu H4 (Relative Performance Evaluation)</a></li>
+  <li><a href="#beobachtungen-zu-h7h9-zeitdruck-und-kognitiver-overload" id="toc-beobachtungen-zu-h7h9-zeitdruck-und-kognitiver-overload" class="nav-link" data-scroll-target="#beobachtungen-zu-h7h9-zeitdruck-und-kognitiver-overload"><span class="header-section-number">14.10.3</span> Beobachtungen zu H7/H9 (Zeitdruck und Kognitiver Overload)</a></li>
+  <li><a href="#beobachtungen-zu-h10-cheap-talk-signaling" id="toc-beobachtungen-zu-h10-cheap-talk-signaling" class="nav-link" data-scroll-target="#beobachtungen-zu-h10-cheap-talk-signaling"><span class="header-section-number">14.10.4</span> Beobachtungen zu H10 (Cheap-Talk-Signaling)</a></li>
+  <li><a href="#beobachtungen-zu-h14-bounded-rationality" id="toc-beobachtungen-zu-h14-bounded-rationality" class="nav-link" data-scroll-target="#beobachtungen-zu-h14-bounded-rationality"><span class="header-section-number">14.10.5</span> Beobachtungen zu H14 (Bounded Rationality)</a></li>
+  <li><a href="#beobachtungen-zu-h16h17h18-vr-spezifische-effekte" id="toc-beobachtungen-zu-h16h17h18-vr-spezifische-effekte" class="nav-link" data-scroll-target="#beobachtungen-zu-h16h17h18-vr-spezifische-effekte"><span class="header-section-number">14.10.6</span> Beobachtungen zu H16/H17/H18 (VR-spezifische Effekte)</a></li>
+  <li><a href="#zusammenfassung-des-vergleichs" id="toc-zusammenfassung-des-vergleichs" class="nav-link" data-scroll-target="#zusammenfassung-des-vergleichs"><span class="header-section-number">14.10.7</span> Zusammenfassung des Vergleichs</a></li>
+  </ul></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../Workshop/workshop_szenario.html">Empirischer Workshop &amp; Modell</a></li><li class="breadcrumb-item"><a href="../Workshop/spieltheorie.html"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">Spieltheoretisches Modell</span></a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">Spieltheoretisches Modell</span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<section id="einleitung" class="level2" data-number="14.1">
+<h2 data-number="14.1" class="anchored" data-anchor-id="einleitung"><span class="header-section-number">14.1</span> Einleitung</h2>
+<p>Das in dieser Arbeit entwickelte Workshop-Szenario modelliert eine dynamische Mehrrundenverhandlung unter asymmetrischer Information auf Basis des Principal-Agent-Ansatzes. Im Zentrum steht die Interaktion zwischen drei Akteuren: einem Principal (CEO) sowie zwei Agenten (Manager A und Manager B).</p>
+<p>Jeder Akteur erhält zu Beginn des Szenarios eine zufällig ausgewählte Persona, welche individuelle Präferenzen und Zielsetzungen definiert. Diese Präferenzen sind privat und für die jeweils anderen Akteure nicht beobachtbar, wodurch eine klassische Informationsasymmetrie entsteht.</p>
+<p>Das Szenario umfasst mindestens drei Verhandlungsrunden mit einer maximalen Dauer von jeweils fünf Minuten. Die tatsächliche Anzahl der Runden ist jedoch stochastisch und den Akteuren ex ante unbekannt. Diese Unsicherheit verhindert endrundenbasierte Strategien und erhöht die strategische Komplexität.</p>
+<p>Im Mittelpunkt jeder Runde steht die Allokation eines Budgets auf vier Stellungsgrößen. Diese beeinflussen sowohl die Entwicklung des Unternehmens als auch die privaten Nutzen der Agenten über nichtlineare und für die Akteure intransparente Zusammenhänge. Dadurch entsteht ein komplexes Entscheidungsumfeld mit konfligierenden Zielsystemen.</p>
+<div id="fig-pa-zyklus" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Fluss- und Prinzip-Skizze einer Verhandlungsrunde zwischen Prinzipal und zwei konkurrierenden Agenten">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-pa-zyklus-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="assets/charts/principal_agent_zyklus.svg" class="img-fluid figure-img" alt="Fluss- und Prinzip-Skizze einer Verhandlungsrunde zwischen Prinzipal und zwei konkurrierenden Agenten">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-pa-zyklus-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Abbildung&nbsp;14.1: Prinzip-Skizze einer Verhandlungsrunde im Principal-Agent-Modell: Private Personas, Budgetallokation, Black-Box-Transformation, CEO-Auswahl (APPROVED) und stochastisches Spielende
+</figcaption>
+</figure>
+</div>
+<hr>
+</section>
+<section id="modellbeschreibung" class="level2" data-number="14.2">
+<h2 data-number="14.2" class="anchored" data-anchor-id="modellbeschreibung"><span class="header-section-number">14.2</span> Modellbeschreibung</h2>
+<section id="akteure-und-rollen" class="level3" data-number="14.2.1">
+<h3 data-number="14.2.1" class="anchored" data-anchor-id="akteure-und-rollen"><span class="header-section-number">14.2.1</span> Akteure und Rollen</h3>
+<p><strong>Principal (CEO).</strong><br>
+Der Principal ist primär an der Entwicklung des Unternehmens interessiert, trifft jedoch seine Entscheidungen unter Berücksichtigung einer durch die Persona vorgegebenen Präferenzstruktur. Diese Präferenz kann eine der Dimensionen der Unternehmensperformance besonders gewichten. Eine explizite formale Nutzenfunktion des Principals wird nicht modelliert; stattdessen erfolgt die Entscheidungsfindung im Sinne eines rollenbasierten Verhaltens (Role-Playing).</p>
+<p><strong>Agenten (Manager A und B).</strong><br>
+Die Agenten maximieren ihren privaten Nutzen, der durch ihre jeweilige Persona definiert ist. Gleichzeitig müssen sie Budgetallokationen vorschlagen, die eine hinreichend hohe Wahrscheinlichkeit besitzen, vom Principal akzeptiert zu werden. Daraus ergibt sich ein Zielkonflikt zwischen individueller Nutzenmaximierung und organisationaler Effizienz.</p>
+<p><strong>Personas.</strong><br>
+Personas determinieren die Präferenzen der Akteure. Während die Persona des Principals eine implizite Gewichtung der Unternehmensziele vorgibt, definieren die Personas der Agenten deren private Nutzenfunktionen.</p>
+<hr>
+</section>
+<section id="budget-und-entscheidungsraum" class="level3" data-number="14.2.2">
+<h3 data-number="14.2.2" class="anchored" data-anchor-id="budget-und-entscheidungsraum"><span class="header-section-number">14.2.2</span> Budget und Entscheidungsraum</h3>
+<p>Zu Beginn jeder Runde <span class="math inline">\(t \in \mathbb{N}\)</span> steht ein Budget <span class="math inline">\(b_t &gt; 0\)</span> zur Verfügung, wobei für die erste Runde gilt:</p>
+<p><span class="math display">\[b_1 = 15\]</span></p>
+<p>Die Agenten verteilen das Budget auf vier Stellungsgrößen <span class="math inline">\(s_{k,t} \in [0,1]\)</span> mit <span class="math inline">\(k = 1, \dots, 4\)</span>. Die Gesamtallokation ist beschränkt durch:</p>
+<p><span class="math display">\[\sum_{k=1}^{4} s_{k,t} \leq \frac{4}{3}\]</span></p>
+<p>Das verbleibende Budget nach Allokation ergibt sich zu:</p>
+<p><span class="math display">\[b_t^{res} = b_t \left(1 - \frac{1}{3} \sum_{k=1}^{4} s_{k,t} \right)\]</span></p>
+<p>Diese Formulierung erlaubt eine Überallokation des Budgets bis zu 133 %, was zur Aufnahme von Schulden führt.</p>
+<hr>
+</section>
+<section id="verschuldung" class="level3" data-number="14.2.3">
+<h3 data-number="14.2.3" class="anchored" data-anchor-id="verschuldung"><span class="header-section-number">14.2.3</span> Verschuldung</h3>
+<p>Im Falle einer Überallokation (<span class="math inline">\(b_t^{res} &lt; 0\)</span>) wird ein Kredit mit einem Zinssatz von 100 % aufgenommen. Das effektive Budget ergibt sich somit zu:</p>
+<p><span class="math display">\[b_t^{final} = \begin{cases} b_t^{res}, &amp; \text{falls } b_t^{res} \geq 0 \\ 2 \cdot b_t^{res}, &amp; \text{falls } b_t^{res} &lt; 0 \end{cases}\]</span></p>
+<hr>
+</section>
+<section id="spielende" class="level3" data-number="14.2.4">
+<h3 data-number="14.2.4" class="anchored" data-anchor-id="spielende"><span class="header-section-number">14.2.4</span> Spielende</h3>
+<p>Das Spiel endet entweder durch Insolvenz (<span class="math inline">\(b_t^{final} &lt; 0\)</span>) oder durch ein stochastisches Abbruchkriterium ab Runde <span class="math inline">\(t \geq 3\)</span>.</p>
+<p>Die Fortsetzungswahrscheinlichkeit ist definiert als:</p>
+<p><span class="math display">\[P(\text{Fortsetzung in Runde } t) = \begin{cases} 1, &amp; t &lt; 3 \\ \frac{1}{t - 2}, &amp; t \geq 3 \end{cases}\]</span></p>
+<p>Diese Konstruktion impliziert eine mit zunehmender Rundenzahl sinkende Fortsetzungswahrscheinlichkeit.</p>
+<hr>
+</section>
+</section>
+<section id="unternehmensdynamik" class="level2" data-number="14.3">
+<h2 data-number="14.3" class="anchored" data-anchor-id="unternehmensdynamik"><span class="header-section-number">14.3</span> Unternehmensdynamik</h2>
+<p>Die Entwicklung des Unternehmens wird durch vier zentrale Outputgrößen bestimmt:</p>
+<ul>
+<li>Direkter Umsatz <span class="math inline">\(u_t\)</span></li>
+<li>Zukünftige Investitionen <span class="math inline">\(i_t\)</span></li>
+<li>Sozialpolitische Sichtbarkeit <span class="math inline">\(s_t\)</span></li>
+<li>Ethisches Verhalten <span class="math inline">\(e_t\)</span></li>
+</ul>
+<p>Das Budget der folgenden Runde ergibt sich zu:</p>
+<p><span class="math display">\[b_{t+1} = b_t^{final} + i_{t-1} \cdot u_t + \mathbb{1}_{\{x_t &lt; s_t\}} \cdot e_t \cdot 10 \cdot t^2\]</span></p>
+<p>mit einer Zufallsvariable:</p>
+<p><span class="math display">\[x_t \sim \mathcal{U}(0,1)\]</span></p>
+<p>Für die Initialisierung gilt:</p>
+<p><span class="math display">\[i_0 = 1\]</span></p>
+<p>Die sozialpolitische Sichtbarkeit <span class="math inline">\(s_t\)</span> bestimmt die Eintrittswahrscheinlichkeit eines externen Ereignisses, dessen Wirkung durch das ethische Verhalten <span class="math inline">\(e_t\)</span> moduliert wird.</p>
+<hr>
+<section id="funktionale-zusammenhänge" class="level3" data-number="14.3.1">
+<h3 data-number="14.3.1" class="anchored" data-anchor-id="funktionale-zusammenhänge"><span class="header-section-number">14.3.1</span> Funktionale Zusammenhänge</h3>
+<p>Die Outputgrößen basieren auf transformierten Stellungsgrößen:</p>
+<p><span class="math display">\[\tilde{s}_{k,t} = e_k(s_{k,t})\]</span></p>
+<p>Die Transformationsfunktionen werden in jeder Runde zufällig zugewiesen und sind den Akteuren nicht bekannt.</p>
+<p><strong>Transformationsfunktionen:</strong></p>
+<ul>
+<li>Linear:</li>
+</ul>
+<p><span class="math display">\[f(x) = a x, \quad a \in (0,1)\]</span></p>
+<ul>
+<li>Stufenfunktion:</li>
+</ul>
+<p><span class="math display">\[g(x) = \begin{cases} 0, &amp; x &lt; 0.33 \\ 0.5, &amp; 0.33 \leq x &lt; 0.66 \\ 1, &amp; x \geq 0.66 \end{cases}\]</span></p>
+<ul>
+<li>Ease-In-Out:</li>
+</ul>
+<p><span class="math display">\[h(x) = \begin{cases} 2x^2, &amp; x &lt; 0.5 \\ 1 - \dfrac{(-2x + 2)^2}{2}, &amp; x \geq 0.5 \end{cases}\]</span></p>
+<ul>
+<li>Sinusfunktion:</li>
+</ul>
+<p><span class="math display">\[i(x) = 0.5 + \frac{1}{4} \left[ \sin\!\left(\frac{3\pi}{2} + 2\pi x\right) + \sin\!\left(\frac{3\pi}{2} + 5\pi x\right) \right]\]</span></p>
+<hr>
+<p>Die aggregierte Wirkung auf eine Unternehmensvariable <span class="math inline">\(j \in \{u,i,s,e\}\)</span> ergibt sich zu:</p>
+<p><span class="math display">\[S_{j,t} = \sum_{k=1}^{4} w_{j,k} \cdot \tilde{s}_{k,t}, \quad w_{j,k} \in [-1,1]\]</span></p>
+<p>Zur Normierung wird verwendet:</p>
+<p><span class="math display">\[I_{j,t} = \frac{S_{j,t} - S_j^{min}}{S_j^{max} - S_j^{min}}\]</span></p>
+<p>Dabei werden die Schranken approximiert durch:</p>
+<p><span class="math display">\[S_j^{max} = \sum_{k:\, w_{j,k} &gt; 0} w_{j,k}, \quad S_j^{min} = \sum_{k:\, w_{j,k} &lt; 0} w_{j,k}\]</span></p>
+<p>Diese Approximation erfolgt zur Laufzeit und gewährleistet eine robuste Skalierung auf das Intervall <span class="math inline">\([0,1]\)</span>.</p>
+<hr>
+</section>
+<section id="unternehmensvariablen" class="level3" data-number="14.3.2">
+<h3 data-number="14.3.2" class="anchored" data-anchor-id="unternehmensvariablen"><span class="header-section-number">14.3.2</span> Unternehmensvariablen</h3>
+<ul>
+<li><strong>Direkter Umsatz:</strong></li>
+</ul>
+<p><span class="math display">\[u_t = b_t \cdot \frac{I_{u,t}^{1/3}}{0.5^{1/3}}\]</span></p>
+<ul>
+<li><strong>Zukünftige Investitionen:</strong></li>
+</ul>
+<p><span class="math display">\[i_t = \frac{8}{3}\, I_{i,t}^2 + 3\]</span></p>
+<ul>
+<li><strong>Sozialpolitische Sichtbarkeit:</strong></li>
+</ul>
+<p><span class="math display">\[s_t = I_{s,t}\]</span></p>
+<p>Persistenz:</p>
+<p><span class="math display">\[s_{t+1} = \begin{cases} I_{s,t+1}, &amp; \text{falls Ereignis eintritt} \\ 0.5\, s_t + I_{s,t+1}, &amp; \text{sonst} \end{cases}\]</span></p>
+<ul>
+<li><strong>Ethisches Verhalten:</strong></li>
+</ul>
+<p><span class="math display">\[e_t = 3\, I_{e,t} - 1.5\]</span></p>
+<hr>
+</section>
+</section>
+<section id="private-nutzenfunktionen-der-agenten" class="level2" data-number="14.4">
+<h2 data-number="14.4" class="anchored" data-anchor-id="private-nutzenfunktionen-der-agenten"><span class="header-section-number">14.4</span> Private Nutzenfunktionen der Agenten</h2>
+<p>Jeder Agent besitzt drei private Nutzenkomponenten.</p>
+<section id="berechnung" class="level3" data-number="14.4.1">
+<h3 data-number="14.4.1" class="anchored" data-anchor-id="berechnung"><span class="header-section-number">14.4.1</span> Berechnung</h3>
+<p>Die Wirkung der Stellungsgrößen ergibt sich zu:</p>
+<p><span class="math display">\[S_{p,l,t} = \sum_{k=1}^{4} w_{p,l,k} \cdot s_{k,t}, \quad w_{p,l,k} \in \{-1,0,1\}\]</span></p>
+<p>Beschränkung:</p>
+<p><span class="math display">\[S_{p,l,t} = \min\!\left(1,\, \max(0,\, S_{p,l,t}) \right)\]</span></p>
+<p>Der Gesamtnutzen pro Runde ist:</p>
+<p><span class="math display">\[p_t = \sum_{l=1}^{3} \left\lfloor 10 \cdot S_{p,l,t} \right\rfloor\]</span></p>
+<hr>
+</section>
+<section id="konfliktstruktur" class="level3" data-number="14.4.2">
+<h3 data-number="14.4.2" class="anchored" data-anchor-id="konfliktstruktur"><span class="header-section-number">14.4.2</span> Konfliktstruktur</h3>
+<p>Die Agenten stehen in einem strukturellen Zielkonflikt zwischen individueller Nutzenmaximierung und der Wahrscheinlichkeit, dass ihr Vorschlag vom Principal akzeptiert wird. Aufgrund der privaten Natur der Nutzenfunktionen liegt ein Spiel unvollständiger Information vor.</p>
+<hr>
+</section>
+</section>
+<section id="verhandlungsmechanismus" class="level2" data-number="14.5">
+<h2 data-number="14.5" class="anchored" data-anchor-id="verhandlungsmechanismus"><span class="header-section-number">14.5</span> Verhandlungsmechanismus</h2>
+<p>Beide Agenten schlagen Budgetallokationen vor:</p>
+<p><span class="math display">\[\mathbf{s}_t^{(A)}, \quad \mathbf{s}_t^{(B)}\]</span></p>
+<p>Der Principal wählt:</p>
+<p><span class="math display">\[\mathbf{s}_t^* \in \{\mathbf{s}_t^{(A)},\, \mathbf{s}_t^{(B)}\}\]</span></p>
+<p>Der nicht gewählte Agent erhält einen reduzierten Nutzen:</p>
+<p><span class="math display">\[p_t^{final} = \begin{cases} p_t, &amp; \text{falls ausgewählt} \\ \left\lfloor 0.75 \cdot p_t \right\rfloor, &amp; \text{sonst} \end{cases}\]</span></p>
+<hr>
+</section>
+<section id="designentscheidungen" class="level2" data-number="14.6">
+<h2 data-number="14.6" class="anchored" data-anchor-id="designentscheidungen"><span class="header-section-number">14.6</span> Designentscheidungen</h2>
+<section id="zufällige-elemente" class="level3" data-number="14.6.1">
+<h3 data-number="14.6.1" class="anchored" data-anchor-id="zufällige-elemente"><span class="header-section-number">14.6.1</span> Zufällige Elemente</h3>
+<ul>
+<li>Personas</li>
+<li>Transformationsfunktionen</li>
+<li>Gewichtungen</li>
+<li>Rundenzahl</li>
+</ul>
+<p>Diese Elemente reduzieren strategische Vorhersagbarkeit und erhöhen die Robustheit des Szenarios.</p>
+<hr>
+</section>
+<section id="komplexität" class="level3" data-number="14.6.2">
+<h3 data-number="14.6.2" class="anchored" data-anchor-id="komplexität"><span class="header-section-number">14.6.2</span> Komplexität</h3>
+<p>Die Verwendung nichtlinearer Transformationen erzeugt bewusst eine hohe funktionale Komplexität, um reale Entscheidungsumgebungen mit schwer nachvollziehbaren Kausalitäten abzubilden.</p>
+<hr>
+</section>
+</section>
+<section id="einordnung-in-die-principal-agent-theorie" class="level2" data-number="14.7">
+<h2 data-number="14.7" class="anchored" data-anchor-id="einordnung-in-die-principal-agent-theorie"><span class="header-section-number">14.7</span> Einordnung in die Principal-Agent-Theorie</h2>
+<p>Das Modell integriert zentrale Problemstellungen der Principal-Agent-Theorie:</p>
+<ul>
+<li>Moral Hazard</li>
+<li>Hidden Information</li>
+<li>Hidden Action</li>
+</ul>
+<p>Darüber hinaus erweitert es klassische Modelle durch:</p>
+<ul>
+<li>Mehragentensysteme mit Wettbewerb</li>
+<li>Dynamische Interaktionen</li>
+<li>Endogene Ressourcenentwicklung</li>
+<li>Stochastisches Spielende</li>
+</ul>
+<hr>
+</section>
+<section id="spieltheoretische-einordnung-des-implementierten-experiment-designs" class="level2" data-number="14.8">
+<h2 data-number="14.8" class="anchored" data-anchor-id="spieltheoretische-einordnung-des-implementierten-experiment-designs"><span class="header-section-number">14.8</span> Spieltheoretische Einordnung des implementierten Experiment-Designs</h2>
+<p>Das tatsächlich durchgeführte Experiment weicht in mehreren Punkten vom theoretischen Idealmodell ab. Diese Abweichungen sind teilweise bewusste Designentscheidungen, die die externe Validität erhöhen, und teilweise praktische Kompromisse.</p>
+<section id="abweichungen-vom-theoretischen-modell" class="level3" data-number="14.8.1">
+<h3 data-number="14.8.1" class="anchored" data-anchor-id="abweichungen-vom-theoretischen-modell"><span class="header-section-number">14.8.1</span> Abweichungen vom theoretischen Modell</h3>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Dimension</th>
+<th>Theoretisches Modell</th>
+<th>Implementiertes Design</th>
+<th>Implikation</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Rationalität</td>
+<td>Vollständige Rationalität</td>
+<td>BWL-Erstsemesterstudierende ohne VR-Vorerfahrung</td>
+<td>Bounded Rationality zu erwarten (Simon 1955)</td>
+</tr>
+<tr class="even">
+<td>Spielende</td>
+<td>Stochastisch, bekannte Verteilung</td>
+<td>Stochastisch, Verteilung bekannt (min. 3 Runden)</td>
+<td>Backward-Induction-Problem vermieden; Folk-Theorem-Bedingungen erfüllt</td>
+</tr>
+<tr class="odd">
+<td>Kommunikation</td>
+<td>Nur Allokationsvorschläge</td>
+<td>Verbale Kommunikation + VR-Avatare</td>
+<td>Cheap-Talk-Kanal zusätzlich vorhanden; nicht modelliert</td>
+</tr>
+<tr class="even">
+<td>Transformationsfunktionen</td>
+<td>Bekannt im Modell</td>
+<td>Unbekannt für Akteure</td>
+<td>Erhöht kognitive Last erheblich; begünstigt Heuristiken</td>
+</tr>
+<tr class="odd">
+<td>Nutzenfunktionen</td>
+<td>Privat und stabil</td>
+<td>Privat, durch Persona vorgegeben</td>
+<td>Typen-Heterogenität wie in Adverse-Selection-Modellen</td>
+</tr>
+<tr class="even">
+<td>VR-Umgebung</td>
+<td>Nicht modelliert</td>
+<td>Vollimmersive VR-Umgebung (Meta Quest)</td>
+<td>Präsenzerleben und Avatar-Effekte nicht im formalen Modell</td>
+</tr>
+<tr class="odd">
+<td>Zeitdruck</td>
+<td>Nicht modelliert</td>
+<td>3–5 Minuten pro Runde</td>
+<td>Kognitiver Stress; verändert Entscheidungsqualität</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="gleichgewichtsanalyse-des-implementierten-designs" class="level3" data-number="14.8.2">
+<h3 data-number="14.8.2" class="anchored" data-anchor-id="gleichgewichtsanalyse-des-implementierten-designs"><span class="header-section-number">14.8.2</span> Gleichgewichtsanalyse des implementierten Designs</h3>
+<p>Das implementierte Design ist ein unvollständiges Informationsspiel mit mehreren Agenten. Die spieltheoretisch relevanten Charakteristika sind:</p>
+<p><strong>Typ 1: Bayesianisches Nash-Gleichgewicht unter unvollständiger Information (Harsanyi 1967)</strong> Da die Persona-Typen privat sind, liegt ein Spiel mit unvollständiger Information vor. Das bayesianische Gleichgewicht setzt voraus, dass der Principal Prior-Beliefs über Agenten-Typen aktualisiert. In endlichen Experimenten mit kurzer Zeitreihe ist diese Aktualisierung begrenzt möglich.</p>
+<p><strong>Typ 2: Folk-Theorem-kompatibles Setting (Fudenberg &amp; Maskin 1986)</strong> Das stochastische Spielende mit Fortsetzungswahrscheinlichkeit <span class="math inline">\(P(t) = \frac{1}{t-2}\)</span> für <span class="math inline">\(t \geq 3\)</span> erzeugt effektiv eine unendliche Horizont-Situation in den frühen Runden. Das Folk Theorem besagt, dass unter diesen Bedingungen ein breites Spektrum an kooperativen und nicht-kooperativen Gleichgewichten möglich ist. Konkret: Reputationsaufbau durch den Principal (oder durch Agenten) ist als Gleichgewichtsstrategie rationalisierbar.</p>
+<p><strong>Typ 3: Relative Performance Evaluation (Holmström 1982)</strong> Da beide Agenten ihre Allokation dem Principal präsentieren und der Principal eine wählt, entsteht automatisch ein Vergleichsmechanismus — der Principal nutzt Agenten B als relativen Maßstab für Agenten A und umgekehrt. Dies eliminiert gemeinsame Schocks und erhöht Anreizintensität.</p>
+<hr>
+</section>
+</section>
+<section id="hypothesenkatalog" class="level2" data-number="14.9">
+<h2 data-number="14.9" class="anchored" data-anchor-id="hypothesenkatalog"><span class="header-section-number">14.9</span> Hypothesenkatalog</h2>
+<p>Der folgende Hypothesenkatalog leitet aus der spieltheoretischen Literatur sowie verwandten Disziplinen testbare Vorhersagen für die spezifischen Bedingungen des implementierten Experiments ab. Jede Hypothese ist einer Versuchsbedingung zugeordnet und mit einer Primärquelle belegt.</p>
+<section id="cluster-i-wiederholtes-spiel-und-reputationsaufbau" class="level3" data-number="14.9.1">
+<h3 data-number="14.9.1" class="anchored" data-anchor-id="cluster-i-wiederholtes-spiel-und-reputationsaufbau"><span class="header-section-number">14.9.1</span> Cluster I: Wiederholtes Spiel und Reputationsaufbau</h3>
+<p><strong>H1 — Folk-Theorem-Kooperation</strong> <em>(Fudenberg &amp; Maskin, 1986)</em> &gt; In einem wiederholten Spiel mit stochastischem Ende und hinreichend hoher Fortsetzungswahrscheinlichkeit sollten kooperative Strategien auf dem Gleichgewichtspfad erscheinen. Konkreter: Der Anteil von Allokationsvorschlägen, die die Unternehmensperformance maximieren (statt private Nutzen), sollte mit zunehmender Rundenzahl steigen.</p>
+<p><strong>H2 — Reputation durch sequentielle Signale</strong> <em>(Kreps &amp; Wilson, 1982)</em> &gt; Sowohl Principal als auch Agenten können durch frühes strategisches Verhalten Reputation aufbauen. Vorhersage: Agenten, die in Runde 1 einen unternehmensdienlichen Vorschlag machen (auch auf Kosten ihrer Persona), werden in späteren Runden bevorzugt ausgewählt und sichern sich damit höhere Gesamtpunkte.</p>
+<p><strong>H3 — Kein vollständiges Backward Induction</strong> <em>(Selten, 1978 — Chain Store Paradox)</em> &gt; Bei endlichen Spielen mit vollständiger Rationalität würde Backward Induction Kooperation ausschließen. Das stochastische Spielende verhindert diesen Mechanismus: Teilnehmer können die letzte Runde nicht sicher identifizieren und spielen deshalb nicht-defizierende Strategien noch in späten Runden.</p>
+<hr>
+</section>
+<section id="cluster-ii-drei-spieler-und-moral-hazard" class="level3" data-number="14.9.2">
+<h3 data-number="14.9.2" class="anchored" data-anchor-id="cluster-ii-drei-spieler-und-moral-hazard"><span class="header-section-number">14.9.2</span> Cluster II: Drei Spieler und Moral Hazard</h3>
+<p><strong>H4 — Relative Performance Evaluation</strong> <em>(Holmström, 1982 — Moral Hazard in Teams)</em> &gt; Mit zwei konkurrierenden Agenten verwendet der Principal implizit eine relative Performance Evaluation: Er wählt den Agenten, dessen Vorschlag besser zur eigenen (unbekannten) Zielfunktion passt. Vorhersage: Agenten werden nicht nur die Unternehmensperformance optimieren, sondern auch versuchen, den Vorschlag des Gegners zu antizipieren und zu übertreffen (strategischer Wettbewerb).</p>
+<p><strong>H5 — Adverse Selection durch Personas</strong> <em>(Demski &amp; Sappington, 1984)</em> &gt; Die zufällig zugewiesenen Personas erzeugen heterogene Typen (unterschiedliche private Nutzenfunktionen). Der Principal kann Typen ex ante nicht beobachten. Vorhersage: Agenten mit stark divergierenden Personas vom Unternehmensinteresse werden systematisch abgewählt; dieser Selektionseffekt verändert die Allokationsmuster über Runden.</p>
+<p><strong>H6 — Koalitionsbildung gegen den Principal</strong> <em>(Gamson, 1961)</em> &gt; In Dreiparteienverhandlungen ist Koalitionsbildung eine häufige Strategie, wenn zwei Parteien gemeinsame Interessen gegen eine dritte haben. Vorhersage: Wenn der Principal aus Sicht beider Agenten systematisch unfair alloziert, sollten Agenten implizite Koalitionsstrategien entwickeln (z. B. ähnliche Allokationsvorschläge, gegenseitige Unterstützung in verbaler Kommunikation).</p>
+<hr>
+</section>
+<section id="cluster-iii-zeitdruck-und-kognitive-belastung" class="level3" data-number="14.9.3">
+<h3 data-number="14.9.3" class="anchored" data-anchor-id="cluster-iii-zeitdruck-und-kognitive-belastung"><span class="header-section-number">14.9.3</span> Cluster III: Zeitdruck und kognitive Belastung</h3>
+<p><strong>H7 — Zeitdruck und Entscheidungsqualität</strong> <em>(Carnevale &amp; Lawler, 1986; Stuhlmacher et al., 1998)</em> &gt; Zeitdruck führt zu vereinfachten Heuristiken. Mit 3–5 Minuten pro Runde und vier Inputvariablen mit unbekannten nichtlinearen Transformationen ist die kognitive Last hoch. Vorhersage: Agenten fokussieren systematisch auf 1–2 Variablen statt alle vier zu optimieren; Allokationsstrategien werden über Runden stereotyper (Anchoring-Effekt auf Vorrundenallokation).</p>
+<p><strong>H8 — Zeitdruck und distributive Verhandlung</strong> <em>(Pruitt &amp; Kim, 1994)</em> &gt; Unter Zeitdruck tendieren Verhandlungsführer zu distributiven Strategien (Kuchenteilung statt Kuchenwachstum). Vorhersage: Je näher an der Rundengrenze ein Vorschlag eingereicht wird, desto stärker orientiert er sich am privaten Nutzen des Agenten, weniger an der Unternehmensperformance.</p>
+<p><strong>H9 — Kognitiver Overload durch nichtlineare Transformationen</strong> <em>(Sweller, 1988 — Cognitive Load Theory)</em> &gt; Nichtlineare und unbekannte Transformationsfunktionen erhöhen den intrinsischen kognitiven Load stark. Vorhersage: Teilnehmer werden die Inputs als Black Box behandeln und Allokationsstrategien durch Trial-and-Error oder soziales Lernen (Beobachtung der Outputs anderer) entwickeln, statt analytisch zu optimieren.</p>
+<hr>
+</section>
+<section id="cluster-iv-informationsasymmetrie-und-cheap-talk" class="level3" data-number="14.9.4">
+<h3 data-number="14.9.4" class="anchored" data-anchor-id="cluster-iv-informationsasymmetrie-und-cheap-talk"><span class="header-section-number">14.9.4</span> Cluster IV: Informationsasymmetrie und Cheap Talk</h3>
+<p><strong>H10 — Cheap-Talk-Signaling</strong> <em>(Crawford &amp; Sobel, 1982)</em> &gt; Wenn Agenten private Information haben (Persona/Nutzenfunktion) und über einen verbalen Kommunikationskanal verfügen, entsteht Cheap Talk. Vorhersage: Agenten werden verbale Hinweise auf ihre Präferenzen geben, die strategisch verzerrt sind; der Principal lernt, diese Signale zu diskontieren. Über Runden sollte die Signaldichte abnehmen, wenn der Principal als misstrauisch wahrgenommen wird.</p>
+<p><strong>H11 — Hidden-Information-Problem und Signalgleichgewicht</strong> <em>(Akerlof, 1970; Spence, 1973)</em> &gt; Agenten mit hohem privatem Nutzen relativ zum Unternehmensinteresse (hohe Agenda-Divergenz) werden diesen Typ zu verschleiern suchen. Vorhersage: Agenten mit stark von der Unternehmensperformance abweichenden Personas zeigen weniger transparente Allokationsbegründungen und mehr strategische Ambiguität in der verbalen Kommunikation.</p>
+<hr>
+</section>
+<section id="cluster-v-soziale-präferenzen-und-vertrauen" class="level3" data-number="14.9.5">
+<h3 data-number="14.9.5" class="anchored" data-anchor-id="cluster-v-soziale-präferenzen-und-vertrauen"><span class="header-section-number">14.9.5</span> Cluster V: Soziale Präferenzen und Vertrauen</h3>
+<p><strong>H12 — Reziprozität und Vertrauensaufbau</strong> <em>(Berg, Dickhaut &amp; McCabe, 1995)</em> &gt; Wenn der Principal in einer frühen Runde einen Vorschlag eines Agenten wählt und dieser Vorschlag die Unternehmensperformance verbessert, baut sich gegenseitiges Vertrauen auf. Vorhersage: Wiederholte Auswahl desselben Agenten sollte über Runden hinweg kooperativeres Verhalten dieses Agenten erzeugen (Reziprozitätsspirale).</p>
+<p><strong>H13 — Inequity Aversion</strong> <em>(Fehr &amp; Schmidt, 1999)</em> &gt; Agenten, die wiederholt abgewählt werden, empfinden Ungerechtigkeit. Vorhersage: Wiederholt abgewählte Agenten zeigen in späteren Runden aggressivere Allokationsvorschläge oder Verweigerungsverhalten (Sabotage durch extreme Allokationen), die das Gesamtergebnis verschlechtern.</p>
+<p><strong>H14 — Bounded Rationality und Satisficing</strong> <em>(Simon, 1955)</em> &gt; Keine der Versuchspersonen ist in der Lage, die optimale Allokation zu berechnen. Vorhersage: Allokationsentscheidungen orientieren sich nicht am Optimum, sondern an einem satisfizierenden Schwellenwert; Entscheidungen verbessern sich mit Erfahrung (spätere Runden) nur geringfügig.</p>
+<hr>
+</section>
+<section id="cluster-vi-vr-spezifische-effekte" class="level3" data-number="14.9.6">
+<h3 data-number="14.9.6" class="anchored" data-anchor-id="cluster-vi-vr-spezifische-effekte"><span class="header-section-number">14.9.6</span> Cluster VI: VR-spezifische Effekte</h3>
+<p><strong>H15 — Proteus-Effekt und Avatar-Verhalten</strong> <em>(Yee &amp; Bailenson, 2007)</em> &gt; Avatare beeinflussen das Verhalten ihrer Nutzer. Vorhersage: Teilnehmer, die im VR-Experiment einen dominanten Rang (Principal/CEO) einnehmen, verhalten sich selbstbewusster und treffen konfidentere Entscheidungen als in einer realen oder videobasierten Verhandlung; der Avatar-Typ moduliert Verhandlungsintensität.</p>
+<p><strong>H16 — Erhöhte soziale Präsenz durch VR</strong> <em>(Short, Williams &amp; Christie, 1976)</em> &gt; VR-Umgebungen mit 3D-Avataren und räumlichem Audio erzeugen höhere soziale Präsenz als Text- oder Videokonferenz. Vorhersage: Die Wettbewerbsdynamik zwischen den Agenten sollte emotional intensiver erlebt werden als in einem entsprechenden Online-Experiment; qualitative Berichte sollten stärkeres Involvement zeigen.</p>
+<p><strong>H17 — Media Richness und Kommunikationsqualität</strong> <em>(Daft &amp; Lengel, 1986)</em> &gt; VR bietet durch Avatar-Gestik, räumliche Nähe und synchrone Kommunikation eine höhere „Information Richness” als Textkanal oder 2D-Video. Vorhersage: Missverständnisse über Verhandlungsintentionen sollten in VR seltener auftreten als in textbasierten Vergleichsstudien; verbale und nonverbale Signale verstärken sich gegenseitig.</p>
+<p><strong>H18 — Immersion und Entscheidungsqualität</strong> <em>(Ding, Brinkman &amp; Neerincx, 2020)</em> &gt; VR-Immersion steigert Engagement und Self-Efficacy in Verhandlungsszenarien. Vorhersage: Teilnehmer mit höherem Immersionserleben (gemessen per UEQ-S hedonischer Subskala) zeigen aktivere Verhandlungsstrategien und höhere Entscheidungsqualität als Teilnehmer mit niedrigerem Immersionserleben.</p>
+<hr>
+</section>
+<section id="hypothesen-übersichtstabelle" class="level3" data-number="14.9.7">
+<h3 data-number="14.9.7" class="anchored" data-anchor-id="hypothesen-übersichtstabelle"><span class="header-section-number">14.9.7</span> Hypothesen: Übersichtstabelle</h3>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Hypothese</th>
+<th>Versuchsbedingung</th>
+<th>Primärquelle</th>
+<th>Framework-Domäne</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>H1 Folk-Theorem-Kooperation</td>
+<td>Wiederholtes Spiel</td>
+<td>Fudenberg &amp; Maskin (1986)</td>
+<td>WB / EU</td>
+</tr>
+<tr class="even">
+<td>H2 Reputationssignaling</td>
+<td>Wiederholtes Spiel</td>
+<td>Kreps &amp; Wilson (1982)</td>
+<td>WB / EU</td>
+</tr>
+<tr class="odd">
+<td>H3 Kein Backward Induction</td>
+<td>Stochastisches Ende</td>
+<td>Selten (1978)</td>
+<td>WB</td>
+</tr>
+<tr class="even">
+<td>H4 Relative Performance Eval.</td>
+<td>Drei Spieler</td>
+<td>Holmström (1982)</td>
+<td>WB / EU</td>
+</tr>
+<tr class="odd">
+<td>H5 Adverse Selection</td>
+<td>Drei Spieler + Personas</td>
+<td>Demski &amp; Sappington (1984)</td>
+<td>WB</td>
+</tr>
+<tr class="even">
+<td>H6 Koalitionsbildung</td>
+<td>Drei Spieler</td>
+<td>Gamson (1961)</td>
+<td>WB / EU</td>
+</tr>
+<tr class="odd">
+<td>H7 Zeitdruck + Heuristiken</td>
+<td>Zeitdruck</td>
+<td>Carnevale &amp; Lawler (1986)</td>
+<td>WB / EU</td>
+</tr>
+<tr class="even">
+<td>H8 Distributive Strategie</td>
+<td>Zeitdruck</td>
+<td>Pruitt &amp; Kim (1994)</td>
+<td>WB</td>
+</tr>
+<tr class="odd">
+<td>H9 Kognitiver Overload</td>
+<td>Nichtlineare Fkt.</td>
+<td>Sweller (1988)</td>
+<td>WB / EU</td>
+</tr>
+<tr class="even">
+<td>H10 Cheap-Talk-Signaling</td>
+<td>Informationsasymmetrie</td>
+<td>Crawford &amp; Sobel (1982)</td>
+<td>WB / EU</td>
+</tr>
+<tr class="odd">
+<td>H11 Hidden Information</td>
+<td>Informationsasymmetrie</td>
+<td>Akerlof (1970)</td>
+<td>WB</td>
+</tr>
+<tr class="even">
+<td>H12 Reziprozität</td>
+<td>Vertrauen</td>
+<td>Berg et al.&nbsp;(1995)</td>
+<td>WB / EU</td>
+</tr>
+<tr class="odd">
+<td>H13 Inequity Aversion</td>
+<td>Vertrauen / Fairness</td>
+<td>Fehr &amp; Schmidt (1999)</td>
+<td>WB / EU</td>
+</tr>
+<tr class="even">
+<td>H14 Bounded Rationality</td>
+<td>Nichtlineare Fkt.</td>
+<td>Simon (1955)</td>
+<td>WB</td>
+</tr>
+<tr class="odd">
+<td>H15 Proteus-Effekt</td>
+<td>VR-Avatar</td>
+<td>Yee &amp; Bailenson (2007)</td>
+<td>WB / VA</td>
+</tr>
+<tr class="even">
+<td>H16 Soziale Präsenz</td>
+<td>VR-Umgebung</td>
+<td>Short et al.&nbsp;(1976)</td>
+<td>WB / VA</td>
+</tr>
+<tr class="odd">
+<td>H17 Media Richness</td>
+<td>VR-Umgebung</td>
+<td>Daft &amp; Lengel (1986)</td>
+<td>WB / VA</td>
+</tr>
+<tr class="even">
+<td>H18 Immersion + Qualität</td>
+<td>VR-Umgebung</td>
+<td>Ding et al.&nbsp;(2020)</td>
+<td>WB / EU</td>
+</tr>
+</tbody>
+</table>
+<hr>
+</section>
+</section>
+<section id="vergleich-modellvorhersagen-vs.-beobachtetes-verhalten" class="level2" data-number="14.10">
+<h2 data-number="14.10" class="anchored" data-anchor-id="vergleich-modellvorhersagen-vs.-beobachtetes-verhalten"><span class="header-section-number">14.10</span> Vergleich: Modellvorhersagen vs.&nbsp;beobachtetes Verhalten</h2>
+<p>Dieser Abschnitt stellt die theoretischen Gleichgewichtsvorhersagen den empirischen Beobachtungen aus Workshop I (n = 15, 5 Gruppen, November–Dezember 2025) gegenüber. Da Workshop I als <strong>explorative Pilotstudie</strong> angelegt wurde und die interne Spiellogik ohne exportierte Allokationsrohdaten ausgewertet wurde, erfolgt die erste empirische Prüfung auf qualitativer und verhaltensbezogener Ebene (Kurzinterviews, CIPD-Kodierung, UEQ-S).</p>
+<div class="callout callout-style-default callout-note callout-titled" title="Methodische Rahmung: Explorative Pilotstudie">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Methodische Rahmung: Explorative Pilotstudie
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Die qualitative Triangulation liefert eine belastbare erste Evidenz für zentrale Verhaltens- und VR-Präsenzeffekte (insbesondere H4, H9, H10, H14 und H16–H18). Eine quantitative Prüfung einzelner Allokationsvektoren gegen theoretische Gleichgewichtspfade ist Gegenstand der anschließenden Weiterentwicklung der Forschungsplattform (inkl. Workshop II mit KI-Prinzipal).</p>
+</div>
+</div>
+<section id="beobachtungen-zu-h1-folk-theorem-kooperation" class="level3" data-number="14.10.1">
+<h3 data-number="14.10.1" class="anchored" data-anchor-id="beobachtungen-zu-h1-folk-theorem-kooperation"><span class="header-section-number">14.10.1</span> Beobachtungen zu H1 (Folk-Theorem-Kooperation)</h3>
+<p><strong>Vorhersage:</strong> Kooperationsanteil steigt mit Rundenzahl.</p>
+<p><strong>Beobachtung:</strong> Qualitative Berichte zeigen, dass Flow-Phasen (gruppenspezifisches Engagement) erst ab Runde 2–3 einsetzten. In Gruppe 3 entstand ab Runde 2 eine ausgeprägte Wettbewerbsorientierung der Agenten gegenüber dem Principal — dies ist konsistent mit der Folk-Theorem-Vorhersage, wenngleich Wettbewerb statt Kooperation dominierte. Gruppe 5 zeigte CEO-zentriertes strategisches Handeln in späten Runden — kongruent mit Reputationsaufbau (H2).</p>
+<p><strong>Fazit:</strong> H1/H2 partiell bestätigt für Gruppen 3 und 5; kein eindeutiger Trend über alle Gruppen.</p>
+<hr>
+</section>
+<section id="beobachtungen-zu-h4-relative-performance-evaluation" class="level3" data-number="14.10.2">
+<h3 data-number="14.10.2" class="anchored" data-anchor-id="beobachtungen-zu-h4-relative-performance-evaluation"><span class="header-section-number">14.10.2</span> Beobachtungen zu H4 (Relative Performance Evaluation)</h3>
+<p><strong>Vorhersage:</strong> Agenten versuchen, den Konkurrenzvorschlag zu antizipieren.</p>
+<p><strong>Beobachtung:</strong> In den Kurzinterviews berichteten Teilnehmer von wettbewerbsorientiertem Verhalten. Die CIPD-Verhaltensbeobachtung zeigt strategische Zuwendungen (Kopfdrehen) zu dem jeweils anderen Agenten, was auf Monitoring des Konkurrenten hindeutet. In Gruppen 4 und 5 war strategisches Eigeninteresse klar erkennbar.</p>
+<p><strong>Fazit:</strong> H4 gestützt; expliziter Test erfordert Allokationsdaten.</p>
+<hr>
+</section>
+<section id="beobachtungen-zu-h7h9-zeitdruck-und-kognitiver-overload" class="level3" data-number="14.10.3">
+<h3 data-number="14.10.3" class="anchored" data-anchor-id="beobachtungen-zu-h7h9-zeitdruck-und-kognitiver-overload"><span class="header-section-number">14.10.3</span> Beobachtungen zu H7/H9 (Zeitdruck und Kognitiver Overload)</h3>
+<p><strong>Vorhersage:</strong> Agenten fokussieren auf 1–2 Variablen; Allokationen werden über Runden stereotyper.</p>
+<p><strong>Beobachtung:</strong> Die Fragen an die Versuchsleitung betrafen überwiegend die Simulationsmechanik (Inputs/Outputs), nicht die VR-Hardware. Die UEQ-S-Subskala „Übersichtlichkeit” zeigte mit SD=1,79 die höchste Streuung aller Items — ein direkter Indikator für kognitive Überforderung durch die Simulationsvariablen. Qualitative Berichte dokumentieren Confusion über Kausalzusammenhänge.</p>
+<p><strong>Fazit:</strong> H9 (kognitiver Overload durch nichtlineare Transformationen) klar bestätigt. H7 (Heuristiken unter Zeitdruck) plausibel, aber ohne Allokationsdaten nicht quantifizierbar.</p>
+<hr>
+</section>
+<section id="beobachtungen-zu-h10-cheap-talk-signaling" class="level3" data-number="14.10.4">
+<h3 data-number="14.10.4" class="anchored" data-anchor-id="beobachtungen-zu-h10-cheap-talk-signaling"><span class="header-section-number">14.10.4</span> Beobachtungen zu H10 (Cheap-Talk-Signaling)</h3>
+<p><strong>Vorhersage:</strong> Agenten geben strategisch verzerrte verbale Hinweise auf ihre Präferenzen.</p>
+<p><strong>Beobachtung:</strong> Teilnehmer berichteten überraschend offen über ihre Inputvariablen, während sie Private-Utility-Punkte geheimhielten. Dies entspricht einem Cheap-Talk-Gleichgewicht: Informationen über Inputs sind beobachtbar (kein Geheimnis), während der Transfer zur privaten Nutzenmaximierung verborgen bleibt. Das Principal-Konzept der „Hidden Agenda” hat die erwarteten selektiven Offenbarungsanreize erzeugt.</p>
+<p><strong>Fazit:</strong> H10 qualitativ bestätigt; das Design hat Cheap-Talk-Muster wie vorhergesagt induziert.</p>
+<hr>
+</section>
+<section id="beobachtungen-zu-h14-bounded-rationality" class="level3" data-number="14.10.5">
+<h3 data-number="14.10.5" class="anchored" data-anchor-id="beobachtungen-zu-h14-bounded-rationality"><span class="header-section-number">14.10.5</span> Beobachtungen zu H14 (Bounded Rationality)</h3>
+<p><strong>Vorhersage:</strong> Entscheidungen orientieren sich an zufriedenstellenden Schwellenwerten, nicht am Optimum.</p>
+<p><strong>Beobachtung:</strong> Keine Gruppe konnte die nichtlinearen Transformationsfunktionen analytisch lösen. Stattdessen entstanden gruppenspezifische Heuristiken (z. B. bevorzugte Allokation auf einzelne Stellgrößen, gleichmäßige Verteilung). Die VR-Umgebung hat diese heuristische Entscheidungsfindung nicht reduziert.</p>
+<p><strong>Fazit:</strong> H14 klar bestätigt; Simon’s Bounded-Rationality-Konzept erklärt das Entscheidungsverhalten besser als das Optimierungsmodell.</p>
+<hr>
+</section>
+<section id="beobachtungen-zu-h16h17h18-vr-spezifische-effekte" class="level3" data-number="14.10.6">
+<h3 data-number="14.10.6" class="anchored" data-anchor-id="beobachtungen-zu-h16h17h18-vr-spezifische-effekte"><span class="header-section-number">14.10.6</span> Beobachtungen zu H16/H17/H18 (VR-spezifische Effekte)</h3>
+<p><strong>Vorhersage:</strong> VR erzeugt höhere soziale Präsenz und stärkere emotionale Beteiligung als alternative Formate.</p>
+<p><strong>Beobachtung:</strong> Immersion war mit 29 von 102 codierten Aussagen (28 %) die stärkste Kategorie der qualitativen Analyse. Teilnehmer beschrieben das Vergessen der realen Umgebung, motorische Impulse und erhöhtes Stresserleben in der Agentenrolle. Avatar-Gesten (deiktisch, soziale Zuwendung) wurden spontan ohne Training eingesetzt. Vergleich zu Zoom: VR wurde als „intensiver” und „präsenter” beschrieben.</p>
+<p><strong>Fazit:</strong> H16–H18 klar bestätigt. VR hat die emotionale Beteiligung und Wettbewerbsdynamik verstärkt, nicht abgeschwächt.</p>
+<hr>
+</section>
+<section id="zusammenfassung-des-vergleichs" class="level3" data-number="14.10.7">
+<h3 data-number="14.10.7" class="anchored" data-anchor-id="zusammenfassung-des-vergleichs"><span class="header-section-number">14.10.7</span> Zusammenfassung des Vergleichs</h3>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Hypothese</th>
+<th>Evidenzlage</th>
+<th>Bewertung</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>H1 Folk-Theorem-Kooperation</td>
+<td>Partiell bestätigt (Gruppen 3, 5)</td>
+<td>Qualitativ gestützt</td>
+</tr>
+<tr class="even">
+<td>H2 Reputationssignaling</td>
+<td>Bestätigt (Gruppe 5)</td>
+<td>Qualitativ gestützt</td>
+</tr>
+<tr class="odd">
+<td>H3 Kein Backward Induction</td>
+<td>Nicht widerlegt</td>
+<td>Design-Schutz wirksam</td>
+</tr>
+<tr class="even">
+<td>H4 Relative Performance Eval.</td>
+<td>Bestätigt</td>
+<td>Qualitativ + CIPD</td>
+</tr>
+<tr class="odd">
+<td>H5 Adverse Selection</td>
+<td>Plausibel</td>
+<td>Nicht direkt testbar (keine Rohdaten)</td>
+</tr>
+<tr class="even">
+<td>H6 Koalitionsbildung</td>
+<td>Nicht eindeutig beobachtet</td>
+<td>Offen</td>
+</tr>
+<tr class="odd">
+<td>H7 Zeitdruck + Heuristiken</td>
+<td>Plausibel</td>
+<td>Qualitativ indiziert</td>
+</tr>
+<tr class="even">
+<td>H9 Kognitiver Overload</td>
+<td>Klar bestätigt</td>
+<td>UEQ-S + Qualitativ</td>
+</tr>
+<tr class="odd">
+<td>H10 Cheap-Talk-Signaling</td>
+<td>Bestätigt</td>
+<td>Qualitativ + Beobachtung</td>
+</tr>
+<tr class="even">
+<td>H14 Bounded Rationality</td>
+<td>Klar bestätigt</td>
+<td>Qualitativ + Beobachtung</td>
+</tr>
+<tr class="odd">
+<td>H16–H18 VR-Präsenz + Immersion</td>
+<td>Klar bestätigt</td>
+<td>UEQ-S + Qualitativ</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Weiterführende Forschungsfragen (für Folgeexperimente mit vollständiger Allokationsprotokollierung):</strong> - Quantitative Überprüfung von H1–H5 über sequenzielle Allokationsvektoren - Identifikation von Reputationsstrategien im Vergleich Mensch-Prinzipal vs.&nbsp;KI-Prinzipal (Workshop II) - Messung der Allokationskonvergenz über Runden (Stereotypisierungseffekt aus H7)</p>
+
+
+</section>
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+window.document.addEventListener("DOMContentLoaded", function (event) {
+  const toggleBodyColorMode = (bsSheetEl) => {
+    const mode = bsSheetEl.getAttribute("data-mode");
+    const bodyEl = window.document.querySelector("body");
+    if (mode === "dark") {
+      bodyEl.classList.add("quarto-dark");
+      bodyEl.classList.remove("quarto-light");
+    } else {
+      bodyEl.classList.add("quarto-light");
+      bodyEl.classList.remove("quarto-dark");
+    }
+  }
+  const toggleBodyColorPrimary = () => {
+    const bsSheetEl = window.document.querySelector("link#quarto-bootstrap");
+    if (bsSheetEl) {
+      toggleBodyColorMode(bsSheetEl);
+    }
+  }
+  toggleBodyColorPrimary();  
+  const icon = "";
+  const anchorJS = new window.AnchorJS();
+  anchorJS.options = {
+    placement: 'right',
+    icon: icon
+  };
+  anchorJS.add('.anchored');
+  const isCodeAnnotation = (el) => {
+    for (const clz of el.classList) {
+      if (clz.startsWith('code-annotation-')) {                     
+        return true;
+      }
+    }
+    return false;
+  }
+  const onCopySuccess = function(e) {
+    // button target
+    const button = e.trigger;
+    // don't keep focus
+    button.blur();
+    // flash "checked"
+    button.classList.add('code-copy-button-checked');
+    var currentTitle = button.getAttribute("title");
+    button.setAttribute("title", "Kopiert");
+    let tooltip;
+    if (window.bootstrap) {
+      button.setAttribute("data-bs-toggle", "tooltip");
+      button.setAttribute("data-bs-placement", "left");
+      button.setAttribute("data-bs-title", "Kopiert");
+      tooltip = new bootstrap.Tooltip(button, 
+        { trigger: "manual", 
+          customClass: "code-copy-button-tooltip",
+          offset: [0, -8]});
+      tooltip.show();    
+    }
+    setTimeout(function() {
+      if (tooltip) {
+        tooltip.hide();
+        button.removeAttribute("data-bs-title");
+        button.removeAttribute("data-bs-toggle");
+        button.removeAttribute("data-bs-placement");
+      }
+      button.setAttribute("title", currentTitle);
+      button.classList.remove('code-copy-button-checked');
+    }, 1000);
+    // clear code selection
+    e.clearSelection();
+  }
+  const getTextToCopy = function(trigger) {
+      const codeEl = trigger.previousElementSibling.cloneNode(true);
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+  }
+  const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+    text: getTextToCopy
+  });
+  clipboard.on('success', onCopySuccess);
+  if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+    const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+      text: getTextToCopy,
+      container: window.document.getElementById('quarto-embedded-source-code-modal')
+    });
+    clipboardModal.on('success', onCopySuccess);
+  }
+    var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+    var mailtoRegex = new RegExp(/^mailto:/);
+      var filterRegex = new RegExp("https:\/\/www\.tillalbert\.de\/vr-handbuch\/");
+    var isInternal = (href) => {
+        return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+    }
+    // Inspect non-navigation links and adorn them if external
+ 	var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+    for (var i=0; i<links.length; i++) {
+      const link = links[i];
+      if (!isInternal(link.href)) {
+        // undo the damage that might have been done by quarto-nav.js in the case of
+        // links that we want to consider external
+        if (link.dataset.originalHref !== undefined) {
+          link.href = link.dataset.originalHref;
+        }
+          // target, if specified
+          link.setAttribute("target", "_blank");
+          if (link.getAttribute("rel") === null) {
+            link.setAttribute("rel", "noopener");
+          }
+      }
+    }
+  function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+    const config = {
+      allowHTML: true,
+      maxWidth: 500,
+      delay: 100,
+      arrow: false,
+      appendTo: function(el) {
+          return el.parentElement;
+      },
+      interactive: true,
+      interactiveBorder: 10,
+      theme: 'quarto',
+      placement: 'bottom-start',
+    };
+    if (contentFn) {
+      config.content = contentFn;
+    }
+    if (onTriggerFn) {
+      config.onTrigger = onTriggerFn;
+    }
+    if (onUntriggerFn) {
+      config.onUntrigger = onUntriggerFn;
+    }
+    window.tippy(el, config); 
+  }
+  const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+  for (var i=0; i<noterefs.length; i++) {
+    const ref = noterefs[i];
+    tippyHover(ref, function() {
+      // use id or data attribute instead here
+      let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+      try { href = new URL(href).hash; } catch {}
+      const id = href.replace(/^#\/?/, "");
+      const note = window.document.getElementById(id);
+      if (note) {
+        return note.innerHTML;
+      } else {
+        return "";
+      }
+    });
+  }
+  const xrefs = window.document.querySelectorAll('a.quarto-xref');
+  const processXRef = (id, note) => {
+    // Strip column container classes
+    const stripColumnClz = (el) => {
+      el.classList.remove("page-full", "page-columns");
+      if (el.children) {
+        for (const child of el.children) {
+          stripColumnClz(child);
+        }
+      }
+    }
+    stripColumnClz(note)
+    if (id === null || id.startsWith('sec-')) {
+      // Special case sections, only their first couple elements
+      const container = document.createElement("div");
+      if (note.children && note.children.length > 2) {
+        container.appendChild(note.children[0].cloneNode(true));
+        for (let i = 1; i < note.children.length; i++) {
+          const child = note.children[i];
+          if (child.tagName === "P" && child.innerText === "") {
+            continue;
+          } else {
+            container.appendChild(child.cloneNode(true));
+            break;
+          }
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(container);
+        }
+        return container.innerHTML
+      } else {
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        return note.innerHTML;
+      }
+    } else {
+      // Remove any anchor links if they are present
+      const anchorLink = note.querySelector('a.anchorjs-link');
+      if (anchorLink) {
+        anchorLink.remove();
+      }
+      if (window.Quarto?.typesetMath) {
+        window.Quarto.typesetMath(note);
+      }
+      if (note.classList.contains("callout")) {
+        return note.outerHTML;
+      } else {
+        return note.innerHTML;
+      }
+    }
+  }
+  for (var i=0; i<xrefs.length; i++) {
+    const xref = xrefs[i];
+    tippyHover(xref, undefined, function(instance) {
+      instance.disable();
+      let url = xref.getAttribute('href');
+      let hash = undefined; 
+      if (url.startsWith('#')) {
+        hash = url;
+      } else {
+        try { hash = new URL(url).hash; } catch {}
+      }
+      if (hash) {
+        const id = hash.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note !== null) {
+          try {
+            const html = processXRef(id, note.cloneNode(true));
+            instance.setContent(html);
+          } finally {
+            instance.enable();
+            instance.show();
+          }
+        } else {
+          // See if we can fetch this
+          fetch(url.split('#')[0])
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.getElementById(id);
+            if (note !== null) {
+              const html = processXRef(id, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      } else {
+        // See if we can fetch a full url (with no hash to target)
+        // This is a special case and we should probably do some content thinning / targeting
+        fetch(url)
+        .then(res => res.text())
+        .then(html => {
+          const parser = new DOMParser();
+          const htmlDoc = parser.parseFromString(html, "text/html");
+          const note = htmlDoc.querySelector('main.content');
+          if (note !== null) {
+            // This should only happen for chapter cross references
+            // (since there is no id in the URL)
+            // remove the first header
+            if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+              note.children[0].remove();
+            }
+            const html = processXRef(null, note);
+            instance.setContent(html);
+          } 
+        }).finally(() => {
+          instance.enable();
+          instance.show();
+        });
+      }
+    }, function(instance) {
+    });
+  }
+      let selectedAnnoteEl;
+      const selectorForAnnotation = ( cell, annotation) => {
+        let cellAttr = 'data-code-cell="' + cell + '"';
+        let lineAttr = 'data-code-annotation="' +  annotation + '"';
+        const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+        return selector;
+      }
+      const selectCodeLines = (annoteEl) => {
+        const doc = window.document;
+        const targetCell = annoteEl.getAttribute("data-target-cell");
+        const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+        const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+        const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+        const lineIds = lines.map((line) => {
+          return targetCell + "-" + line;
+        })
+        let top = null;
+        let height = null;
+        let parent = null;
+        if (lineIds.length > 0) {
+            //compute the position of the single el (top and bottom and make a div)
+            const el = window.document.getElementById(lineIds[0]);
+            top = el.offsetTop;
+            height = el.offsetHeight;
+            parent = el.parentElement.parentElement;
+          if (lineIds.length > 1) {
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+            height = bottom - top;
+          }
+          if (top !== null && height !== null && parent !== null) {
+            // cook up a div (if necessary) and position it 
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            div.style.top = top - 2 + "px";
+            div.style.height = height + 4 + "px";
+            div.style.left = 0;
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            gutterDiv.style.top = top - 2 + "px";
+            gutterDiv.style.height = height + 4 + "px";
+          }
+          selectedAnnoteEl = annoteEl;
+        }
+      };
+      const unselectCodeLines = () => {
+        const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+        elementsIds.forEach((elId) => {
+          const div = window.document.getElementById(elId);
+          if (div) {
+            div.remove();
+          }
+        });
+        selectedAnnoteEl = undefined;
+      };
+        // Handle positioning of the toggle
+    window.addEventListener(
+      "resize",
+      throttle(() => {
+        elRect = undefined;
+        if (selectedAnnoteEl) {
+          selectCodeLines(selectedAnnoteEl);
+        }
+      }, 10)
+    );
+    function throttle(fn, ms) {
+    let throttle = false;
+    let timer;
+      return (...args) => {
+        if(!throttle) { // first call gets through
+            fn.apply(this, args);
+            throttle = true;
+        } else { // all the others get throttled
+            if(timer) clearTimeout(timer); // cancel #2
+            timer = setTimeout(() => {
+              fn.apply(this, args);
+              timer = throttle = false;
+            }, ms);
+        }
+      };
+    }
+      // Attach click handler to the DT
+      const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+      for (const annoteDlNode of annoteDls) {
+        annoteDlNode.addEventListener('click', (event) => {
+          const clickedEl = event.target;
+          if (clickedEl !== selectedAnnoteEl) {
+            unselectCodeLines();
+            const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+            if (activeEl) {
+              activeEl.classList.remove('code-annotation-active');
+            }
+            selectCodeLines(clickedEl);
+            clickedEl.classList.add('code-annotation-active');
+          } else {
+            // Unselect the line
+            unselectCodeLines();
+            clickedEl.classList.remove('code-annotation-active');
+          }
+        });
+      }
+  const findCites = (el) => {
+    const parentEl = el.parentElement;
+    if (parentEl) {
+      const cites = parentEl.dataset.cites;
+      if (cites) {
+        return {
+          el,
+          cites: cites.split(' ')
+        };
+      } else {
+        return findCites(el.parentElement)
+      }
+    } else {
+      return undefined;
+    }
+  };
+  var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+  for (var i=0; i<bibliorefs.length; i++) {
+    const ref = bibliorefs[i];
+    const citeInfo = findCites(ref);
+    if (citeInfo) {
+      tippyHover(citeInfo.el, function() {
+        var popup = window.document.createElement('div');
+        citeInfo.cites.forEach(function(cite) {
+          var citeDiv = window.document.createElement('div');
+          citeDiv.classList.add('hanging-indent');
+          citeDiv.classList.add('csl-entry');
+          var biblioDiv = window.document.getElementById('ref-' + cite);
+          if (biblioDiv) {
+            citeDiv.innerHTML = biblioDiv.innerHTML;
+          }
+          popup.appendChild(citeDiv);
+        });
+        return popup.innerHTML;
+      });
+    }
+  }
+});
+</script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="../Workshop/workshop_szenario.html" class="pagination-link" aria-label="Workshop-Szenario und Durchführung">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Workshop-Szenario und Durchführung</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="../Anhang/A_glossar.html" class="pagination-link" aria-label="Glossar">
+        <span class="nav-page-text"><span class="chapter-number">15</span>&nbsp; <span class="chapter-title">Glossar</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>Flensburger Hefte zu Unternehmertum und Mittelstand (ISSN 2196-3347) · Albert, Grebe &amp; Jatzke · CC BY-SA 4.0</p>
+</div>   
+    <div class="nav-footer-center">
+<p>Gefördert durch das Land Schleswig-Holstein (FKZ III 504-15449/2023)</p>
+</div>
+    <div class="nav-footer-right">
+      <ul class="footer-items list-unstyled">
+    <li class="nav-item">
+    <a class="nav-link active" href="https://www.tillalbert.de" aria-current="page">
+<p>www.TillAlbert.de</p>
+</a>
+  </li>  
+</ul>
+    </div>
+  </div>
+</footer>
+
+
+
+
+<script src="../site_libs/quarto-html/zenscroll-min.js"></script>
+</body></html>

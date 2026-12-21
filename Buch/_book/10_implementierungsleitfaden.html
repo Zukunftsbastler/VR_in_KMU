@@ -1,0 +1,1289 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="de" xml:lang="de"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.6.39">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>12&nbsp; Implementierungsleitfaden – VR im Mittelstand: Investieren oder abwarten?</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+  margin-bottom: 0em;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./Workshop/workshop_szenario.html" rel="next">
+<link href="./09_trends.html" rel="prev">
+<script src="site_libs/quarto-html/quarto.js"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-e26003cea8cd680ca0c55a263523d882.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-2aa49a8086692ce0d140245c8d262e64.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "Keine Treffer",
+    "search-matching-documents-text": "Treffer",
+    "search-copy-link-title": "Link in die Suche kopieren",
+    "search-hide-matches-text": "Zusätzliche Treffer verbergen",
+    "search-more-match-text": "weitere Treffer in diesem Dokument",
+    "search-more-matches-text": "weitere Treffer in diesem Dokument",
+    "search-clear-button-title": "Zurücksetzen",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Abbrechen",
+    "search-submit-button-title": "Abschicken",
+    "search-label": "Suchen"
+  }
+}</script>
+<style>html{ scroll-behavior: smooth; }</style>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN") {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+</head>
+
+<body class="nav-sidebar docked">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Seitenleiste umschalten" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./10_implementierungsleitfaden.html"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Implementierungsleitfaden</span></a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Seitenleiste umschalten" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Suchen" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">VR im Mittelstand</a> 
+        <div class="sidebar-tools-main tools-wide">
+    <a href="./VR-im-Mittelstand-Handbuch.pdf" title="Voll-PDF herunterladen" class="quarto-navigation-tool px-1" aria-label="Voll-PDF herunterladen"><i class="bi bi-file-earmark-pdf"></i></a>
+    <a href="./VR-im-Mittelstand-Executive-Summary.pdf" title="Executive Summary (2 S.)" class="quarto-navigation-tool px-1" aria-label="Executive Summary (2 S.)"><i class="bi bi-file-earmark-text"></i></a>
+    <a href="https://www.tillalbert.de" title="www.TillAlbert.de" class="quarto-navigation-tool px-1" aria-label="www.TillAlbert.de"><i class="bi bi-globe"></i></a>
+    <a href="https://www.linkedin.com/sharing/share-offsite/?url=|url|" title="LinkedIn" class="quarto-navigation-tool px-1" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+</div>
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Suchen"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Vorwort</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./00_executive_summary.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Executive Summary: Investieren oder abwarten?</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./01_einfuehrung.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Einführung</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./02_framework.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Das Forschungsframework</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./03_betriebswirtschaftlicher_nutzen.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Betriebswirtschaftlicher Nutzen</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./04_anwendungsszenarien.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">VR-Anwendungsszenarien</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./05_wissenschaftliche_basis.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Wissenschaftliche Basis</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./06_empirische_untersuchung.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Empirische Untersuchung</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./07_person_individuum.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Person und Individuum</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./08_technische_implementation.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Technische Implementation</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./09_trends.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Trends und Zukunft</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./10_implementierungsleitfaden.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Implementierungsleitfaden</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="false">
+ <span class="menu-text">Empirischer Workshop &amp; Modell</span></a>
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="false" aria-label="Abschnitt umschalten">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Workshop/workshop_szenario.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Workshop-Szenario und Durchführung</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Workshop/spieltheorie.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">Spieltheoretisches Modell</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="false">
+ <span class="menu-text">Praxis-Anhänge</span></a>
+          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="false" aria-label="Abschnitt umschalten">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Anhang/A_glossar.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">15</span>&nbsp; <span class="chapter-title">Glossar</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Anhang/B_checklisten.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">16</span>&nbsp; <span class="chapter-title">Branchenspezifische Checklisten</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Anhang/C_messinstrumente.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">17</span>&nbsp; <span class="chapter-title">Messinstrumente des Workshops</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Anhang/D_ressourcen.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">18</span>&nbsp; <span class="chapter-title">Weiterführende Ressourcen &amp; Förderstellen</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./references.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">Literaturverzeichnis</span></span></a>
+  </div>
+</li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Auf dieser Seite</h2>
+   
+  <ul>
+  <li><a href="#einleitung" id="toc-einleitung" class="nav-link active" data-scroll-target="#einleitung"><span class="header-section-number">12.1</span> Einleitung</a></li>
+  <li><a href="#vr-eignungs-assessment-für-unternehmen" id="toc-vr-eignungs-assessment-für-unternehmen" class="nav-link" data-scroll-target="#vr-eignungs-assessment-für-unternehmen"><span class="header-section-number">12.2</span> VR-Eignungs-Assessment für Unternehmen</a>
+  <ul class="collapse">
+  <li><a href="#kernkriterien-des-unternehmensprofils" id="toc-kernkriterien-des-unternehmensprofils" class="nav-link" data-scroll-target="#kernkriterien-des-unternehmensprofils"><span class="header-section-number">12.2.1</span> Kernkriterien des Unternehmensprofils</a></li>
+  </ul></li>
+  <li><a href="#entscheidungsmatrix-für-die-vr-implementierung" id="toc-entscheidungsmatrix-für-die-vr-implementierung" class="nav-link" data-scroll-target="#entscheidungsmatrix-für-die-vr-implementierung"><span class="header-section-number">12.3</span> Entscheidungsmatrix für die VR-Implementierung</a>
+  <ul class="collapse">
+  <li><a href="#acht-kriterien-zur-bewertung-der-vr-eignung" id="toc-acht-kriterien-zur-bewertung-der-vr-eignung" class="nav-link" data-scroll-target="#acht-kriterien-zur-bewertung-der-vr-eignung"><span class="header-section-number">12.3.1</span> Acht Kriterien zur Bewertung der VR-Eignung</a></li>
+  <li><a href="#gewichtetes-scoring-modell-praxisbeispiel-fertigungs-kmu" id="toc-gewichtetes-scoring-modell-praxisbeispiel-fertigungs-kmu" class="nav-link" data-scroll-target="#gewichtetes-scoring-modell-praxisbeispiel-fertigungs-kmu"><span class="header-section-number">12.3.2</span> Gewichtetes Scoring-Modell (Praxisbeispiel Fertigungs-KMU)</a></li>
+  <li><a href="#entscheidungsregel-investieren-oder-abwarten" id="toc-entscheidungsregel-investieren-oder-abwarten" class="nav-link" data-scroll-target="#entscheidungsregel-investieren-oder-abwarten"><span class="header-section-number">12.3.3</span> Entscheidungsregel: Investieren oder abwarten?</a></li>
+  </ul></li>
+  <li><a href="#implementierungsstrategien-und-pilotierung" id="toc-implementierungsstrategien-und-pilotierung" class="nav-link" data-scroll-target="#implementierungsstrategien-und-pilotierung"><span class="header-section-number">12.4</span> Implementierungsstrategien und Pilotierung</a>
+  <ul class="collapse">
+  <li><a href="#branchenspezifische-einstiegspfade" id="toc-branchenspezifische-einstiegspfade" class="nav-link" data-scroll-target="#branchenspezifische-einstiegspfade"><span class="header-section-number">12.4.1</span> Branchenspezifische Einstiegspfade</a></li>
+  <li><a href="#ablauf-eines-erfolgreichen-pilotprojekts-36-monate" id="toc-ablauf-eines-erfolgreichen-pilotprojekts-36-monate" class="nav-link" data-scroll-target="#ablauf-eines-erfolgreichen-pilotprojekts-36-monate"><span class="header-section-number">12.4.2</span> Ablauf eines erfolgreichen Pilotprojekts (3–6 Monate)</a></li>
+  </ul></li>
+  <li><a href="#organisatorischer-rahmen-mitbestimmung-und-betriebsrat-87-betrvg" id="toc-organisatorischer-rahmen-mitbestimmung-und-betriebsrat-87-betrvg" class="nav-link" data-scroll-target="#organisatorischer-rahmen-mitbestimmung-und-betriebsrat-87-betrvg"><span class="header-section-number">12.5</span> Organisatorischer Rahmen: Mitbestimmung und Betriebsrat (§ 87 BetrVG)</a>
+  <ul class="collapse">
+  <li><a href="#wann-erhöhter-klärungsbedarf-besteht" id="toc-wann-erhöhter-klärungsbedarf-besteht" class="nav-link" data-scroll-target="#wann-erhöhter-klärungsbedarf-besteht"><span class="header-section-number">12.5.1</span> Wann erhöhter Klärungsbedarf besteht</a></li>
+  <li><a href="#vier-praktische-schritte-für-geschäftsführung-und-projektleitung" id="toc-vier-praktische-schritte-für-geschäftsführung-und-projektleitung" class="nav-link" data-scroll-target="#vier-praktische-schritte-für-geschäftsführung-und-projektleitung"><span class="header-section-number">12.5.2</span> Vier praktische Schritte für Geschäftsführung und Projektleitung</a></li>
+  </ul></li>
+  <li><a href="#risikobewertung-und-mitigationsstrategien" id="toc-risikobewertung-und-mitigationsstrategien" class="nav-link" data-scroll-target="#risikobewertung-und-mitigationsstrategien"><span class="header-section-number">12.6</span> Risikobewertung und Mitigationsstrategien</a>
+  <ul class="collapse">
+  <li><a href="#risikomatrix-nach-branchen" id="toc-risikomatrix-nach-branchen" class="nav-link" data-scroll-target="#risikomatrix-nach-branchen"><span class="header-section-number">12.6.1</span> Risikomatrix nach Branchen</a></li>
+  <li><a href="#zentrale-gegenmaßnahmen-auf-einen-blick" id="toc-zentrale-gegenmaßnahmen-auf-einen-blick" class="nav-link" data-scroll-target="#zentrale-gegenmaßnahmen-auf-einen-blick"><span class="header-section-number">12.6.2</span> Zentrale Gegenmaßnahmen auf einen Blick</a></li>
+  </ul></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Implementierungsleitfaden</span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<section id="einleitung" class="level2" data-number="12.1">
+<h2 data-number="12.1" class="anchored" data-anchor-id="einleitung"><span class="header-section-number">12.1</span> Einleitung</h2>
+<p>Dieses Kapitel übersetzt die Erkenntnisse des Sieben-Domänen-Frameworks in einen konkreten, schrittweisen Handlungsplan für den Mittelstand: vom ersten <strong>VR-Eignungs-Assessment</strong> über die <strong>Entscheidungsmatrix</strong> und <strong>Pilotprojekt-Steuerung</strong> bis hin zu <strong>Mitbestimmung (Betriebsrat)</strong> und <strong>systematischem Risikomanagement</strong>.</p>
+<div id="fig-roadmap" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Fünf-Phasen-Prozessdiagramm zur schrittweisen VR-Einführung in KMU">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-roadmap-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="assets/charts/implementation_roadmap.svg" class="img-fluid figure-img" alt="Fünf-Phasen-Prozessdiagramm zur schrittweisen VR-Einführung in KMU">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-roadmap-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Abbildung&nbsp;12.1: Fünf-Phasen-Roadmap zur risikoarmen VR-Einführung in KMU — vom Eignungs-Assessment bis zur kontrollierten Skalierung
+</figcaption>
+</figure>
+</div>
+<hr>
+</section>
+<section id="vr-eignungs-assessment-für-unternehmen" class="level2" data-number="12.2">
+<h2 data-number="12.2" class="anchored" data-anchor-id="vr-eignungs-assessment-für-unternehmen"><span class="header-section-number">12.2</span> VR-Eignungs-Assessment für Unternehmen</h2>
+<p>Das strukturierte VR-Eignungs-Assessment stellt sicher, dass technische, organisatorische, personelle und wirtschaftliche Faktoren gemeinsam bewertet werden, bevor Budget gebunden wird <span class="citation" data-cites="venkatesh2003 ramdani2013 ghobakhloo2011 oliveira2011">(<a href="references.html#ref-venkatesh2003" role="doc-biblioref">Venkatesh u.&nbsp;a. 2003</a>; <a href="references.html#ref-ramdani2013" role="doc-biblioref">Ramdani, Chevers, und Williams 2013</a>; <a href="references.html#ref-ghobakhloo2011" role="doc-biblioref">Ghobakhloo, Arias-Aranda, und Benitez-Amado 2011</a>; <a href="references.html#ref-oliveira2011" role="doc-biblioref">Oliveira und Martins 2011</a>)</span>.</p>
+<p>Der Prozess umfasst sechs Schritte:</p>
+<ol type="1">
+<li><strong>Erhebung des Unternehmensprofils</strong> (Branche, Größe, Standortverteilung, Innovationsgrad, Altersstruktur, IT-Affinität)</li>
+<li><strong>Abgleich des betrieblichen Meeting- und Prozessportfolios</strong> (vgl. Taxonomie in Kap. 4)</li>
+<li><strong>Prüfung der Unternehmenskultur und Mitarbeiterbereitschaft</strong> (inkl. ATI-S-Kurzcheck, Kap. 7)</li>
+<li><strong>Bewertung von IT-Infrastruktur, Datenschutz- und Berufsgeheimnis-Anforderungen</strong> (Entscheidungsbaum, Kap. 8)</li>
+<li><strong>Wirtschaftlichkeits- und Break-Even-Abschätzung</strong> (TCO &amp; Szenario-Vergleich, Kap. 3)</li>
+<li><strong>Prüfung externer Stakeholder-Interaktionen</strong> (Kunden, Lieferanten, Behörden, Betriebsrat)</li>
+</ol>
+<section id="kernkriterien-des-unternehmensprofils" class="level3" data-number="12.2.1">
+<h3 data-number="12.2.1" class="anchored" data-anchor-id="kernkriterien-des-unternehmensprofils"><span class="header-section-number">12.2.1</span> Kernkriterien des Unternehmensprofils</h3>
+<p>Für eine objektive Selbsteinschätzung werden sechs betriebliche Dimensionen erhoben <span class="citation" data-cites="ramdani2013">(<a href="references.html#ref-ramdani2013" role="doc-biblioref">Ramdani, Chevers, und Williams 2013</a>)</span>:</p>
+<ol type="1">
+<li><strong>Branche und Kernprozesse:</strong> Wie stark hängen Wertschöpfung, Vertrieb oder Ausbildung von räumlichen Objekten, Anlagen oder Gefahrensituationen ab?</li>
+<li><strong>Unternehmensgröße und Ressourcen:</strong> Welche Budgets und internen IT-Kapazitäten stehen für Pilotierung und Betrieb zur Verfügung <span class="citation" data-cites="ghobakhloo2011">(<a href="references.html#ref-ghobakhloo2011" role="doc-biblioref">Ghobakhloo, Arias-Aranda, und Benitez-Amado 2011</a>)</span>?</li>
+<li><strong>Geografische Verteilung:</strong> Wie hoch sind Reiseaufwand und Abstimmungsbedarf über Standorte, Baustellen oder internationale Kunden hinweg?</li>
+<li><strong>Innovationsgrad (Skala 1–10):</strong> Gewichtet aus F&amp;E-/Innovationsquote (30 %), Schutzrechten/Eigenentwicklungen (20 %), Erfahrung mit Technologieeinführungen (20 %), Innovationsstrategie (15 %) und Innovationskultur (15 %).</li>
+<li><strong>Belegschafts- und Erfahrungsstruktur (Skala 1–10):</strong> Gewichtet aus Aufgeschlossenheit gegenüber neuen Technologien (30 %), Altersstruktur (25 %), Berufserfahrung (25 %) und Abteilungsverteilung (20 %) <span class="citation" data-cites="venkatesh2003">(<a href="references.html#ref-venkatesh2003" role="doc-biblioref">Venkatesh u.&nbsp;a. 2003</a>)</span>.</li>
+<li><strong>IT-Affinität und Infrastruktur (Skala 1–10):</strong> Gewichtet aus IT-Kompetenz im Team (30 %), vorhandener Infrastruktur (25 %), IT-Budgetanteil (25 %) und Digitalisierungsstrategie (20 %) <span class="citation" data-cites="oliveira2011">(<a href="references.html#ref-oliveira2011" role="doc-biblioref">Oliveira und Martins 2011</a>)</span>.</li>
+</ol>
+<p><span class="math display">\[\text{Gesamtscore}_{\text{Dimension}} = \sum_{i} \text{Faktor}_i \times \text{Gewichtung}_i\]</span></p>
+<hr>
+</section>
+</section>
+<section id="entscheidungsmatrix-für-die-vr-implementierung" class="level2" data-number="12.3">
+<h2 data-number="12.3" class="anchored" data-anchor-id="entscheidungsmatrix-für-die-vr-implementierung"><span class="header-section-number">12.3</span> Entscheidungsmatrix für die VR-Implementierung</h2>
+<div class="callout callout-style-default callout-warning callout-titled" title="Schritt 0 vor dem Scoring: Verbindlicher K.o.-Prüffilter">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Schritt 0 vor dem Scoring: Verbindlicher K.o.-Prüffilter
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Bevor Sie Punkte vergeben, prüfen Sie drei mögliche Ausschlusskriterien (vgl. Framework-Kritik in Kap. 2): <strong>(1) Datenschutz &amp; Berufsgeheimnis</strong> (Ist eine DSGVO-/§-203-konforme Plattform verfügbar?), <strong>(2) Arbeitssicherheit &amp; Hygiene</strong> (Sind Einsatzort und Sharing-Konzept realisierbar?) und <strong>(3) Mitbestimmung</strong> (Besteht ein gangbarer Weg mit dem Betriebsrat nach § 87 BetrVG?). Scheitert ein K.o.-Kriterium, klären Sie zunächst die Plattformwahl (Kap. 8), bevor Sie Wirtschaftlichkeits-Scores vergleichen.</p>
+</div>
+</div>
+<div id="fig-scoring-prozess" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Flussdiagramm vom K.o.-Prüffilter über das gewichtete Scoring zur Investitionsentscheidung">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-scoring-prozess-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="assets/charts/scoring_ampel_prozess.svg" class="img-fluid figure-img" alt="Flussdiagramm vom K.o.-Prüffilter über das gewichtete Scoring zur Investitionsentscheidung">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-scoring-prozess-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Abbildung&nbsp;12.2: Flussdiagramm des Entscheidungsprozesses: Vom vorgeschalteten K.o.-Prüffilter über das gewichtete 8-Kriterien-Scoring bis zur Ampel-Entscheidung
+</figcaption>
+</figure>
+</div>
+<section id="acht-kriterien-zur-bewertung-der-vr-eignung" class="level3" data-number="12.3.1">
+<h3 data-number="12.3.1" class="anchored" data-anchor-id="acht-kriterien-zur-bewertung-der-vr-eignung"><span class="header-section-number">12.3.1</span> Acht Kriterien zur Bewertung der VR-Eignung</h3>
+<p>Auf Basis von Forschung und Praxiserfahrungen <span class="citation" data-cites="berg2017 wohlgenannt2020virtual">(<a href="references.html#ref-berg2017" role="doc-biblioref">Berg und Vance 2017</a>; <a href="references.html#ref-wohlgenannt2020virtual" role="doc-biblioref">Wohlgenannt, Simons, und Stieglitz 2020</a>)</span> bestimmen acht Kriterien das konkrete VR-Potenzial eines Betriebs:</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Kriterium</th>
+<th>Fertigung</th>
+<th>Architektur &amp; Bau</th>
+<th>Gesundheit &amp; Pflege</th>
+<th>Einzelhandel</th>
+<th>IT &amp; Beratung</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Visualisierungsbedarf (3D)</strong></td>
+<td>Hoch</td>
+<td>Sehr hoch</td>
+<td>Hoch</td>
+<td>Mittel</td>
+<td>Mittel</td>
+</tr>
+<tr class="even">
+<td><strong>Interaktivitätsgrad</strong></td>
+<td>Hoch</td>
+<td>Hoch</td>
+<td>Sehr hoch</td>
+<td>Mittel</td>
+<td>Hoch</td>
+</tr>
+<tr class="odd">
+<td><strong>Räumliches Verständnis</strong></td>
+<td>Sehr hoch</td>
+<td>Sehr hoch</td>
+<td>Hoch</td>
+<td>Niedrig</td>
+<td>Niedrig</td>
+</tr>
+<tr class="even">
+<td><strong>Kollaborationsbedarf (Remote)</strong></td>
+<td>Mittel</td>
+<td>Hoch</td>
+<td>Mittel</td>
+<td>Niedrig</td>
+<td>Sehr hoch</td>
+</tr>
+<tr class="odd">
+<td><strong>Sicherheitsrelevanz / Gefahr</strong></td>
+<td>Hoch</td>
+<td>Mittel</td>
+<td>Sehr hoch</td>
+<td>Niedrig</td>
+<td>Niedrig</td>
+</tr>
+<tr class="even">
+<td><strong>Kundeninteraktion / Showroom</strong></td>
+<td>Mittel</td>
+<td>Hoch</td>
+<td>Niedrig</td>
+<td>Sehr hoch</td>
+<td>Mittel</td>
+</tr>
+<tr class="odd">
+<td><strong>Trainings- &amp; Schulungsbedarf</strong></td>
+<td>Hoch</td>
+<td>Mittel</td>
+<td>Sehr hoch</td>
+<td>Mittel</td>
+<td>Hoch</td>
+</tr>
+<tr class="even">
+<td><strong>Prototyping-Anforderungen</strong></td>
+<td>Sehr hoch</td>
+<td>Hoch</td>
+<td>Mittel</td>
+<td>Niedrig</td>
+<td>Mittel</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="gewichtetes-scoring-modell-praxisbeispiel-fertigungs-kmu" class="level3" data-number="12.3.2">
+<h3 data-number="12.3.2" class="anchored" data-anchor-id="gewichtetes-scoring-modell-praxisbeispiel-fertigungs-kmu"><span class="header-section-number">12.3.2</span> Gewichtetes Scoring-Modell (Praxisbeispiel Fertigungs-KMU)</h3>
+<p>Jedes der acht Kriterien wird im interdisziplinären Projektteam unternehmensspezifisch gewichtet (Summe = 1,00) und auf einer Skala von <strong>1 (sehr niedrig) bis 5 (sehr hoch)</strong> bewertet:</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 15%">
+<col style="width: 21%">
+<col style="width: 21%">
+<col style="width: 21%">
+<col style="width: 21%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>VR-Kriterium</th>
+<th style="text-align: right;">Gewichtung</th>
+<th style="text-align: right;">Bewertung (1–5)</th>
+<th style="text-align: right;">Gewichteter Score</th>
+<th style="text-align: right;">Max. Score</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Visualisierungsbedarf</td>
+<td style="text-align: right;">0,15</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">0,60</td>
+<td style="text-align: right;">0,75</td>
+</tr>
+<tr class="even">
+<td>Interaktivitätsgrad</td>
+<td style="text-align: right;">0,12</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">0,36</td>
+<td style="text-align: right;">0,60</td>
+</tr>
+<tr class="odd">
+<td>Räumliches Verständnis</td>
+<td style="text-align: right;">0,14</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">0,70</td>
+<td style="text-align: right;">0,70</td>
+</tr>
+<tr class="even">
+<td>Kollaborationsbedarf</td>
+<td style="text-align: right;">0,13</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">0,52</td>
+<td style="text-align: right;">0,65</td>
+</tr>
+<tr class="odd">
+<td>Sicherheitsrelevanz</td>
+<td style="text-align: right;">0,11</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">0,22</td>
+<td style="text-align: right;">0,55</td>
+</tr>
+<tr class="even">
+<td>Kundeninteraktion</td>
+<td style="text-align: right;">0,10</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">0,30</td>
+<td style="text-align: right;">0,50</td>
+</tr>
+<tr class="odd">
+<td>Trainings- &amp; Schulungsbedarf</td>
+<td style="text-align: right;">0,13</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">0,52</td>
+<td style="text-align: right;">0,65</td>
+</tr>
+<tr class="even">
+<td>Prototyping-Anforderungen</td>
+<td style="text-align: right;">0,12</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">0,60</td>
+<td style="text-align: right;">0,60</td>
+</tr>
+<tr class="odd">
+<td><strong>Gesamtscore</strong></td>
+<td style="text-align: right;"><strong>1,00</strong></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"><strong>3,82</strong></td>
+<td style="text-align: right;"><strong>5,00</strong></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="entscheidungsregel-investieren-oder-abwarten" class="level3" data-number="12.3.3">
+<h3 data-number="12.3.3" class="anchored" data-anchor-id="entscheidungsregel-investieren-oder-abwarten"><span class="header-section-number">12.3.3</span> Entscheidungsregel: Investieren oder abwarten?</h3>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Gesamtscore</th>
+<th>Einordnung</th>
+<th>Konkrete Handlungsempfehlung</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>4,5 – 5,0</strong></td>
+<td><strong>Sehr hohe VR-Eignung</strong></td>
+<td>Klare Investitionsempfehlung — gezieltes Pilotprojekt sofort starten.</td>
+</tr>
+<tr class="even">
+<td><strong>3,5 – 4,4</strong></td>
+<td><strong>Hohe VR-Eignung</strong></td>
+<td><strong>Pilotieren:</strong> Fokus auf 1–2 Top-Anwendungsfälle (z. B. Demonstrator + 3–6 Monate Pilot).</td>
+</tr>
+<tr class="odd">
+<td><strong>2,5 – 3,4</strong></td>
+<td><strong>Moderate VR-Eignung</strong></td>
+<td><strong>Selektiv prüfen:</strong> Nur bei eng begrenztem Engpass (z. B. 360°-Tour oder gemietetes Training).</td>
+</tr>
+<tr class="even">
+<td><strong>1,5 – 2,4</strong></td>
+<td><strong>Niedrige VR-Eignung</strong></td>
+<td><strong>Abwarten:</strong> Konventionelle 2D-/AR-Lösungen sind derzeit wirtschaftlicher.</td>
+</tr>
+<tr class="odd">
+<td><strong>1,0 – 1,4</strong></td>
+<td><strong>Sehr niedrige VR-Eignung</strong></td>
+<td><strong>Kein VR-Einsatz:</strong> Technologie-Monitoring im Jahresrhythmus genügt.</td>
+</tr>
+</tbody>
+</table>
+<hr>
+</section>
+</section>
+<section id="implementierungsstrategien-und-pilotierung" class="level2" data-number="12.4">
+<h2 data-number="12.4" class="anchored" data-anchor-id="implementierungsstrategien-und-pilotierung"><span class="header-section-number">12.4</span> Implementierungsstrategien und Pilotierung</h2>
+<section id="branchenspezifische-einstiegspfade" class="level3" data-number="12.4.1">
+<h3 data-number="12.4.1" class="anchored" data-anchor-id="branchenspezifische-einstiegspfade"><span class="header-section-number">12.4.1</span> Branchenspezifische Einstiegspfade</h3>
+<ul>
+<li><strong>Fertigung &amp; Maschinenbau:</strong> Start mit CAD-Design-Reviews oder einem wiederkehrenden Maschinen-/Sicherheitstraining → erst danach Ausweitung auf Kundenpräsentationen und Lieferanten.</li>
+<li><strong>Handwerk, Architektur &amp; Handel:</strong> Start mit schlüsselfertiger Raum-/Produktvisualisierung (z. B. 360°-Rundgang oder CAD-VR-Plugin) für ausgewählte Kundengespräche — kein Eigenbau.</li>
+<li><strong>Dienstleistungen &amp; Beratung:</strong> Start mit hybriden Meetings (z. B. 1–2 Headsets + Desktop) oder klar abgegrenzten Kreativ-/Trainings-Workshops; Datenschutz und Berufsgeheimnis vorab klären (Kap. 8).</li>
+<li><strong>Gesundheit, Pflege &amp; Bildung:</strong> Start ausschließlich auf DSGVO-konformer Hardware mit geklärtem Hygiene- und ggf. MDR-Zertifizierungsrahmen; Fokus auf Personal- und Azubi-Training.</li>
+</ul>
+</section>
+<section id="ablauf-eines-erfolgreichen-pilotprojekts-36-monate" class="level3" data-number="12.4.2">
+<h3 data-number="12.4.2" class="anchored" data-anchor-id="ablauf-eines-erfolgreichen-pilotprojekts-36-monate"><span class="header-section-number">12.4.2</span> Ablauf eines erfolgreichen Pilotprojekts (3–6 Monate)</h3>
+<ol type="1">
+<li><strong>Scharfe Abgrenzung:</strong> Genau <strong>ein</strong> klarer Anwendungsfall, realistisches Budget (inkl. Hygiene &amp; Support) und 3–5 messbare KPIs (z. B. eingesparte Reise-/Rüstzeit, Fehlerquote, Nutzerzufriedenheit per UEQ-S).</li>
+<li><strong>Pilotteam &amp; Champions:</strong> Freiwilliges, interessenstarkes Team (frühe Adopter mit höherer ATI-S), aber bewusst ergänzt um skeptische Praxisstimmen für ehrliches Feedback.</li>
+<li><strong>Datenschutz- &amp; Mitbestimmungs-Check vor Start:</strong> Plattformwahl über Entscheidungsbaum (Kap. 8) absichern; ggf. Betriebsrat und Datenschutzbeauftragte einbinden.</li>
+<li><strong>Strukturiertes Onboarding:</strong> 15–20 Minuten geführte Einführung pro Person, kurze Erstsessions (&lt; 20–30 Min.), FMS-Check-in (Kap. 7).</li>
+<li><strong>Harte Go/No-Go-Evaluation nach Pilotende:</strong> Abgleich der realen Nutzungskennzahlen und TCO gegen die Ausgangsziele. Nur bei überzeugendem Ergebnis schrittweise auf weitere Abteilungen skalieren (Pilot → Erweiterung → Querschnittsprozess → Ökosystem).</li>
+</ol>
+<hr>
+</section>
+</section>
+<section id="organisatorischer-rahmen-mitbestimmung-und-betriebsrat-87-betrvg" class="level2" data-number="12.5">
+<h2 data-number="12.5" class="anchored" data-anchor-id="organisatorischer-rahmen-mitbestimmung-und-betriebsrat-87-betrvg"><span class="header-section-number">12.5</span> Organisatorischer Rahmen: Mitbestimmung und Betriebsrat (§ 87 BetrVG)</h2>
+<p>In mittelständischen Unternehmen mit Betriebsrat unterliegt die Einführung neuer digitaler Werkzeuge dem erzwingbaren Mitbestimmungsrecht nach <strong>§ 87 Abs. 1 Nr. 6 BetrVG</strong>, sofern technische Einrichtungen <strong>objektiv geeignet sind</strong>, Verhalten oder Leistung der Beschäftigten zu überwachen. Nach gefestigter Rechtsprechung des Bundesarbeitsgerichts (BAG) kommt es dabei ausdrücklich auf die <em>technische Eignung</em> an — nicht erst auf eine Überwachungsabsicht des Arbeitgebers.</p>
+<p><strong>Wichtige Praxiseinordnung:</strong> Dieses Mitbestimmungsrecht ist nicht VR-spezifisch — es greift ebenso bei Firmenlaptops, Telefonanlagen oder Videokonferenzsoftware. Verfügt Ihr Betrieb bereits über eine <strong>generelle IT-Rahmen-Betriebsvereinbarung</strong>, sollten Sie zunächst prüfen, ob VR-Systeme dort bereits abgedeckt sind oder über eine kurze Ergänzung aufgenommen werden können, solange keine Analyse- oder Aufzeichnungsfunktionen aktiviert werden.</p>
+<section id="wann-erhöhter-klärungsbedarf-besteht" class="level3" data-number="12.5.1">
+<h3 data-number="12.5.1" class="anchored" data-anchor-id="wann-erhöhter-klärungsbedarf-besteht"><span class="header-section-number">12.5.1</span> Wann erhöhter Klärungsbedarf besteht</h3>
+<p>Eine <strong>eigene, spezifische Betriebsvereinbarung</strong> ist zwingend erforderlich, sobald VR-Systeme mit erweiterten Erfassungsfunktionen eingesetzt werden:</p>
+<ul>
+<li><strong>Aufzeichnung von Sitzungen</strong> (Audio, Video, Avatar-Bewegungsdaten),</li>
+<li><strong>Eye-Tracking / Blickverfolgung</strong> zur Aufmerksamkeits- oder Reaktionsmessung,</li>
+<li><strong>Automatisierte Leistungs- und Produktivitätsmetriken</strong> (z. B. Fehler- und Reaktionszeit-Auswertung pro Mitarbeiter im VR-Training),</li>
+<li><strong>KI-gestützte Verhaltens- oder Sprachanalyse</strong> von Avatar-Interaktionen.</li>
+</ul>
+</section>
+<section id="vier-praktische-schritte-für-geschäftsführung-und-projektleitung" class="level3" data-number="12.5.2">
+<h3 data-number="12.5.2" class="anchored" data-anchor-id="vier-praktische-schritte-für-geschäftsführung-und-projektleitung"><span class="header-section-number">12.5.2</span> Vier praktische Schritte für Geschäftsführung und Projektleitung</h3>
+<ol type="1">
+<li><strong>Bestehende IT-Rahmenvereinbarung prüfen:</strong> Deckt sie neue Kollaborations- und Lernmedien ab?</li>
+<li><strong>Betriebsrat vor der Beschaffung informieren (§ 80 Abs. 2 BetrVG):</strong> Frühe Einbindung verwandelt potenzielle Blockaden in konstruktive Begleitung.</li>
+<li><strong>Datensparsamkeit schriftlich zusichern:</strong> Ein expliziter Ausschluss personenbezogener Leistungsauswertung und Sitzungsaufzeichnung beschleunigt die Zustimmung erheblich.</li>
+<li><strong>Monitoring-Funktionen technisch deaktiviert lassen:</strong> Eye-Tracking und Analytics erst nach wirksamer Vereinbarung aktivieren.</li>
+</ol>
+<p><em>In kleineren KMU ohne Betriebsrat entfällt das formale Verfahren — dennoch empfiehlt sich dieselbe transparente Kommunikation gegenüber der Belegschaft als Schlüssel für Vertrauen und psychologische Sicherheit (vgl. Kap. 7).</em></p>
+<hr>
+</section>
+</section>
+<section id="risikobewertung-und-mitigationsstrategien" class="level2" data-number="12.6">
+<h2 data-number="12.6" class="anchored" data-anchor-id="risikobewertung-und-mitigationsstrategien"><span class="header-section-number">12.6</span> Risikobewertung und Mitigationsstrategien</h2>
+<section id="risikomatrix-nach-branchen" class="level3" data-number="12.6.1">
+<h3 data-number="12.6.1" class="anchored" data-anchor-id="risikomatrix-nach-branchen"><span class="header-section-number">12.6.1</span> Risikomatrix nach Branchen</h3>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Risiko</th>
+<th>Fertigung</th>
+<th>Handel</th>
+<th>Dienstleistung</th>
+<th>Handwerk</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Datenschutz- &amp; Geheimnisverstoß</strong></td>
+<td>Hoch (CAD/IP)</td>
+<td>Mittel–Hoch</td>
+<td><strong>Sehr hoch</strong></td>
+<td>Mittel</td>
+</tr>
+<tr class="even">
+<td><strong>Kompatibilität &amp; Datenintegration</strong></td>
+<td>Hoch</td>
+<td>Mittel</td>
+<td>Niedrig</td>
+<td>Mittel</td>
+</tr>
+<tr class="odd">
+<td><strong>Leistungsengpässe (3D/Netzwerk)</strong></td>
+<td>Sehr hoch</td>
+<td>Mittel</td>
+<td>Hoch</td>
+<td>Niedrig</td>
+</tr>
+<tr class="even">
+<td><strong>Motion Sickness (FMS)</strong></td>
+<td>Mittel</td>
+<td>Hoch (Erstnutzer)</td>
+<td>Mittel</td>
+<td>Mittel (Kunden)</td>
+</tr>
+<tr class="odd">
+<td><strong>Widerstand / mangelnde Nutzung</strong></td>
+<td>Mittel</td>
+<td>Mittel</td>
+<td>Hoch</td>
+<td>Mittel</td>
+</tr>
+<tr class="even">
+<td><strong>Hardware-Ausfall &amp; Hygiene-Mängel</strong></td>
+<td>Hoch</td>
+<td>Hoch</td>
+<td>Niedrig</td>
+<td>Hoch</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="zentrale-gegenmaßnahmen-auf-einen-blick" class="level3" data-number="12.6.2">
+<h3 data-number="12.6.2" class="anchored" data-anchor-id="zentrale-gegenmaßnahmen-auf-einen-blick"><span class="header-section-number">12.6.2</span> Zentrale Gegenmaßnahmen auf einen Blick</h3>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Risikofeld</th>
+<th>Konkrete Mitigationsmaßnahmen</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Technik &amp; Kompatibilität</strong></td>
+<td>Auf OpenXR/WebXR und glTF setzen; Kompatibilität vorab an eigenem Demonstrator testen; dediziertes Wi-Fi-6-VLAN einrichten.</td>
+</tr>
+<tr class="even">
+<td><strong>Datenschutz &amp; Compliance</strong></td>
+<td>Hardware-Entscheidungsbaum (Kap. 8) anwenden; keine sensiblen Daten auf Consumer-Cloud-Headsets; bei Bedarf Vorabanfrage beim ULD SH.</td>
+</tr>
+<tr class="odd">
+<td><strong>Mensch &amp; Akzeptanz</strong></td>
+<td>Freiwilliger Pilotstart mit Early Adopters; 15–20 Min. Onboarding; sitzendes Setting, Teleportation, stigmasfreie 2D-Alternative; klare Kommunikation gegen Überwachungsängste.</td>
+</tr>
+<tr class="even">
+<td><strong>Wirtschaftlichkeit &amp; Obsoleszenz</strong></td>
+<td>Vollständige TCO-Kalkulation inkl. Content-Pflege; Miet-/SaaS- oder Verbundmodelle nutzen; strenge Go/No-Go-Prüfung nach 3–6 Monaten Pilot.</td>
+</tr>
+<tr class="odd">
+<td><strong>Reputation bei Kundenterminen</strong></td>
+<td>Live-Backup (z. B. 2D-Präsentation auf Tablet/Monitor) bereithalten; konsequente Headset-Hygiene (abwischbare Polster, UV-C/Tücher); vorab Generalprobe im Team.</td>
+</tr>
+</tbody>
+</table>
+
+
+<div id="refs" class="references csl-bib-body hanging-indent" data-entry-spacing="0" role="list" style="display: none">
+<div id="ref-berg2017" class="csl-entry" role="listitem">
+Berg, Leif P., und Judy M. Vance. 2017. <span>„Industry use of virtual reality in product design and manufacturing: a survey“</span>. <em>Virtual Reality</em> 21 (1): 1–17. <a href="https://doi.org/10.1007/s10055-016-0293-9">https://doi.org/10.1007/s10055-016-0293-9</a>.
+</div>
+<div id="ref-ghobakhloo2011" class="csl-entry" role="listitem">
+Ghobakhloo, Morteza, Daniel Arias-Aranda, und Jose Benitez-Amado. 2011. <span>„Adoption of e-commerce applications in SMEs“</span>. <em>Industrial Management &amp; Data Systems</em> 111 (8): 1238–69. <a href="https://doi.org/10.1108/02635571111170785">https://doi.org/10.1108/02635571111170785</a>.
+</div>
+<div id="ref-oliveira2011" class="csl-entry" role="listitem">
+Oliveira, Tiago, und Maria Fraga Martins. 2011. <span>„Literature review of information technology adoption models at firm level“</span>. <em>Electronic Journal of Information Systems Evaluation</em> 14 (1): 110–21.
+</div>
+<div id="ref-ramdani2013" class="csl-entry" role="listitem">
+Ramdani, Boumediene, Delroy Chevers, und Densil A. Williams. 2013. <span>„SMEs’ adoption of enterprise applications: A technology-organisation-environment model“</span>. <em>Journal of Small Business and Enterprise Development</em> 20 (4): 735–53. <a href="https://doi.org/10.1108/JSBED-12-2011-0035">https://doi.org/10.1108/JSBED-12-2011-0035</a>.
+</div>
+<div id="ref-venkatesh2003" class="csl-entry" role="listitem">
+Venkatesh, Viswanath, Michael G. Morris, Gordon B. Davis, und Fred D. Davis. 2003. <span>„User Acceptance of Information Technology: Toward a Unified View“</span>. <em>MIS Quarterly</em> 27 (3): 425–78. <a href="https://doi.org/10.2307/30036540">https://doi.org/10.2307/30036540</a>.
+</div>
+<div id="ref-wohlgenannt2020virtual" class="csl-entry" role="listitem">
+Wohlgenannt, Isabell, Alexander Simons, und Stefan Stieglitz. 2020. <span>„Virtual Reality“</span>. <em>Business &amp; Information Systems Engineering</em> 62 (5): 455–61. <a href="https://doi.org/10.1007/s12599-020-00658-9">https://doi.org/10.1007/s12599-020-00658-9</a>.
+</div>
+</div>
+</section>
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+window.document.addEventListener("DOMContentLoaded", function (event) {
+  const toggleBodyColorMode = (bsSheetEl) => {
+    const mode = bsSheetEl.getAttribute("data-mode");
+    const bodyEl = window.document.querySelector("body");
+    if (mode === "dark") {
+      bodyEl.classList.add("quarto-dark");
+      bodyEl.classList.remove("quarto-light");
+    } else {
+      bodyEl.classList.add("quarto-light");
+      bodyEl.classList.remove("quarto-dark");
+    }
+  }
+  const toggleBodyColorPrimary = () => {
+    const bsSheetEl = window.document.querySelector("link#quarto-bootstrap");
+    if (bsSheetEl) {
+      toggleBodyColorMode(bsSheetEl);
+    }
+  }
+  toggleBodyColorPrimary();  
+  const icon = "";
+  const anchorJS = new window.AnchorJS();
+  anchorJS.options = {
+    placement: 'right',
+    icon: icon
+  };
+  anchorJS.add('.anchored');
+  const isCodeAnnotation = (el) => {
+    for (const clz of el.classList) {
+      if (clz.startsWith('code-annotation-')) {                     
+        return true;
+      }
+    }
+    return false;
+  }
+  const onCopySuccess = function(e) {
+    // button target
+    const button = e.trigger;
+    // don't keep focus
+    button.blur();
+    // flash "checked"
+    button.classList.add('code-copy-button-checked');
+    var currentTitle = button.getAttribute("title");
+    button.setAttribute("title", "Kopiert");
+    let tooltip;
+    if (window.bootstrap) {
+      button.setAttribute("data-bs-toggle", "tooltip");
+      button.setAttribute("data-bs-placement", "left");
+      button.setAttribute("data-bs-title", "Kopiert");
+      tooltip = new bootstrap.Tooltip(button, 
+        { trigger: "manual", 
+          customClass: "code-copy-button-tooltip",
+          offset: [0, -8]});
+      tooltip.show();    
+    }
+    setTimeout(function() {
+      if (tooltip) {
+        tooltip.hide();
+        button.removeAttribute("data-bs-title");
+        button.removeAttribute("data-bs-toggle");
+        button.removeAttribute("data-bs-placement");
+      }
+      button.setAttribute("title", currentTitle);
+      button.classList.remove('code-copy-button-checked');
+    }, 1000);
+    // clear code selection
+    e.clearSelection();
+  }
+  const getTextToCopy = function(trigger) {
+      const codeEl = trigger.previousElementSibling.cloneNode(true);
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+  }
+  const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+    text: getTextToCopy
+  });
+  clipboard.on('success', onCopySuccess);
+  if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+    const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+      text: getTextToCopy,
+      container: window.document.getElementById('quarto-embedded-source-code-modal')
+    });
+    clipboardModal.on('success', onCopySuccess);
+  }
+    var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+    var mailtoRegex = new RegExp(/^mailto:/);
+      var filterRegex = new RegExp("https:\/\/www\.tillalbert\.de\/vr-handbuch\/");
+    var isInternal = (href) => {
+        return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+    }
+    // Inspect non-navigation links and adorn them if external
+ 	var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+    for (var i=0; i<links.length; i++) {
+      const link = links[i];
+      if (!isInternal(link.href)) {
+        // undo the damage that might have been done by quarto-nav.js in the case of
+        // links that we want to consider external
+        if (link.dataset.originalHref !== undefined) {
+          link.href = link.dataset.originalHref;
+        }
+          // target, if specified
+          link.setAttribute("target", "_blank");
+          if (link.getAttribute("rel") === null) {
+            link.setAttribute("rel", "noopener");
+          }
+      }
+    }
+  function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+    const config = {
+      allowHTML: true,
+      maxWidth: 500,
+      delay: 100,
+      arrow: false,
+      appendTo: function(el) {
+          return el.parentElement;
+      },
+      interactive: true,
+      interactiveBorder: 10,
+      theme: 'quarto',
+      placement: 'bottom-start',
+    };
+    if (contentFn) {
+      config.content = contentFn;
+    }
+    if (onTriggerFn) {
+      config.onTrigger = onTriggerFn;
+    }
+    if (onUntriggerFn) {
+      config.onUntrigger = onUntriggerFn;
+    }
+    window.tippy(el, config); 
+  }
+  const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+  for (var i=0; i<noterefs.length; i++) {
+    const ref = noterefs[i];
+    tippyHover(ref, function() {
+      // use id or data attribute instead here
+      let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+      try { href = new URL(href).hash; } catch {}
+      const id = href.replace(/^#\/?/, "");
+      const note = window.document.getElementById(id);
+      if (note) {
+        return note.innerHTML;
+      } else {
+        return "";
+      }
+    });
+  }
+  const xrefs = window.document.querySelectorAll('a.quarto-xref');
+  const processXRef = (id, note) => {
+    // Strip column container classes
+    const stripColumnClz = (el) => {
+      el.classList.remove("page-full", "page-columns");
+      if (el.children) {
+        for (const child of el.children) {
+          stripColumnClz(child);
+        }
+      }
+    }
+    stripColumnClz(note)
+    if (id === null || id.startsWith('sec-')) {
+      // Special case sections, only their first couple elements
+      const container = document.createElement("div");
+      if (note.children && note.children.length > 2) {
+        container.appendChild(note.children[0].cloneNode(true));
+        for (let i = 1; i < note.children.length; i++) {
+          const child = note.children[i];
+          if (child.tagName === "P" && child.innerText === "") {
+            continue;
+          } else {
+            container.appendChild(child.cloneNode(true));
+            break;
+          }
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(container);
+        }
+        return container.innerHTML
+      } else {
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        return note.innerHTML;
+      }
+    } else {
+      // Remove any anchor links if they are present
+      const anchorLink = note.querySelector('a.anchorjs-link');
+      if (anchorLink) {
+        anchorLink.remove();
+      }
+      if (window.Quarto?.typesetMath) {
+        window.Quarto.typesetMath(note);
+      }
+      if (note.classList.contains("callout")) {
+        return note.outerHTML;
+      } else {
+        return note.innerHTML;
+      }
+    }
+  }
+  for (var i=0; i<xrefs.length; i++) {
+    const xref = xrefs[i];
+    tippyHover(xref, undefined, function(instance) {
+      instance.disable();
+      let url = xref.getAttribute('href');
+      let hash = undefined; 
+      if (url.startsWith('#')) {
+        hash = url;
+      } else {
+        try { hash = new URL(url).hash; } catch {}
+      }
+      if (hash) {
+        const id = hash.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note !== null) {
+          try {
+            const html = processXRef(id, note.cloneNode(true));
+            instance.setContent(html);
+          } finally {
+            instance.enable();
+            instance.show();
+          }
+        } else {
+          // See if we can fetch this
+          fetch(url.split('#')[0])
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.getElementById(id);
+            if (note !== null) {
+              const html = processXRef(id, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      } else {
+        // See if we can fetch a full url (with no hash to target)
+        // This is a special case and we should probably do some content thinning / targeting
+        fetch(url)
+        .then(res => res.text())
+        .then(html => {
+          const parser = new DOMParser();
+          const htmlDoc = parser.parseFromString(html, "text/html");
+          const note = htmlDoc.querySelector('main.content');
+          if (note !== null) {
+            // This should only happen for chapter cross references
+            // (since there is no id in the URL)
+            // remove the first header
+            if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+              note.children[0].remove();
+            }
+            const html = processXRef(null, note);
+            instance.setContent(html);
+          } 
+        }).finally(() => {
+          instance.enable();
+          instance.show();
+        });
+      }
+    }, function(instance) {
+    });
+  }
+      let selectedAnnoteEl;
+      const selectorForAnnotation = ( cell, annotation) => {
+        let cellAttr = 'data-code-cell="' + cell + '"';
+        let lineAttr = 'data-code-annotation="' +  annotation + '"';
+        const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+        return selector;
+      }
+      const selectCodeLines = (annoteEl) => {
+        const doc = window.document;
+        const targetCell = annoteEl.getAttribute("data-target-cell");
+        const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+        const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+        const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+        const lineIds = lines.map((line) => {
+          return targetCell + "-" + line;
+        })
+        let top = null;
+        let height = null;
+        let parent = null;
+        if (lineIds.length > 0) {
+            //compute the position of the single el (top and bottom and make a div)
+            const el = window.document.getElementById(lineIds[0]);
+            top = el.offsetTop;
+            height = el.offsetHeight;
+            parent = el.parentElement.parentElement;
+          if (lineIds.length > 1) {
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+            height = bottom - top;
+          }
+          if (top !== null && height !== null && parent !== null) {
+            // cook up a div (if necessary) and position it 
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            div.style.top = top - 2 + "px";
+            div.style.height = height + 4 + "px";
+            div.style.left = 0;
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            gutterDiv.style.top = top - 2 + "px";
+            gutterDiv.style.height = height + 4 + "px";
+          }
+          selectedAnnoteEl = annoteEl;
+        }
+      };
+      const unselectCodeLines = () => {
+        const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+        elementsIds.forEach((elId) => {
+          const div = window.document.getElementById(elId);
+          if (div) {
+            div.remove();
+          }
+        });
+        selectedAnnoteEl = undefined;
+      };
+        // Handle positioning of the toggle
+    window.addEventListener(
+      "resize",
+      throttle(() => {
+        elRect = undefined;
+        if (selectedAnnoteEl) {
+          selectCodeLines(selectedAnnoteEl);
+        }
+      }, 10)
+    );
+    function throttle(fn, ms) {
+    let throttle = false;
+    let timer;
+      return (...args) => {
+        if(!throttle) { // first call gets through
+            fn.apply(this, args);
+            throttle = true;
+        } else { // all the others get throttled
+            if(timer) clearTimeout(timer); // cancel #2
+            timer = setTimeout(() => {
+              fn.apply(this, args);
+              timer = throttle = false;
+            }, ms);
+        }
+      };
+    }
+      // Attach click handler to the DT
+      const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+      for (const annoteDlNode of annoteDls) {
+        annoteDlNode.addEventListener('click', (event) => {
+          const clickedEl = event.target;
+          if (clickedEl !== selectedAnnoteEl) {
+            unselectCodeLines();
+            const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+            if (activeEl) {
+              activeEl.classList.remove('code-annotation-active');
+            }
+            selectCodeLines(clickedEl);
+            clickedEl.classList.add('code-annotation-active');
+          } else {
+            // Unselect the line
+            unselectCodeLines();
+            clickedEl.classList.remove('code-annotation-active');
+          }
+        });
+      }
+  const findCites = (el) => {
+    const parentEl = el.parentElement;
+    if (parentEl) {
+      const cites = parentEl.dataset.cites;
+      if (cites) {
+        return {
+          el,
+          cites: cites.split(' ')
+        };
+      } else {
+        return findCites(el.parentElement)
+      }
+    } else {
+      return undefined;
+    }
+  };
+  var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+  for (var i=0; i<bibliorefs.length; i++) {
+    const ref = bibliorefs[i];
+    const citeInfo = findCites(ref);
+    if (citeInfo) {
+      tippyHover(citeInfo.el, function() {
+        var popup = window.document.createElement('div');
+        citeInfo.cites.forEach(function(cite) {
+          var citeDiv = window.document.createElement('div');
+          citeDiv.classList.add('hanging-indent');
+          citeDiv.classList.add('csl-entry');
+          var biblioDiv = window.document.getElementById('ref-' + cite);
+          if (biblioDiv) {
+            citeDiv.innerHTML = biblioDiv.innerHTML;
+          }
+          popup.appendChild(citeDiv);
+        });
+        return popup.innerHTML;
+      });
+    }
+  }
+});
+</script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="./09_trends.html" class="pagination-link" aria-label="Trends und Zukunft">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Trends und Zukunft</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="./Workshop/workshop_szenario.html" class="pagination-link" aria-label="Workshop-Szenario und Durchführung">
+        <span class="nav-page-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Workshop-Szenario und Durchführung</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>Flensburger Hefte zu Unternehmertum und Mittelstand (ISSN 2196-3347) · Albert, Grebe &amp; Jatzke · CC BY-SA 4.0</p>
+</div>   
+    <div class="nav-footer-center">
+<p>Gefördert durch das Land Schleswig-Holstein (FKZ III 504-15449/2023)</p>
+</div>
+    <div class="nav-footer-right">
+      <ul class="footer-items list-unstyled">
+    <li class="nav-item">
+    <a class="nav-link active" href="https://www.tillalbert.de" aria-current="page">
+<p>www.TillAlbert.de</p>
+</a>
+  </li>  
+</ul>
+    </div>
+  </div>
+</footer>
+
+
+
+
+<script src="site_libs/quarto-html/zenscroll-min.js"></script>
+</body></html>

@@ -1,93 +1,64 @@
 ---
-title: "Weiterführende Ressourcen"
+title: "Weiterführende Ressourcen & Förderstellen"
 ---
 
-## Weiterführende Ressourcen und Literaturempfehlungen
-
-Dieser Anhang enthält eine kuratierte Auswahl an Literatur, Online-Ressourcen und Tools für Unternehmen, die sich vertieft mit dem Einsatz von VR in KMU beschäftigen möchten.
-
----
-
-## Wissenschaftliche Grundlagenliteratur
-
-### Technologieakzeptanz und UTAUT
-
-- **Venkatesh, V., Morris, M. G., Davis, G. B., & Davis, F. D. (2003).** User acceptance of information technology: Toward a unified view. *MIS Quarterly*, 27(3), 425–478. — Das grundlegende Werk zum UTAUT-Modell; unbedingte Pflichtlektüre für die wissenschaftliche Fundierung von VR-Akzeptanzstudien in KMU.
-
-- **Ramdani, B., Kawalek, P., & Lorenzo, O. (2013).** Predicting SMEs' adoption of enterprise systems. *Journal of Enterprise Information Management*, 26(1/2), 5–21. — Zentral für das Verständnis von Technologieadoptionshürden in kleinen und mittleren Unternehmen.
-
-### Präsenz und Immersion
-
-- **Slater, M. (2016).** Immersion and the illusion of presence in virtual reality. *British Journal of Psychology*, 107(1), 1–5. — Klare Begriffsklärung von Präsenz, Place Illusion und Plausibility Illusion; wichtig für das Verständnis immersiver Effekte.
-
-- **Cipresso, P., Giglioli, I. A. C., Raya, M. A., & Riva, G. (2018).** The past, present, and future of virtual and augmented reality research. *Frontiers in Psychology*, 9, 2086. — Umfassender Überblick über den Forschungsstand zu VR und AR.
-
-### VR-Effektivität und Lernen
-
-- **Sitzmann, T. (2011).** A meta-analytic examination of the instructional effectiveness of computer-based simulation games. *Personnel Psychology*, 64(2), 489–528. — Metaanalyse zum Lerneffekt von Simulationen; belegt 11% höhere Lernergebnisse gegenüber klassischen Methoden.
-
-### VR im Handel und Marketing
-
-- **Bonetti, F., Warnaby, G., & Quinn, L. (2018).** Augmented reality and virtual reality in physical and online retailing. In T. Jung & M. C. tom Dieck (Hrsg.), *Augmented Reality and Virtual Reality* (S. 119–132). Springer.
-
-- **Flavián, C., Ibáñez-Sánchez, S., & Orús, C. (2019).** The impact of virtual, augmented and mixed reality technologies on the customer experience. *Journal of Business Research*, 100, 547–560.
-
-### VR in der Industrie
-
-- **Berg, L. P., & Vance, J. M. (2017).** Industry use of virtual reality in product design and manufacturing. *Virtual Reality*, 21(1), 1–17. — Praxisnahe Übersicht über industrielle VR-Anwendungen.
-
-- **Eckhardt, A., Laumer, S., & Weitzel, T. (2023).** Who influences whom? Analyzing workplace referents' social influence on IT adoption and non-adoption. *Journal of Information Technology*, 27(3), 222–236.
+Dieser Anhang bündelt kuratierte Anlaufstellen, aktuelle Förder- und Demonstratorangebote in **Schleswig-Holstein, Norddeutschland und bundesweit**, datenschutzrechtliche Beratungsstellen sowie frei verfügbare Messinstrumente und Fachliteratur.
 
 ---
 
-## Praxisliteratur für KMU
+## Regionale Anlaufstellen & Förderung (Schleswig-Holstein / DK-DE-Grenzraum)
 
-- **Dwivedi, Y. K., et al. (2020).** Impact of COVID-19 pandemic on information management research and practice. *International Journal of Information Management*, 55, 102087. — Relevanter Kontext für die beschleunigte Digitalisierung in KMU nach 2020.
+Gerade für KMU lohnt sich vor einer eigenen Investition der Weg über **kostenlose regionale Demonstratoren und Beratungsstellen**:
 
-- **Zhang, X., et al. (2019).** Embodying user experience of product design with virtual reality. In *Proceedings of the Design Society: International Conference on Engineering Design* (Vol. 1, Nr. 1). — Konkrete Anwendungsfälle für VR im Produktdesign.
-
----
-
-## Online-Ressourcen und Tools
-
-### VR-Entwicklungsplattformen
-
-- **Unity Technologies** — unity.com — Führende Echtzeit-Entwicklungsplattform; umfangreiche Dokumentation und Lernmaterialien für VR-Entwicklung.
-- **Epic Games / Unreal Engine** — unrealengine.com — Hochwertige Grafik-Engine mit kostenloser Nutzung für Unternehmen bis zu einem bestimmten Umsatz.
-- **Mozilla Hubs** — hubs.mozilla.com — Browser-basierte VR-Kollaborationsplattform; keine Hardware-Installation erforderlich; besonders geeignet für erste VR-Meeting-Experimente.
-- **WebXR API** — developer.mozilla.org/en-US/docs/Web/API/WebXR_Device_API — Standard für browserbasierte VR-Anwendungen.
-
-### Hardware-Vergleich und Beschaffung
-
-- **Meta Quest (Standalone-Headsets)** — meta.com/de/quest — Aktuell marktführende Standalone-VR-Lösung für KMU; kein externer PC erforderlich.
-- **Valve Index / HTC Vive** — valvesoftware.com / htc.com — PCVR-Systeme für höchste Qualitätsanforderungen.
-- **Pico (ByteDance)** — picoxr.com — Günstige Enterprise-Alternative zu Meta Quest.
-
-### Branchenverbände und Netzwerke
-
-- **XR Association (XRA)** — xra.org — Branchenverband für VR, AR und Mixed Reality; Marktberichte und Best-Practice-Guides.
-- **Virtual Reality & Augmented Reality Association (VRARA)** — thevrara.com — Internationales Netzwerk für VR/AR-Professionals.
-- **Bitkom e.V.** — bitkom.org — Deutscher Digitalverband; regelmäßige Studien zur Digitalisierung in KMU.
-
-### Förderprogramme (Deutschland)
-
-- **go-digital (BMWi)** — innovation-beratung-mittelstand.de — Förderprogramm des Bundesministeriums für Wirtschaft für die Digitalisierung von KMU.
-- **Mittelstand-Digital** — mittelstand-digital.de — Kompetenzzentren zur Unterstützung von KMU bei der Digitalisierung.
-- **Innovationsgutscheine (Bundesländer)** — Viele Bundesländer bieten länderspezifische Förderprogramme für technologische Innovationen; Recherche über die jeweiligen Wirtschaftsministerien.
+| Einrichtung | Angebot & Relevanz für KMU | Link |
+|---|---|---|
+| **Jackstädt-Zentrum / Hochschule Flensburg** | Forschung & Transfer zu Digitalisierung, VR und KI im Mittelstand; Projektträger dieses Handbuchs | [hs-flensburg.de](https://hs-flensburg.de) / [jackstaedt-flensburg.de](https://www.jackstaedt-flensburg.de) |
+| **Mittelstand-Digital Zentrum Schleswig-Holstein (MDZ SH)** | Kostenlose VR-Demonstratoren (u. a. Montageplanung, Digitaler Zwilling), Workshops und praxisnahe Erstberatung für SH-KMU | [digitalzentrum-sh.de](https://www.digitalzentrum-sh.de) |
+| **ULD — Unabhängiges Landeszentrum für Datenschutz SH** | Zuständige Datenschutzaufsicht in Kiel; kostenlose Erst- und Vorabberatung zu DSGVO-Fragen (z. B. biometrische VR-Daten, Plattformwahl) | [datenschutzzentrum.de](https://www.datenschutzzentrum.de) |
+| **WTSH — Wirtschaftsförderung und Technologietransfer SH** | Innovationsberatung, Technologietransfer und Orientierung zu betrieblichen Förderprogrammen in Schleswig-Holstein | [wtsh.de](https://wtsh.de) |
+| **IB.SH — Investitionsbank Schleswig-Holstein** | Förderkredite, Digitalisierungs- und Innovationsförderung für mittelständische Betriebe in SH (aktuelle Programmkonditionen direkt prüfen) | [ib-sh.de](https://www.ib-sh.de) |
+| **Interreg Deutschland–Danmark** | EU-Förderprogramm für grenzüberschreitende Innovations-, Bildungs- und Transferprojekte zwischen SH und Syddanmark | [interreg-de-dk.eu](https://www.interreg-de-dk.eu) |
+| **IHK Schleswig-Holstein / IHK Flensburg** | Digitalisierungsberatung, Unternehmernetzwerke und Fachveranstaltungen in der Region | [ihk.de/schleswig-holstein](https://www.ihk.de/schleswig-holstein) |
+| **WiREG — Wirtschaftsförderung Region Flensburg** | Regionale Anlaufstelle für Innovations- und Förderprojekte im Raum Flensburg / Schleswig-Flensburg | [wireg.de](https://www.wireg.de) |
+| **Mittelstand-Digital Zentrum Hamburg / Bremen** | Ergänzende norddeutsche Demonstratoren zu Handwerk, maritimer Wartung, Onboarding und AR/VR-Assistenzsystemen | [digitalzentrum-hamburg.de](https://digitalzentrum-hamburg.de) |
 
 ---
 
-## Messtools und Fragebögen (Open Access)
+## Bundesweite Programme, Netzwerke und Verbände
 
-- **ATI-Skala (Franke et al., 2019)** — Vollständige deutsche Version unter: doi.org/10.1016/j.ijhcs.2019.01.006
-- **Simulator Sickness Questionnaire (Kennedy et al., 1993)** — Standardinstrument zur Messung von VR-Sickness; Referenz: *Presence: Teleoperators and Virtual Environments*, 3(3), 203–220.
-- **UTAUT-Fragebogen (Venkatesh et al., 2003)** — Originalkonstrukte und Validierungsstudie: doi.org/10.2307/30036540
+- **Mittelstand-Digital (Netzwerk des Bundes):** Bundesweites, kostenfreies Kompetenznetzwerk mit branchen- und themenspezifischen Demonstratoren für KMU ([mittelstand-digital.de](https://www.mittelstand-digital.de)).
+- **ZIM — Zentrales Innovationsprogramm Mittelstand:** Bundesförderung für anspruchsvolle Forschungs- und Entwicklungsprojekte von KMU (inkl. Kooperationsprojekten mit Hochschulen) ([zim.de](https://www.zim.de)).
+- **Forschungszulage (BSFZ):** Steuerliche Förderung eigener und in Auftrag gegebener F&E-Vorhaben — auch für individuelle VR-/KI-Prototypen prüfbar ([bescheinigung-forschungszulage.de](https://www.bescheinigung-forschungszulage.de)).
+- **Bitkom e.V.:** Deutscher Digitalverband mit Studien und Leitfäden zu XR, KI und Datenschutz im Mittelstand ([bitkom.org](https://www.bitkom.org)).
+- **XR Association (XRA) & VRARA:** Internationale Branchenverbände mit Marktberichten, Sicherheits- und Accessibility-Leitfäden ([xra.org](https://xra.org), [thevrara.com](https://www.thevrara.com)).
+
+*(Hinweis: Das frühere Bundesprogramm „go-digital“ ist zum 31.12.2024 regulär ausgelaufen; aktuelle Nachfolge- und Landesprogramme sollten jeweils direkt über WTSH, IB.SH oder die Förderdatenbank des Bundes unter [foerderdatenbank.de](https://www.foerderdatenbank.de) geprüft werden.)*
 
 ---
 
-## Regionale Anlaufstellen (Schleswig-Holstein / DK-DE-Grenzregion)
+## Technische Standards & Open-Source-Werkzeuge
 
-- **Universität Flensburg / Europa-Universität Flensburg** — uni-flensburg.de — Forschungsaktivitäten zu digitaler Transformation und KMU im grenznahen Raum.
-- **IHK Flensburg** — flensburg.ihk.de — Beratungsangebote und Veranstaltungen zur Digitalisierung für KMU in der Region.
-- **Wirtschaftsförderung Region Flensburg GmbH (WiREG)** — wireg.de — Regionale Wirtschaftsförderung; Ansprechpartner für Innovationsprojekte.
-- **Syddansk Erhvervsskole (Süddänische Gewerbeschule)** — sde.dk — Kooperationspartner für grenzüberschreitende VR-Ausbildungsprojekte.
+- **OpenXR (Khronos Group):** Offener Schnittstellenstandard für plattformübergreifende XR-Anwendungen ([khronos.org/openxr](https://www.khronos.org/openxr/)).
+- **WebXR Device API (MDN / W3C):** Browserbasierte VR/AR ohne App-Store und ohne Konto-Zwang ([developer.mozilla.org/en-US/docs/Web/API/WebXR_Device_API](https://developer.mozilla.org/en-US/docs/Web/API/WebXR_Device_API)).
+- **Unity & Unreal Engine:** Führende Echtzeit-3D-Entwicklungsplattformen ([unity.com](https://unity.com), [unrealengine.com](https://www.unrealengine.com)).
+- **Blender:** Leistungsfähige, kostenlose Open-Source-3D-Suite zur Aufbereitung von 3D-Modellen und glTF-Exporten ([blender.org](https://www.blender.org)).
+
+---
+
+## Frei zugängliche Evaluations- und Messinstrumente
+
+- **ATI-Skala / ATI-S (Franke et al., 2019):** Deutsche und englische Fragebogenversionen sowie Auswertungshinweise frei verfügbar unter [ati-scale.org](https://ati-scale.org) [@franke2019ati].
+- **UEQ / UEQ-S (Schrepp et al., 2017):** Kostenloser Fragebogen, Excel-Auswertungstool und Benchmark-Datensatz unter [ueq-online.org](https://www.ueq-online.org) [@schrepp2017ueqs].
+- **FMS (Keshavarz & Hecht, 2011) & SSQ (Kennedy et al., 1993):** Standardisierte Instrumente zur Messung von Simulator-/Motion-Sickness [@keshavarz2011fms; @kennedy1993ssq].
+- **UTAUT / UTAUT2 (Venkatesh et al., 2003, 2012):** Referenzkonstrukte zur Messung betrieblicher Technologieakzeptanz [@venkatesh2003; @venkatesh2012utaut2].
+
+---
+
+## Ausgewählte Einstiegsliteratur (verifiziert)
+
+- **Wohlgenannt, Simons & Stieglitz (2020):** Kompakter Überblick zu VR aus Sicht der Wirtschaftsinformatik [@wohlgenannt2020virtual].
+- **Berg & Vance (2017):** Praxisnaher Survey zu VR in Produktdesign und Fertigung [@berg2017].
+- **Radianti et al. (2020):** Systematisches Review zu immersivem VR-Lernen und Evaluationsdesign [@radianti2020systematic].
+- **Teichmann et al. (2023):** Empirische Handlungsempfehlungen für VR-Weiterbildungsräume in deutschen KMU (Projekt API-KMU) [@teichmann2023vr].
+- **Grabowski et al. (2024) & Šlapáková Losová & Orel (2025):** Aktuelle Forschung zu Gruppendynamik und Engagement in professionellen VR-Meetings [@grabowski2024metaverse; @slapakova2025vr].
+- **Moser et al. (2020):** Empirischer Vergleich von Gruppenentscheidungen in VR, Videokonferenz und Präsenz [@moser2020vr].
