@@ -1,13 +1,14 @@
 #!/usr/bin/env python3
 """
 Ein-Klick-Publikations-Build für „VR im Mittelstand: Investieren oder abwarten?“
-(Flensburger Hefte zu Unternehmertum und Mittelstand, ISSN 2196-3347)
+(Flensburger Hefte zu Unternehmertum und Mittelstand, Heft Nr. 24, ISSN 2196-3347)
 
 Erzeugt aus der Single Source of Truth (Buch/):
   1. Statisches Online-Handbuch (HTML) in Buch/_book/
   2. Vollständiges Editorial-PDF (Typst) mit Kapiteldeckblättern in
      Buch/_book/VR-im-Mittelstand-Handbuch.pdf & Publikation/VR-im-Mittelstand-Handbuch.pdf
   3. 2-seitige Executive Summary in Publikation/VR-im-Mittelstand-Executive-Summary.pdf
+  4. Word-Paket (.docx) für das Jackstädt-Zentrum (Heft Nr. 24) in Publikation/Flensburger_Hefte_Nr24/
 """
 
 import re
@@ -239,7 +240,7 @@ def make_chapter_opener(badge: str, big_num: str, title: str, leitfrage: str, zi
         f'\n```{{=typst}}\n'
         f'#page(header: none, footer: none, numbering: none)[\n'
         f'  #v(1.2cm)\n'
-        f'  #text(size: 8.5pt, weight: "bold", fill: rgb("#486581"), tracking: 1.4pt)[FLENSBURGER HEFTE ZU UNTERNEHMERTUM UND MITTELSTAND]\n'
+        f'  #text(size: 8.5pt, weight: "bold", fill: rgb("#486581"), tracking: 1.4pt)[FLENSBURGER HEFTE ZU UNTERNEHMERTUM UND MITTELSTAND · HEFT NR. 24]\n'
         f'  #v(4pt)\n'
         f'  #line(length: 100%, stroke: 0.7pt + rgb("#D9E2EC"))\n'
         f'  #v(2.6cm)\n'
@@ -338,6 +339,82 @@ format:
     return out_qmd
 
 
+def parse_chapter_for_docx(path: Path):
+    """Liest ein Kapitel für den sauberen Quarto-DOCX-Export (Word-kompatible PNGs, native Callouts)."""
+    txt = path.read_text(encoding="utf-8").strip()
+    title = path.stem
+    m = re.match(r"^---\s*\n(.*?)\n---\s*\n(.*)$", txt, re.S)
+    if m:
+        fm, body = m.group(1), m.group(2).strip()
+        tm = re.search(r'^title:\s*"?(.+?)"?\s*$', fm, re.M)
+        if tm:
+            title = tm.group(1).strip()
+    else:
+        body = txt
+
+    # HTML-only Blöcke (z. B. Cover-Img im Vorwort, rohe drawio-SVG) ausblenden
+    body = re.sub(
+        r":::\s*\{\.content-visible\s+when-format=\"html\"\}.*?:::\s*",
+        "",
+        body,
+        flags=re.S,
+    )
+
+    # SVG-Bildpfade für maximale Microsoft-Word-Kompatibilität auf PNG-Geschwister umbiegen
+    def _svg_to_png(match):
+        rel_svg = match.group(1)
+        png_cand = BUCH / (rel_svg[:-4] + ".png")
+        if png_cand.exists():
+            return f"({rel_svg[:-4]}.png)"
+        return match.group(0)
+
+    body = re.sub(r"\((assets/[^)]+\.svg)\)", _svg_to_png, body)
+
+    # Relative Links auf andere Kapitel-MDs in saubere kursive Verweise umwandeln
+    body = re.sub(r"\[([^\]]+)\]\((?:Workshop|Anhang)/[^)]+\.md\)", r"*\1*", body)
+    return title, body.strip()
+
+
+def build_combined_docx_qmd() -> Path:
+    parts = [
+        """---
+title: "VR im Mittelstand: Investieren oder abwarten?"
+subtitle: "Ein praxisorientiertes Forschungshandbuch für kleine und mittlere Unternehmen · Flensburger Hefte zu Unternehmertum und Mittelstand, Heft Nr. 24 (ISSN 2196-3347)"
+author:
+  - "Prof. Dr. Till Albert"
+  - "Robin Grebe"
+  - "Phillip Jatzke"
+date: "2026-12-21"
+date-format: "MMMM YYYY"
+lang: de
+bibliography: literatur.bib
+citeproc: true
+format:
+  docx:
+    cite-method: citeproc
+    output-file: "Flensburger_Heft_24_VR_im_Mittelstand_Manuskript.docx"
+    toc: true
+    toc-depth: 2
+    toc-title: "Inhaltsverzeichnis"
+    number-sections: true
+    highlight-style: github
+---
+"""
+    ]
+
+    for rel, part_title, unnumbered, opener in CHAPTERS:
+        p = BUCH / rel
+        title, body = parse_chapter_for_docx(p)
+        if part_title:
+            parts.append(f"\n\\newpage\n\n# {part_title} {{.unnumbered}}\n")
+        suffix = " {.unnumbered}" if unnumbered else ""
+        parts.append(f"\n\\newpage\n\n# {title}{suffix}\n\n{body}\n")
+
+    out_qmd = BUCH / "_full_handbuch_docx.qmd"
+    out_qmd.write_text("\n".join(parts), encoding="utf-8")
+    return out_qmd
+
+
 def run(cmd, cwd=ROOT):
     print(f"→ {' '.join(cmd)}")
     res = subprocess.run(cmd, cwd=cwd)
@@ -347,56 +424,92 @@ def run(cmd, cwd=ROOT):
 
 def main():
     PUB_OUT.mkdir(parents=True, exist_ok=True)
+    heft_dir = PUB_OUT / "Flensburger_Hefte_Nr24"
+    heft_dir.mkdir(parents=True, exist_ok=True)
     pdf_only = "--pdf-only" in sys.argv
+    docx_only = "--docx-only" in sys.argv
 
     # 1. HTML Web-Buch rendern
-    if not pdf_only:
-        print("\n=== 1/3 · Quarto HTML Web-Buch rendern ===")
+    if not pdf_only and not docx_only:
+        print("\n=== 1/4 · Quarto HTML Web-Buch rendern ===")
         run(["quarto", "render", "Buch/", "--to", "html"])
 
     # 2. Kombiniertes Typst-Voll-PDF rendern
-    print("\n=== 2/3 · Vollständiges Publikations-PDF (Typst) rendern ===")
-    qmd = build_combined_qmd()
-    try:
-        run(["quarto", "render", str(qmd.name), "--to", "typst"], cwd=BUCH)
-        pdf_built = None
-        for cand in (
-            BUCH / "VR-im-Mittelstand-Handbuch.pdf",
-            BUCH / "_full_handbuch_pdf.pdf",
-            BOOK_OUT / "VR-im-Mittelstand-Handbuch.pdf",
-            BOOK_OUT / "_full_handbuch_pdf.pdf",
-        ):
-            if cand.exists():
-                pdf_built = cand
-                break
-        if pdf_built is None:
-            raise FileNotFoundError("Erzeugte PDF-Datei nicht gefunden.")
-        shutil.copy2(pdf_built, BOOK_OUT / "VR-im-Mittelstand-Handbuch.pdf")
-        shutil.copy2(pdf_built, PUB_OUT / "VR-im-Mittelstand-Handbuch.pdf")
-        if pdf_built.parent == BUCH:
-            pdf_built.unlink()
-    finally:
-        if qmd.exists():
-            qmd.unlink()
+    if not docx_only:
+        print("\n=== 2/4 · Vollständiges Publikations-PDF (Typst) rendern ===")
+        qmd = build_combined_qmd()
+        try:
+            run(["quarto", "render", str(qmd.name), "--to", "typst"], cwd=BUCH)
+            pdf_built = None
+            for cand in (
+                BUCH / "VR-im-Mittelstand-Handbuch.pdf",
+                BUCH / "_full_handbuch_pdf.pdf",
+                BOOK_OUT / "VR-im-Mittelstand-Handbuch.pdf",
+                BOOK_OUT / "_full_handbuch_pdf.pdf",
+            ):
+                if cand.exists():
+                    pdf_built = cand
+                    break
+            if pdf_built is None:
+                raise FileNotFoundError("Erzeugte PDF-Datei nicht gefunden.")
+            shutil.copy2(pdf_built, BOOK_OUT / "VR-im-Mittelstand-Handbuch.pdf")
+            shutil.copy2(pdf_built, PUB_OUT / "VR-im-Mittelstand-Handbuch.pdf")
+            if pdf_built.parent == BUCH:
+                pdf_built.unlink()
+        finally:
+            if qmd.exists():
+                qmd.unlink()
 
-    # 3. 2-seitige Executive Summary kompilieren
-    print("\n=== 3/3 · 2-seitige Executive Summary (Typst) kompilieren ===")
-    run([
-        "quarto", "typst", "compile",
-        "Publikation/executive_summary.typ",
-        "Publikation/VR-im-Mittelstand-Executive-Summary.pdf",
-    ])
-    shutil.copy2(
-        PUB_OUT / "VR-im-Mittelstand-Executive-Summary.pdf",
-        BOOK_OUT / "VR-im-Mittelstand-Executive-Summary.pdf",
-    )
+        # 3. 2-seitige Executive Summary kompilieren
+        print("\n=== 3/4 · 2-seitige Executive Summary (Typst) kompilieren ===")
+        run([
+            "quarto", "typst", "compile",
+            "Publikation/executive_summary.typ",
+            "Publikation/VR-im-Mittelstand-Executive-Summary.pdf",
+        ])
+        shutil.copy2(
+            PUB_OUT / "VR-im-Mittelstand-Executive-Summary.pdf",
+            BOOK_OUT / "VR-im-Mittelstand-Executive-Summary.pdf",
+        )
 
-    full_mb = (PUB_OUT / "VR-im-Mittelstand-Handbuch.pdf").stat().st_size / (1024 * 1024)
-    exec_kb = (PUB_OUT / "VR-im-Mittelstand-Executive-Summary.pdf").stat().st_size / 1024
+    # 4. Word-Paket für Jackstädt-Zentrum (Flensburger Hefte Nr. 24)
+    if not pdf_only:
+        print("\n=== 4/4 · Word-Ausgabe (.docx) für Flensburger Hefte Nr. 24 rendern ===")
+        run(["python3", "scripts/generate_flensburger_heft_docx.py"])
+        dqmd = build_combined_docx_qmd()
+        try:
+            run(["quarto", "render", str(dqmd.name), "--to", "docx"], cwd=BUCH)
+            docx_built = None
+            for cand in (
+                BUCH / "Flensburger_Heft_24_VR_im_Mittelstand_Manuskript.docx",
+                BUCH / "_full_handbuch_docx.docx",
+                BOOK_OUT / "Flensburger_Heft_24_VR_im_Mittelstand_Manuskript.docx",
+            ):
+                if cand.exists():
+                    docx_built = cand
+                    break
+            if docx_built is None:
+                raise FileNotFoundError("Erzeugte DOCX-Datei nicht gefunden.")
+            target_docx = heft_dir / "Flensburger_Heft_24_VR_im_Mittelstand_Manuskript.docx"
+            shutil.copy2(docx_built, target_docx)
+            if docx_built.parent in (BUCH, BOOK_OUT):
+                docx_built.unlink()
+        finally:
+            if dqmd.exists():
+                dqmd.unlink()
+
     print(f"\n✅ Publikations-Build abgeschlossen!")
-    print(f"   • Online-Buch:        Buch/_book/index.html")
-    print(f"   • Voll-PDF:           Publikation/VR-im-Mittelstand-Handbuch.pdf ({full_mb:.2f} MB)")
-    print(f"   • Executive Summary:  Publikation/VR-im-Mittelstand-Executive-Summary.pdf ({exec_kb:.0f} KB)")
+    if (PUB_OUT / "VR-im-Mittelstand-Handbuch.pdf").exists():
+        full_mb = (PUB_OUT / "VR-im-Mittelstand-Handbuch.pdf").stat().st_size / (1024 * 1024)
+        print(f"   • Online-Buch:        Buch/_book/index.html")
+        print(f"   • Voll-PDF:           Publikation/VR-im-Mittelstand-Handbuch.pdf ({full_mb:.2f} MB)")
+    if (PUB_OUT / "VR-im-Mittelstand-Executive-Summary.pdf").exists():
+        exec_kb = (PUB_OUT / "VR-im-Mittelstand-Executive-Summary.pdf").stat().st_size / 1024
+        print(f"   • Executive Summary:  Publikation/VR-im-Mittelstand-Executive-Summary.pdf ({exec_kb:.0f} KB)")
+    ms_docx = heft_dir / "Flensburger_Heft_24_VR_im_Mittelstand_Manuskript.docx"
+    if ms_docx.exists():
+        docx_mb = ms_docx.stat().st_size / (1024 * 1024)
+        print(f"   • Heft 24 Word-Paket: Publikation/Flensburger_Hefte_Nr24/ (Manuskript {docx_mb:.2f} MB + Titelblatt + Abstract/JEL)")
 
 
 if __name__ == "__main__":

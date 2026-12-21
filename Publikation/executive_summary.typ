@@ -38,7 +38,7 @@
   inset: (x: 16pt, y: 14pt),
 )[
   #set text(fill: white)
-  #text(size: 8pt, weight: "bold", fill: rgb("#5EEAD4"), tracking: 1.1pt)[FLENSBURGER HEFTE ZU UNTERNEHMERTUM UND MITTELSTAND (ISSN 2196-3347) · EXECUTIVE SUMMARY]
+  #text(size: 8pt, weight: "bold", fill: rgb("#5EEAD4"), tracking: 1.0pt)[FLENSBURGER HEFTE ZU UNTERNEHMERTUM UND MITTELSTAND · HEFT NR. 24 (ISSN 2196-3347) · EXECUTIVE SUMMARY]
   #v(3pt)
   #text(size: 17pt, weight: "bold")[VR im Mittelstand: Investieren oder abwarten?]
   #v(2pt)

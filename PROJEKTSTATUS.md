@@ -7,7 +7,7 @@
 
 - **Projekt:** Forschungs- und Transferprojekt *„Produktive Nutzung von Virtual Reality im operativen Geschäft von kleinen und mittleren Unternehmen“* (Akronym: VR-Leitfaden), gefördert durch **LandSH** (FKZ: `III 504-15449/2023`, Titel `0720 - 685 20 MG 06`, Laufzeit 01.01.2024–31.12.2026)
 - **Autoren:** Prof. Dr. Till Albert (Projektleitung & Redaktion), Robin Grebe (gesamte Laufzeit · vollständige Unity-Softwareentwicklung & Empirie) & Phillip Jatzke (1 Jahr, halbe Stelle · operatives Projektmanagement & maßgebliche Framework-Gestaltung) · Dr. Werner Jackstädt-Zentrum für Unternehmertum und Mittelstand, Hochschule Flensburg
-- **Schriftenreihe:** *Flensburger Hefte zu Unternehmertum und Mittelstand* (ISSN 2196-3347)
+- **Schriftenreihe:** *Flensburger Hefte zu Unternehmertum und Mittelstand*, **Heft Nr. 24** (ISSN 2196-3347)
 - **Ziel:** Publikationsreifes Praxishandbuch für KMU-Entscheider (`www.tillalbert.de/vr-handbuch/` + E-Mail-PDF + 2-Seiten-Executive-Summary)
 - **Lizenz:** CC BY-SA 4.0
 
@@ -18,8 +18,9 @@
 | Artefakt | Pfad | Status & Eckdaten |
 |---|---|---|
 | **Statisches Online-Handbuch** | `Buch/_book/index.html` | ✅ Vollständig gerendert (19 Kapitel, Suche, Nordic-Editorial-Theme, direkte PDF-Downloads in der Sidebar) — bereit für Upload nach `www.tillalbert.de/vr-handbuch/` |
-| **Vollständiges Publikations-PDF** | `Publikation/VR-im-Mittelstand-Handbuch.pdf` (auch in `Buch/_book/`) | ✅ **3,70 MB** (E-Mail-optimiert!), Cover der *Flensburger Hefte (ISSN 2196-3347)*, **12 Kapiteldeckblätter**, TOC, **22 Vektor-Diagramme/Prinzip-Skizzen**, 4 VR-Screenshots, 7 Fallstudien-Illustrationen, verifiziertes Literaturverzeichnis |
+| **Vollständiges Publikations-PDF** | `Publikation/VR-im-Mittelstand-Handbuch.pdf` (auch in `Buch/_book/`) | ✅ **3,7 MB** (E-Mail-optimiert!), Cover der *Flensburger Hefte Nr. 24 (ISSN 2196-3347)*, **12 Kapiteldeckblätter**, TOC, **22 Vektor-Diagramme/Prinzip-Skizzen**, 4 VR-Screenshots, 7 Fallstudien-Illustrationen, verifiziertes Literaturverzeichnis |
 | **2-seitige Executive Summary** | `Publikation/VR-im-Mittelstand-Executive-Summary.pdf` (auch in `Buch/_book/`) | ✅ **2 Seiten, 66 KB** — kompakter E-Mail-Appetizer mit Ampel-Bewertung, Forschungsbefunden, DSGVO-Stufen & 5 Goldenen Regeln |
+| **Flensburger Hefte Nr. 24 (Word-Paket)** | `Publikation/Flensburger_Hefte_Nr24/` | ✅ Versandfertiges `.docx`-Paket für das Jackstädt-Zentrum: offizielles **Titelblatt & Impressum** (auf Original-Vorlage), **Abstract, Keywords & 5 JEL-Codes** (`O33`, `O32`, `M15`, `L26`, `D22`) sowie vollständiges **Handbuch-Manuskript als `.docx`** (Originalvorlagen archiviert in `Vorlagen/`) |
 | **E-Mail-Versandvorlage** | `Publikation/EMAIL_VORLAGE.md` | ✅ Fertige Anschreiben für Entscheider, Praxispartner & Netzwerke |
 | **Website-Deployment-Anleitung** | `Publikation/WEBSITE_DEPLOYMENT.md` | ✅ Schritt-für-Schritt-Anleitung für `www.tillalbert.de/vr-handbuch/` und 5-Minuten-Update nach Workshop II |
 | **Publikationsplan & Audit** | `PUBLIKATIONSPLAN.md` | ✅ Vollständiges Qualitäts-Audit und Dokumentationsübersicht |

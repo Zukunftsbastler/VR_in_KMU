@@ -22,7 +22,7 @@ Sehr geehrte Damen und Herren,
 
 lohnt sich Virtual Reality heute schon für mittelständische Betriebe — oder ist Abwarten die klügere Entscheidung? Mit genau dieser Frage haben wir uns in den vergangenen Jahren am Jackstädt-Zentrum der Hochschule Flensburg im Rahmen des vom Land Schleswig-Holstein geförderten Forschungs- und Transferprojekts **„VR-Leitfaden“** intensiv auseinandergesetzt.
 
-Die Ergebnisse, die ich gemeinsam mit meinen Co-Autoren **Robin Grebe** und **Phillip Jatzke** erarbeitet habe, erscheinen im Rahmen der Schriftenreihe **„Flensburger Hefte zu Unternehmertum und Mittelstand“ (ISSN 2196-3347)** des Dr. Werner Jackstädt-Zentrums und liegen nun als frei zugängliches, praxisorientiertes Handbuch vor:
+Die Ergebnisse, die ich gemeinsam mit meinen Co-Autoren **Robin Grebe** und **Phillip Jatzke** erarbeitet habe, erscheinen als **Heft Nr. 24** in der Schriftenreihe **„Flensburger Hefte zu Unternehmertum und Mittelstand“ (ISSN 2196-3347)** des Dr. Werner Jackstädt-Zentrums und liegen nun als frei zugängliches, praxisorientiertes Handbuch vor:
 
 **„VR im Mittelstand: Investieren oder abwarten?“**  
 *Prof. Dr. Till Albert, Robin Grebe & Phillip Jatzke*  

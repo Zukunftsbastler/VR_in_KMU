@@ -24,7 +24,7 @@ Diese Vorab-Ausgabe (Version 1.0-pre) dokumentiert den vollständigen Stand des 
 
 ## Förderhinweis, Autorenteam und Dank {.unnumbered}
 
-Dieses Handbuch entstand im Rahmen des Forschungs- und Transferprojekts **„Produktive Nutzung von Virtual Reality im operativen Geschäft von kleinen und mittleren Unternehmen“ (Akronym: VR-Leitfaden)** am **Dr. Werner Jackstädt-Zentrum für Unternehmertum und Mittelstand Flensburg** (Hochschule Flensburg, Fachbereich Wirtschaft). Die Veröffentlichung erfolgt im Rahmen der Schriftenreihe **„Flensburger Hefte zu Unternehmertum und Mittelstand“ (ISSN 2196-3347)**.
+Dieses Handbuch entstand im Rahmen des Forschungs- und Transferprojekts **„Produktive Nutzung von Virtual Reality im operativen Geschäft von kleinen und mittleren Unternehmen“ (Akronym: VR-Leitfaden)** am **Dr. Werner Jackstädt-Zentrum für Unternehmertum und Mittelstand Flensburg** (Hochschule Flensburg, Fachbereich Wirtschaft). Die Veröffentlichung erfolgt als **Heft Nr. 24** der Schriftenreihe **„Flensburger Hefte zu Unternehmertum und Mittelstand“ (ISSN 2196-3347)**.
 
 Das Projekt wurde gefördert durch das **Land Schleswig-Holstein (LandSH)**, Ministerium für Allgemeine und Berufliche Bildung, Wissenschaft, Forschung und Kultur (Förderkennzeichen: **III 504-15449/2023**, Titel `0720 - 685 20 MG 06`, Laufzeit 01.01.2024–31.12.2026).
 
@@ -46,14 +46,16 @@ Flensburg, Dezember 2026
 | | |
 |---|---|
 | **Titel** | VR im Mittelstand: Investieren oder abwarten? Eine praxisorientierte Entscheidungshilfe für mittelständische Unternehmen |
-| **Schriftenreihe** | Flensburger Hefte zu Unternehmertum und Mittelstand (ISSN 2196-3347) |
+| **Schriftenreihe** | Flensburger Hefte zu Unternehmertum und Mittelstand, Heft Nr. 24 (ISSN 2196-3347) |
 | **Autoren** | Prof. Dr. Till Albert, Robin Grebe, Phillip Jatzke |
 | **Herausgeber / Institution** | Dr. Werner Jackstädt-Zentrum für Unternehmertum und Mittelstand Flensburg · Hochschule Flensburg, Fachbereich Wirtschaft |
 | **Kontakt** | Kanzleistraße 91–93, 24943 Flensburg · `till.albert@hs-flensburg.de` · [www.tillalbert.de](https://www.tillalbert.de) |
 | **Förderung** | Gefördert durch das Land Schleswig-Holstein (FKZ: III 504-15449/2023) |
 | **Ausgabe** | 1. Auflage (Vorab-Publikation vor Integration Workshop II), Dezember 2026 |
+| **Keywords** | Virtual Reality, Mittelstand, KMU, Technologieadoption, Investitionsentscheidung, Digitalisierung, Datenschutz, KI-Avatare |
+| **JEL-Klassifikation** | O33, O32, M15, L26, D22 |
 | **Lizenz** | **CC BY-SA 4.0** — [Creative Commons Namensnennung – Weitergabe unter gleichen Bedingungen 4.0 International](https://creativecommons.org/licenses/by-sa/4.0/deed.de). Inhalte dürfen unter Angabe der Autoren und unter gleichen Bedingungen geteilt und weiterverwendet werden. |
 
 **Empfohlene Zitierweise:**
 
-> Albert, T., Grebe, R., & Jatzke, P. (2026). *VR im Mittelstand: Investieren oder abwarten? Eine praxisorientierte Entscheidungshilfe für mittelständische Unternehmen.* Flensburger Hefte zu Unternehmertum und Mittelstand (ISSN 2196-3347). Dr. Werner Jackstädt-Zentrum für Unternehmertum und Mittelstand, Hochschule Flensburg. Verfügbar unter: https://www.tillalbert.de/vr-handbuch/
+> Albert, T., Grebe, R., & Jatzke, P. (2026). *VR im Mittelstand: Investieren oder abwarten? Eine praxisorientierte Entscheidungshilfe für mittelständische Unternehmen.* Flensburger Hefte zu Unternehmertum und Mittelstand, Heft Nr. 24 (ISSN 2196-3347). Dr. Werner Jackstädt-Zentrum für Unternehmertum und Mittelstand, Hochschule Flensburg. Verfügbar unter: https://www.tillalbert.de/vr-handbuch/
