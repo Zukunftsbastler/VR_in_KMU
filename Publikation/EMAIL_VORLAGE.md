@@ -34,10 +34,8 @@ Im Anhang finden Sie zusätzlich [die zweiseitige **Executive Summary** mit den 
 - **Nüchterne Ampel-Bewertung:** Wo sich VR heute bereits rechnet (Schulung, Design-Reviews, 360°-Präsentationen) — und wo klassische 2D-Tools überlegen bleiben.
 - **Realistische Kalkulationen:** Kosten-Nutzen- und ROI-Modelle nicht nur für große Industriebetriebe, sondern ausdrücklich auch für kleine KMU unter 20 Mitarbeitenden.
 - **Datenschutz & Plattformwahl:** Eine klare DSGVO-Einordnung zu Consumer-Headsets (wie Meta Quest) inklusive visuellem Hardware-Entscheidungsbaum, Berufsgeheimnisschutz und Betriebsrat-Hinweisen.
-- **Eigene Empirie & ehrliche Negativbefunde:** Ergebnisse unserer VR-Verhandlungsworkshops an der Hochschule Flensburg sowie Praxistests zu Smartphone-LiDAR, 3D Gaussian Splatting und 360°-Inspektionen.
+- **Eigene Empirie & ehrliche Negativbefunde:** Ergebnisse unserer beiden VR-Verhandlungsworkshops an der Hochschule Flensburg (2025 mit menschlichem Prinzipal, n = 15; 2026 mit KI-Sprachavatar via OpenAI Realtime API, n = 11) sowie Praxistests zu Smartphone-LiDAR, 3D Gaussian Splatting und 360°-Inspektionen.
 - **Norddeutsche Praxisfälle & regionale Anlaufstellen:** Konkrete Beispiele aus Schleswig-Holstein und Norddeutschland sowie kostenfreie Demonstrator- und Förderangebote.
-
-*Hinweis:* Die Auswertung unseres abschließenden Folge-Workshops zum Einsatz eines lokal betriebenen KI-Sprach-Avatars in VR wird im Verlauf der kommenden Woche ergänzt; die Online-Ausgabe auf [www.TillAlbert.de](https://www.tillalbert.de/vr-handbuch/) wird dabei automatisch aktualisiert.
 
 Ich freue mich über Ihr Feedback, Fragen oder einen kurzen Austausch, falls das Thema für Ihren Betrieb oder Ihr Netzwerk interessant ist.
 

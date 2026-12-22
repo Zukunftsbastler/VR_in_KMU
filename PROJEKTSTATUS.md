@@ -1,5 +1,5 @@
 # PROJEKTSTATUS — VR im Mittelstand
-> Stand: 2026-12-21 · Publikationsreife Vorab-Ausgabe (Version 1.0-pre, vor Integration Auswertung Workshop II)
+> Stand: 2026-12-22 · Vollständige, publikationsreife 1. Auflage (Flensburger Hefte Nr. 24 — inkl. beider Workshops 2025 & 2026)
 
 ---
 
@@ -36,7 +36,7 @@
   - Kap. 01 entdoppelt und an reale Kapitelstruktur angepasst
   - Kap. 03 um realistische **Klein-KMU-Kalkulation (< 20 MA)** und **VR-as-a-Service / Verbundmodelle** erweitert
   - Kap. 04 um kuratiertes **Norddeutschland- & SH-Kompendium** erweitert (MDZ SH, Drägerwerk, Fette Compacting, HellermannTyton, Team Malizia, Jungheinrich, ELEMENTS, API-KMU, RheinEnergie)
-  - Kap. 06 um **H1 LiDAR + 3D Gaussian Splatting**, **K2 Muse S EEG-Methodenreflexion**, anonymisierte Vorläufer-Fallstudien (**360°-Bootsinspektion**, **VR-Messestand + Gestenperzeptionstest N=12 / 0 % Fehler**) sowie den vollständigen technischen/methodischen Rahmen für **Workshop II (lokaler KI-Voice-Avatar auf Apple MLX)** inkl. Ergebnis-Slot erweitert
+  - Kap. 06 um **H1 LiDAR + 3D Gaussian Splatting + TRELLIS.2**, **K2 Muse S EEG-Methodenreflexion**, anonymisierte Vorläufer-Fallstudien (**360°-Bootsinspektion**, **VR-Messestand + Gestenperzeptionstest N=12 / 0 % Fehler**) sowie die **vollständige Auswertung von Workshop II (2026, n = 11, KI-Prinzipal via OpenAI Realtime API, 131 kodierte Aussagen)** im direkten Jahrgangsvergleich mit Workshop I (2025, n = 15) + zweigleisiger KI-Referenzarchitektur (OpenAI Realtime vs. lokales Apple MLX) erweitert
   - Kap. 07 um Einmalnutzer/Kunden-Onboarding, körperliche Zugänglichkeit und Mehrsprachigkeit (DK-DE) ergänzt
   - Kap. 08 um **Meta-Quest-DSGVO-Analyse**, **DSGVO-Hardware-Entscheidungsbaum**, **Berufsgeheimnisschutz (§ 203 StGB / § 43a BRAO / § 30 AO)**, **ULD Schleswig-Holstein** und **Hygiene-/Sharing-Konzept** ergänzt; abgekündigte Tools (Amazon Sumerian, Mozilla Hubs Hosted, WMR, Google Cardboard) bereinigt
   - Kap. 10 um **Betriebsrat / Mitbestimmung (§ 87 Abs. 1 Nr. 6 BetrVG)** und 5-Phasen-Roadmap ergänzt
@@ -46,7 +46,7 @@
 
 ---
 
-## Einziger verbleibender offener Schritt (im Verlauf der Woche)
+## Status & optionale Nacharbeiten
 
-- [ ] **Workshop II (KI-Avatar) Auswertung einfügen:** Ergebnisse in den vorbereiteten Ergebnis-Slot in `Buch/06_empirische_untersuchung.md` einsetzen, Hinweisbox in `Buch/index.md` auf finale 1. Auflage umstellen, `python3 scripts/build_publication.py` ausführen → `Buch/_book/` auf `www.tillalbert.de/vr-handbuch/` aktualisieren.
+- ✅ **Workshop II (2026, KI-Prinzipal) vollständig integriert:** Alle Rohdaten aus `Auswertung/2026/` (`n = 11` nach Ausschluss von `E2`, 131 Aussagen, Verhaltensbeobachtung, Vergleichsgrafiken 2025 vs. 2026) sind in Kap. 6, Executive Summary, Vorwort, Abstract/JEL, PDF, HTML-Buch und das Heft-24-Word-Paket eingearbeitet.
 - [ ] *(Optional, sobald Freigaben vorliegen)*: Anonymisierte Partnernamen in Kap. 06 (Fallstudie A & B) auf Klarnamen umstellen.

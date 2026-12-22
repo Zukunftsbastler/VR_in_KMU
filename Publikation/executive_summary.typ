@@ -90,11 +90,11 @@
   columns: (1fr, 1fr),
   gutter: 10pt,
   block(fill: light-bg, radius: 4pt, inset: 9pt, stroke: 0.5pt + border)[
-    #text(weight: "bold", fill: navy)[VR-Verhandlungsworkshop (Workshop I, n = 15)] \
-    #set text(size: 8.4pt)
-    • Sehr hoher Erlebniswert (*UEQ-S ∅ 6,18/7*; Neuheitswert 6,67), aber klarer Bedien-Engpass bei der Übersichtlichkeit (∅ 4,93, SD 1,79). \
-    • #strong[28 % der 102 Interviewaussagen] betreffen tiefe Immersion; spontane Gestik und Blickzuwendung auch bei getrennten Räumen. \
-    • #strong[Motion Sickness bei 36 %] (5 von 14 auswertbaren Post-Messungen; 9 bzw. 64 % beschwerdefrei), inkl. Extremfall (FMS = 20), der erst nach Ende gemeldet wurde → proaktive Check-ins & 2D-Fallback sind Pflicht!
+    #text(weight: "bold", fill: navy)[VR-Workshops I & II (2025: n = 15 · 2026 KI-Prinzipal: n = 11)] \
+    #set text(size: 8.3pt)
+    • #strong[Usability-Paradoxon:] Erlebniswert in beiden Jahren top (*UEQ-S hedonisch 6,18 → 6,27/7*), aber pragmatische Qualität 2026 trotz höherer Technikaffinität (*ATI-S 5,03 vs. 3,62*) um #strong[−0,51 niedriger] (filigrane UI, fehlende Notizfunktion, KI-Sprecherverwechslung). \
+    • #strong[KI-Strategien & KMU-No-Gos:] Gegenüber dem KI-Prinzipal (OpenAI Realtime) passten Teams Taktiken an (Rederecht verknappen); Befragte nannten 2026 spontan *Datensicherheit*, *Hygiene* & *Personalgespräche* als No-Gos. \
+    • #strong[Motion Sickness:] 2025 bei 36 % (Extremfall FMS = 20); 2026 Anstieg bei 5/11 (2 Personen ≥ 10) → Check-ins & 2D-Fallback sind Pflicht!
   ],
   block(fill: light-bg, radius: 4pt, inset: 9pt, stroke: 0.5pt + border)[
     #text(weight: "bold", fill: navy)[Ehrliche Negativbefunde & Alternativen] \
@@ -174,9 +174,9 @@ VR-Headsets verarbeiten hochsensible biometrische Signale (Bewegung, Stimme, ggf
     gutter: 10pt,
     [
       #set text(size: 8.6pt)
-      *Das vollständige Handbuch (10 Kapitel, Workshop-Dokumentation, Spieltheorie & 4 Praxis-Anhänge)* enthält das komplette 7-Domänen-Framework, realistische ROI-Tabellen (Kleinbetrieb & Industrie), über 15 belegte Praxisfälle aus Norddeutschland, das gewichtete Eignungs-Scoring, Branchen-Checklisten sowie alle regionalen SH-Anlaufstellen (MDZ SH, WTSH, IB.SH, ULD SH, Interreg).
+      *Das vollständige Handbuch (Flensburger Hefte Nr. 24 · 10 Kapitel, Workshop-Dokumentation, Spieltheorie & 4 Praxis-Anhänge)* enthält das komplette 7-Domänen-Framework, realistische ROI-Tabellen (Kleinbetrieb & Industrie), über 15 belegte Praxisfälle aus Norddeutschland, den Jahrgangsvergleich Workshop I vs. II (n = 26), das gewichtete Eignungs-Scoring, Branchen-Checklisten sowie alle regionalen SH-Anlaufstellen (MDZ SH, WTSH, IB.SH, ULD SH, Interreg).
       #v(4pt)
-      *Aktueller Stand:* Die Auswertung des abschließenden Folge-Workshops zum Einsatz eines *lokalen KI-Voice-Avatars* (Apple Silicon / MLX, ohne Cloud-API) wird zeitnah in Kap. 6 ergänzt.
+      *Vollständige 1. Auflage (Dezember 2026):* Inklusive kompletter Auswertung von Workshop II (KI-Prinzipal via OpenAI Realtime API) sowie DSGVO-konformer On-Premise-Zielarchitektur (Apple Silicon / MLX) für KMU.
     ],
     align(center + horizon)[
       #block(fill: navy, radius: 5pt, inset: 8pt, width: 100%)[

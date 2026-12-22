@@ -2,7 +2,7 @@
 title: "Empirische Untersuchung"
 ---
 
-Dieses Kapitel dokumentiert die eigenen empirischen Untersuchungen und Praxistests, die im Rahmen des Projekts an der Hochschule Flensburg durchgeführt bzw. aus eng verwandten Vorläuferprojekten übertragen wurden. Neben dem zentralen VR-Verhandlungsworkshop (Workshop I) werden bewusst auch **Negativbefunde** (Smartphone-LiDAR, Consumer-EEG) und **praxisnahe Alternativen** (360°-Fotografie, 3D Gaussian Splatting, virtueller Messestand) dokumentiert, um KMU vor kostspieligen Fehlentscheidungen zu bewahren. Abschließend wird die technische und methodische Architektur des Folge-Workshops mit **lokalem KI-Voice-Avatar (Workshop II)** vorgestellt.
+Dieses Kapitel dokumentiert die eigenen empirischen Untersuchungen und Praxistests, die im Rahmen des Projekts an der Hochschule Flensburg durchgeführt bzw. aus eng verwandten Vorläuferprojekten übertragen wurden. Im Zentrum stehen zwei aufeinander aufbauende VR-Verhandlungsstudien — **Workshop I (2025, menschlicher Prinzipal, n = 15)** und **Workshop II (2026, KI-gesteuerter Prinzipal via OpenAI Realtime, n = 11)** — ergänzt um ehrliche **Negativbefunde** (Smartphone-LiDAR, Consumer-EEG) und **praxisnahe Alternativen** (360°-Fotografie, 3D Gaussian Splatting, virtueller Messestand). Allen Tests liegt ein gemeinsames Praxisprinzip zugrunde: Wir haben gezielt **bezahlbare, im Mittelstand verbreitete oder in Belegschaften bereits bekannte Consumer- und Prosumer-Hardware** (iPhone 15 Pro, Meta Quest 2/3/Pro, Pico, Insta360, Muse S sowie einen lokalen Mac Studio) eingesetzt, um auszuloten, **wie weit sich VR- und KI-Prozesse lokal im eigenen Betrieb ausführen lassen** — und so sensible Unternehmensdaten wirksamer schützen als bei leistungsfähigeren, aber datenschutzsensiblen kommerziellen Cloud-Anbietern.
 
 ::: {.callout-important title="Zeitstempel beachten: Warum der Zeitpunkt jedes Experiments entscheidend ist"}
 Im Feld von VR und KI verändern sich die technischen Möglichkeiten derzeit im Halbjahresrhythmus. Deshalb sind alle hier dokumentierten Befunde strikt mit ihrem **Erhebungszeitpunkt** verortet (@fig-projekt-zeitstrahl). Insbesondere Fortschritte bei **3D-Raumverständnis neuer Frontier-KI-Modelle** (wie jüngste multimodale Generationen à la *GPT-6.3 Astra*) sowie bei **generativen 3D-Modellen** (wie dem großen Upgrade *Microsoft TRELLIS.2*) relativieren ältere Hürden der 3D-Inhaltserstellung aus 2024/2025 erheblich — während menschliche und rechtliche Befunde (Motion Sickness, Benutzerführung, Datenschutz) zeitlos relevant bleiben.
@@ -16,7 +16,7 @@ Im Feld von VR und KI verändern sich die technischen Möglichkeiten derzeit im 
 
 ### Studiendesign, Stichprobe und Durchführung
 
-Im Zeitraum vom **13. November bis 2. Dezember 2025** wurden fünf experimentelle Workshop-Durchgänge mit insgesamt **n = 15 Teilnehmenden** (5 Gruppen à 3 Personen) durchgeführt. Die Teilnehmenden übernahmen in einer selbst entwickelten Unity-VR-Multiplayer-Umgebung (Hardware: zwei Meta Quest Pro und eine Meta Quest 3) die Rollen eines Prinzipals (CEO) sowie zweier konkurrierender Agenten (Abteilungsleitungen) eines mittelständischen Technologieunternehmens.
+Im Zeitraum vom **13. November bis 2. Dezember 2025** wurden fünf experimentelle Workshop-Durchgänge mit insgesamt **n = 15 Teilnehmenden** (5 Gruppen à 3 Personen) durchgeführt. Die Teilnehmenden übernahmen in einer selbst entwickelten Unity-VR-Multiplayer-Umgebung (Hardware: zwei Meta Quest Pro und eine Meta Quest 3; ergänzende Geräte- und Kompatibilitätstests liefen im Projekt auch auf verbreiteten Einstiegs-Headsets wie Meta Quest 2 und Pico) die Rollen eines Prinzipals (CEO) sowie zweier konkurrierender Agenten (Abteilungsleitungen) eines mittelständischen Technologieunternehmens. Bewusst wurde auf erschwingliche, in Belegschaften zunehmend bekannte Consumer-/Prosumer-Headsets und eine eigenständig kontrollierbare Unity-Anwendung mit lokalem Master-Client gesetzt — statt auf proprietäre Meeting-Clouds —, um die Grenze eines bezahlbaren, datensparsamen KMU-Setups realistisch auszuloten.
 
 - **Stichprobe:** BWL-Erstsemesterstudierende des Studiengangs *Digitale Wirtschaft* (freiwillige Teilnahme ohne monetäre Kompensation oder Prüfungsrelevanz). Bis auf eine Person verfügten alle Teilnehmenden über keinerlei VR-Vorerfahrung — dies gewährleistete eine homogene Ausgangslage. Die Gruppen wurden anhand ihrer Vorab-Werte zur Technikaffinität (ATI-S) bewusst heterogen zusammengestellt.
 - **Räumliche Trennung:** Während der VR-Verhandlung saß jede Person allein in einem separaten physischen Raum, um reale geografische Distanz und akustische Trennung authentisch abzubilden.
@@ -134,7 +134,7 @@ Workshop I belegt konvergent über Fragebögen, Verhaltensbeobachtung und Interv
 
 ### Zielsetzung und Versuchsaufbau (Zeitpunkt: 2024/2025)
 
-Im Rahmen des Projekts wurde geprüft, ob sich handelsübliche Consumer-Smartphones mit integriertem LiDAR-Sensor für einen niedrigschwelligen KMU-Workflow (*Scan → 3D-Mesh → VR*) eignen. Getestet wurden zwei Szenarien: (1) **virtuelle Produktvorstellung** kleiner Alltagsgegenstände (Tasse, Trinkglas, Kugelschreiber, Gitter-Stiftehalter, Telefonhörer) und (2) **virtuelle Gebäudetour** (Büroräume von 5–20 m²). Als Hardware dienten zwei **iPhone 15 Pro** mit der App *3D Scanner App* — bewusst gewählt, weil iPhones im Mittelstand weit verbreitet sind.
+Im Rahmen des Projekts wurde geprüft, ob sich handelsübliche Consumer-Smartphones mit integriertem LiDAR-Sensor für einen niedrigschwelligen KMU-Workflow (*Scan → 3D-Mesh → VR*) eignen. Getestet wurden zwei Szenarien: (1) **virtuelle Produktvorstellung** kleiner Alltagsgegenstände (Tasse, Trinkglas, Kugelschreiber, Gitter-Stiftehalter, Telefonhörer) und (2) **virtuelle Gebäudetour** (Büroräume von 5–20 m²). Als Hardware dienten zwei **iPhone 15 Pro** mit der App *3D Scanner App* — bewusst gewählt, weil iPhones im Mittelstand weit verbreitet und vertraut sind und sich damit prüfen ließ, ob sich 3D-Raum- und Produktscans **vollständig lokal auf dem eigenen Gerät** erstellen lassen, ohne sensible Betriebs- oder Kundenbilder an externe Cloud-Scan-Dienste zu übertragen.
 
 ### Beobachtungen: Warum reines Smartphone-LiDAR scheiterte
 
@@ -164,7 +164,7 @@ Der Negativbefund aus 2024/2025 gilt spezifisch für klassische Polygon-Meshes a
 
 ## Methodenreflexion: Consumer-EEG zur Stressmessung (Muse S — Negativbefund)
 
-Im Zuge der Versuchsplanung wurde geprüft, ob sich Stress und kognitive Belastung während VR-Verhandlungen objektiv über ein günstiges Consumer-EEG-Stirnband (**Muse S**, InteraXon) messen lassen. Nach systematischer Prüfung wurde dieser Ansatz **begründet verworfen**:
+Im Zuge der Versuchsplanung wurde geprüft, ob sich Stress und kognitive Belastung während VR-Verhandlungen objektiv über ein erschwingliches, lokal per Bluetooth auslesbares Consumer-EEG-Stirnband (**Muse S**, InteraXon) messen lassen — bewusst als niedrigschwellige, für KMU bezahlbare Alternative zu teurer Labor-Sensorik oder cloudgebundener Biometrie. Nach systematischer Prüfung wurde dieser Ansatz **begründet verworfen**:
 
 1. **Konzeptionelle Fehlanpassung:** Das Muse S ist auf Ruhe- und Meditationszustände kalibriert, nicht auf aktive, kognitiv komplexe Interaktionsaufgaben.
 2. **Kanalzahl und Bewegungsartefakte:** Mit nur 4 Elektroden (Fp1, Fp2, TP9, TP10) statt der in der Stressforschung üblichen 32–64 Kanäle überlagern Kopfbewegungen und Muskelaktivität (EMG) im VR-Meeting das schwache EEG-Signal massiv.
@@ -180,14 +180,14 @@ Ergänzend zu den Kernexperimenten dieses Projekts fließen zwei übertragbare P
 
 ### Fallstudie A: 360°-Fotografie als niedrigschwellige Objekt- und Bootsinspektion
 
-Als pragmatischer Gegenentwurf zum fehleranfälligen LiDAR-Scanning (H1) wurde gemeinsam mit einem **regionalen Sportbootgutachter aus Schleswig-Holstein** erprobt, wie sich ein Motorboot mittels sphärischer 360°-Fotografie (*Insta360*-Kamera) für VR-gestützte Ferninspektionen aufbereiten lässt.
+Als pragmatischer Gegenentwurf zum fehleranfälligen LiDAR-Scanning (H1) wurde gemeinsam mit einem **regionalen Sportbootgutachter aus Schleswig-Holstein** erprobt, wie sich ein Motorboot mittels einer erschwinglichen Consumer-360°-Kamera (*Insta360*) für VR-gestützte Ferninspektionen aufbereiten lässt — mit **vollständig lokaler Weiterverarbeitung in Unity** auf gängigen Standalone-Headsets (z. B. Quest oder Pico), sodass sensible Schadens- und Kundenaufnahmen das eigene Unternehmen nicht verlassen müssen.
 
 - **Umsetzung in Unity:** Equirektangulare 360°-Aufnahmen verschiedener Positionen (u. a. Cockpit, Vorschiff, Maschinenraum) wurden als **Skybox** eingebunden. Über **Points of Interest (POI)** lassen sich Befunde, technische Details und Zustandsbewertungen direkt im Sichtfeld verankern; eine **Controller-Navigation nach dem Street-View-Prinzip** erlaubt das schrittweise Begehen der Aufnahmepositionen.
 - **Erkenntnis für KMU:** Wo es um die visuelle Dokumentation eines realen Ist-Zustands geht (Schadensgutachten, Immobilien, Anlagenbegehungen, Onboarding), bietet 360°-Fotografie mit minimaler Hardware und ohne 3D-Modellierungs-Know-how einen sofort produktiv nutzbaren Einstieg. Die Grenze liegt dort, wo freie 3D-Bewegung um Objekte herum oder millimetergenaue Geometrieprüfung erforderlich ist.
 
 ### Fallstudie B: Virtuelles Messeszenario und Gestenperzeptionstest
 
-In einem weiteren Transferprojekt mit **regionalen Industrie-, Marketing- und Medienpartnern aus dem Raum Flensburg** wurde eine Unity-basierte virtuelle Messehalle aufgebaut, in der Unternehmen Produkte anhand vorhandener 3D-Modelle an virtuellen Messeständen präsentierten.
+In einem weiteren Transferprojekt mit **regionalen Industrie-, Marketing- und Medienpartnern aus dem Raum Flensburg** wurde eine Unity-basierte virtuelle Messehalle aufgebaut, in der Unternehmen Produkte anhand vorhandener 3D-Modelle an virtuellen Messeständen präsentierten — umgesetzt auf erschwinglicher, weit verbreiteter Consumer-VR-Hardware (Quest/Pico) und mit **lokal kontrollierbarer Szenenhaltung** statt Bindung an eine kommerzielle Messe-Cloud.
 
 Ein strukturiertes Begleitexperiment innerhalb der Messehalle untersuchte eine für VR-Messen und Meetings zentrale Praxisfrage: **Können Teilnehmende Gesten korrekt erkennen, wenn Consumer-VR-Avatare nur Kopf und zwei Hände darstellen (ohne Arme und Torso)?**
 
@@ -197,35 +197,123 @@ Ein strukturiertes Begleitexperiment innerhalb der Messehalle untersuchte eine f
 
 ---
 
-## Abschlussstudie (Workshop II, Ende 2026): Lokaler KI-Voice-Avatar als Verhandlungspartner
+## Abschlussstudie (Workshop II, 2026): KI-gesteuerter Prinzipal als Verhandlungspartner
 
-Aufbauend auf den Befunden aus Workshop I (November–Dezember 2025) wird die Unity-Verhandlungsplattform im abschließenden Experiment (**Durchführung Ende 2026**) um eine zentrale Innovation erweitert: **Die Rolle des Prinzipals (CEO) wird durch einen lokal betriebenen, multimodalen KI-Sprachagenten übernommen.** Damit adressiert das Projekt gezielt zwei KMU-relevante Zukunftsfragen: (1) Wie verändern KI-Avatare soziale Präsenz, Vertrauen und Verhandlungsstrategien im Vergleich zu menschlichen Gesprächspartnern? (2) Lässt sich ein reaktionsschneller Sprach-Avatar **vollständig lokal und DSGVO-konform** (ohne US-Cloud-APIs) betreiben?
+### Studiendesign, Stichprobe und Forschungsfragen
 
-*Zeitliche Einordnung:* Das hier dokumentierte Setup nutzt bewusste lokale Open-Weights-Modelle (Apple MLX) zur Sicherung voller Datenhoheit. Gleichzeitig versprechen neueste Frontier-KI-Modelle Ende 2026 (wie etwa *GPT-6.3 Astra* mit deutlich verbessertem 3D-Raum- und Kontextverständnis), dass KI-Avatare künftig nicht nur Sprache und strukturierte JSON-Werte verarbeiten, sondern virtuelle 3D-Räume, Gesten und Blickrichtungen der Teilnehmenden unmittelbar mitverstehen können. Workshop II liefert damit die empirische Basis genau an diesem technologischen Übergang.
+Die **Workshop-Serie 2026** knüpft direkt an das Principal-Agent-Verhandlungsszenario aus 2025 an, nimmt jedoch eine gezielte technologische Veränderung vor: **Die Rolle des Prinzipals (CEO) wurde nicht mehr von einer menschlichen Person übernommen, sondern von einem Sprachmodell mit Echtzeit-Sprachschnittstelle (OpenAI Realtime API).** Die KI war als Avatar am Kopf des virtuellen Verhandlungstisches repräsentiert und verhandelte live per Sprache mit den Teilnehmenden. Entsprechend saßen pro Durchgang zwei statt drei Menschen im Raum, die beide die Rolle der konkurrierenden Agenten übernahmen.
 
-### Technische Architektur: Episodischer Multi-User-VR-Voice-Agent
-
-Um Datenschutz, geringe Latenz und stabile Mehrrunden-Verhandlungen mit zwei gleichzeitig anwesenden menschlichen Agenten zu gewährleisten, wurde ein vollständig lokaler Inferenz-Stack auf Apple Silicon (**Mac Studio M3 Ultra, 512 GB Unified Memory**) konzipiert:
-
-![Systemarchitektur des lokalen KI-Voice-Agents für Workshop II: Unity-Client, FastAPI/Silero-VAD-Middleware, Mistral-Voxtral-24B und episodische Zustandssicherung via Llama-3-70B](assets/charts/ki_avatar_architecture.svg){#fig-ki-architektur fig-alt="Architekturdiagramm des lokalen Multi-User-VR-Voice-Agents mit Unity, FastAPI, Silero VAD, Voxtral-24B und Llama-3-70B"}
-
-Die Architektur löst vier technische Kernherausforderungen produktiver KI-VR-Meetings:
-
-1. **Multimodale Echtzeitverarbeitung (Audio + JSON):** Ein lokal laufendes End-to-End-Voice-Modell (`Mistral-Voxtral-24B-Instruct`, MLX-quantisiert) verarbeitet gesprochene Sprache der Teilnehmenden und strukturierte Spiel-/Maschinenzustände (JSON aus Unity) im selben Kontextfenster.
-2. **Multi-Speaker-Trennung über Hardware-Kanäle:** Die Mikrofone von Agent A und Agent B werden getrennt gestreamt; `Silero VAD` (< 2 ms Latenz) in einer `FastAPI`-Middleware erkennt aktive Sprecher, unterdrückt Übersprechen und markiert Sprecherwechsel sauber.
-3. **Aktive Unterbrechung (Preemption):** Meldet Unity ein kritisches Zustandsereignis (z. B. Gebotsabgabe oder Rundenende), bricht die Middleware laufende Audio-Generierung sofort ab (`StopGeneration`), damit der KI-Avatar verzögerungsfrei reagiert.
-4. **Überlappendes episodisches Gedächtnis (Rolling 5-Minute Reset):** Um Latenzspitzen und Kontext-Aufblähung über 4–5 Verhandlungsrunden zu vermeiden, fasst ein parallel im Arbeitsspeicher gehaltenes Textmodell (`Meta-Llama-3-70B-Instruct`) ab Minute 4 den bisherigen Verlauf im Hintergrund zusammen und initialisiert den KV-Cache der Folgerunde nahtlos mit dem kompakten `STATE_INJECT`.
-
-### Erweitertes Evaluationsdesign (Workshop II)
-
-Gegenüber Workshop I werden zwei zentrale methodische Erweiterungen umgesetzt:
-
-- **Direkter Vergleich Mensch-Prinzipal vs. KI-Prinzipal:** Überprüfung ausgewählter Hypothesen (H1–H18, insbesondere Vertrauen, Cheap Talk, soziale Präsenz und wahrgenommene Fairness) in Mensch–Mensch–KI-Konstellationen.
-- **Vollständige UTAUT-Integration:** Da Zeitbudget und Ablauf nach Workshop I stabil erprobt sind, wird der Erhebungsrahmen um zentrale UTAUT-Konstrukte (Performance Expectancy, Effort Expectancy, Nutzungsintention) ergänzt.
-
-::: {.callout-note title="Ergebnis-Slot Workshop II (in Auswertung)"}
-**Status:** Die Durchführung und Datenaufbereitung des abschließenden KI-Avatar-Workshops befinden sich aktuell im Abschluss. Die quantitativen und qualitativen Auswertungen (Vergleich UEQ-S, FMS, UTAUT-Skalen, Verhaltensbeobachtung und Interview-Kategorien zwischen Workshop I und Workshop II) werden unmittelbar nach Finalisierung an dieser Stelle ergänzt und in der Online-Ausgabe unter [www.tillalbert.de/vr-handbuch/](https://www.tillalbert.de/vr-handbuch/) sowie in Version 1.0 des PDFs veröffentlicht.
+::: {.callout-note title="Warum wir VR und KI kombiniert haben (Erweiterung gegenüber dem Projektantrag)"}
+Die Verknüpfung von Virtual Reality und generativer KI war im ursprünglichen Förderantrag (2023) noch nicht vorgesehen. Angesichts des rasanten Fortschritts von Echtzeit-Sprachmodellen und KI-Agenten ab 2024/25 erschien uns diese Erweiterung jedoch unverzichtbar: Gerade im Mittelstand scheitern interaktive VR-Trainings-, Beratungs- oder Verhandlungsszenarien im Alltag oft daran, dass für jede Übungs- oder Kundensitzung zusätzliches Fachpersonal als menschliches Gegenüber gebunden wird. Ein KI-gesteuerter Avatar macht räumliche VR-Szenarien erstmals flexibel, jederzeit verfügbar und wirtschaftlich skalierbar — weshalb eine empirische Prüfung seiner Wirkung auf Verhandlungsverhalten, Präsenz und Akzeptanz zwingend in dieses Handbuch gehört.
 :::
+
+Zusätzlich zur Leitfrage nach dem KMU-Nutzen von VR-Meetings standen zwei KI-spezifische Teilfragen im Fokus:
+
+1. **Verändert ein KI-Avatar das Verhandlungsverhalten der menschlichen Teilnehmenden?**
+2. **Wird der KI-Avatar als (gleichwertiger) Verhandlungspartner wahrgenommen?**
+
+- **Stichprobe (n = 11):** Es fanden **sechs Workshops** mit Studierenden der Studiengänge *Wirtschaftsinformatik* und *Medieninformatik* statt (2025: BWL-Erstsemester). Da für Workshop 5 nur eine teilnehmende Person erschien, übernahm ein Mitglied der Versuchsleitung die zweite Agentenrolle; dessen Fragebogen- und Interviewdaten (Datensatz `E2`) wurden methodisch sauber ausgeschlossen, sodass **n = 11 auswertbare Teilnehmende** verblieben.
+- **Erhebung & Vergleichbarkeit:** Zur Sicherung der Vergleichbarkeit wurden sämtliche Erhebungsinstrumente (ATI-Kurzskala, FMS Pre/Post, UEQ-S, Verhaltensbeobachtung sowie derselbe vierteilige Interviewleitfaden) und das Kategoriensystem nach @mayring2022 **unverändert aus 2025 übernommen** und deduktiv angewendet. Die Interviews wurden 2026 als Paarinterviews geführt und erstmals personenbezogen protokolliert.
+
+---
+
+### Quantitative Ergebnisse im Jahrgangsvergleich (2026 vs. 2025)
+
+Aufgrund der explorativen Stichprobengröße werden alle Kennwerte bewusst deskriptiv (ohne Inferenzstatistik) berichtet. Die UEQ-S-Skala wird sowohl auf der Rohskala (1–7, konsistent mit Workshop I) als auch auf der standardisierten Transformationsskala (−3 bis +3; Werte > +0,8 gelten nach @schrepp2017ueqs als positiv) ausgewiesen:
+
+| Kennwert | Workshop II · 2026 (KI-Prinzipal, n = 11) | Workshop I · 2025 (Mensch-Prinzipal, n = 15) | Veränderung / Einordnung |
+|---|---:|---:|---|
+| **Technikaffinität (ATI-S, Personenmittelwert, 1–6)** | **5,03** (SD 0,75) | 3,62 (SD 1,36) | **+1,41** (deutlich technikaffiner & homogener) |
+| **UEQ-S Pragmatische Qualität** *(Roh 1–7 / transf. −3 bis +3)* | **5,02** / **+1,02** (SD 0,84) | 5,53 / +1,53 (SD 0,94) | **−0,51** — *Usability-Paradoxon* trotz hoher ATI-S |
+| — davon größter Abfall: *behindernd ↔ unterstützend* | **4,64** (SD 1,12) | 5,67 (SD 0,90) | **−1,03** (filigrane UI, KI-Verwechslung, Tracking) |
+| **UEQ-S Hedonische Qualität** *(Roh 1–7 / transf. −3 bis +3)* | **6,27** / **+2,27** (SD 0,43) | 6,18 / +2,18 (SD 0,64) | **+0,09** (in beiden Jahren sehr hoch & homogen) |
+| **Motion Sickness (FMS Post, 0–20): M / Median** | **3,18 / 2,0** | 3,00 / 0,0 ¹ | 2026: 5/11 Anstieg Pre→Post; 5/11 bereits Pre > 0 |
+| **Personen mit starker Belastung (FMS ≥ 10 nach VR)** | **2 von 11** *(Werte: 10 & 12)* | 1 von 11 ¹ *(Wert: 20)* | Proaktive Check-ins & 2D-Fallback bleiben Pflicht |
+
+*¹ 2025 nur Teilnehmende mit vollständigen Pre-Post-Paaren (n = 11); über alle 14 gültigen Post-Werte 2025 lagen 5 von 14 (36 %) über FMS = 0.*
+
+![Jahrgangsvergleich Workshop I (2025, Mensch-Prinzipal, n = 15) vs. Workshop II (2026, KI-Prinzipal, n = 11): UEQ-S-Detailprofil und Kernkennwerte](assets/charts/workshop_vergleich_2025_2026.svg){#fig-workshop-vergleich fig-alt="Zweiteiliges Balkendiagramm zum Vergleich von UEQ-S, Technikaffinität ATI-S und Motion Sickness FMS zwischen Workshop I 2025 und Workshop II 2026"}
+
+**Schlüsselbefund — das „Usability-Paradoxon“:** Obwohl die Informatik-Studierenden 2026 deutlich technikaffiner waren als die BWL-Erstsemester 2025 (ATI-S 5,03 vs. 3,62), bewerteten sie die **pragmatische Qualität (Bedienbarkeit)** um einen halben Skalenpunkt schlechter (+1,02 vs. +1,53) — am deutlichsten beim Item *behindernd ↔ unterstützend* (4,64 vs. 5,67). Hohe Technikaffinität kompensiert folglich **keine** Unzulänglichkeiten in Benutzeroberfläche, Controller-Tracking oder KI-Gesprächssteuerung. Gleichzeitig erreichten erneut zwei von elf Personen hohe Motion-Sickness-Werte (FMS = 10 bzw. 12; 5 von 11 zeigten einen Anstieg von Pre zu Post, wenngleich 5 Personen bereits leichte Ausgangswerte > 0 mitbrachten).
+
+---
+
+### Verhaltensbeobachtung & beobachtete KI-Strategien (6 Workshops)
+
+Die standardisierte Verhaltensbeobachtung auf Gruppenebene dokumentiert lebhafte nonverbale Kommunikation und — erstmals 2026 — **explizit auf die KI zugeschnittene Verhandlungsstrategien**:
+
+| Beobachtete Kategorie | WS 1 | WS 2 | WS 3 | WS 4 | WS 5 ¹ | WS 6 | Summe |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Deiktische Gesten (Zeigen) | 11 | 6 | 5 | 7 | 2 | 0 | **31** |
+| Soziale Zuwendung (Kopf/Körper) | 9 | 3 | 7 | 5 | 2 | 1 | **27** |
+| Annäherung an Avatar / Tisch | 2 | 1 | 0 | 3 | 1 | 0 | **7** |
+| Emotionale Gesten | 5 | 2 | 3 | 4 | 5 | 1 | **20** |
+| Controller-Probleme | 0 | 0 | 0 ² | 3 | 2 | 0 | **5** |
+| Fragen an Versuchsleitung | 2 | 2 | 3 | 1 | 2 | 4 | **14** |
+| HMD-Probleme (VR-Brille) | 0 | 0 | 0 | 0 | 0 | 0 | **0** |
+
+*¹ WS 5 unter Beteiligung eines Mitglieds der Versuchsleitung (eingeschränkt interpretierbar). ² In WS 3 wurden zu Beginn die linken Controller vertauscht und anschließend ohne sie weitergespielt.*
+
+Die **Qualitative Triangulation der Beobachtungsprotokolle** fördert drei hochrelevante Muster für den Praxiseinsatz von KI-Avataren zutage:
+
+1. **Strategische Anpassung an die KI (Teilfrage 1):** In zwei Workshops richteten die Teilnehmenden ihre Verhandlungstaktik gezielt an Eigenheiten der KI aus — in Workshop 1 ließen sie die KI *„nicht wirklich zu Wort kommen, damit keine Entscheidung gefällt wird“*, und in Workshop 4 gingen sie dazu über, *„nicht zu versuchen, die KI zu überzeugen, sondern nur zu geben, was sie will“*. Vergleichbare Strategien traten 2025 gegenüber menschlichen Prinzipalen nicht auf.
+2. **Ernsthaftes Engagement trotz Spielcharakter (Teilfrage 2):** Obwohl die Befragten das Szenario im Nachhinein als „eher spielerisch“ einstuften, zeigten die Protokolle hitzige Wortgefechte (Spontanäußerung an die KI in WS 1: *„Dann kündige mich doch, wenn dir mein Vorschlag nicht gefällt“*), Flow in WS 4 und deutlichen Frust über die „Sturheit“ der KI in WS 5. Die KI wurde als ernstzunehmendes Gegenüber adressiert — aber eher als **System mit erkennbaren Regeln** behandelt denn als sozial gleichwertiger Partner.
+3. **Szenarioverständnis entscheidet über Flow oder Rückzug:** Workshop 1 wies die höchste Gesten- und Interaktionsdichte auf; in Workshop 6 dagegen gingen Verwirrung und die meisten Rückfragen an die Leitung (4) mit fast vollständigem Verstummen und fehlendem Flow einher. **Hardware-Probleme an den VR-Brillen selbst traten kein einziges Mal auf (0 HMD-Probleme).**
+
+---
+
+### Qualitative Inhaltsanalyse im Vergleich (131 vs. 102 Aussagen)
+
+Aus den Kurzinterviews der Serie 2026 wurden **131 sinntragende Aussagen** deduktiv in das sechsstufige Kategoriensystem aus 2025 kodiert (sieben reine Skalenangaben zur kognitiven Belastung blieben gemäß Kodierregeln unkodiert):
+
+| Kategorie | 2026 (n / %) | 2025 (n / %) | Zentrale Befunde & Verschiebungen 2026 |
+|---|---:|---:|---|
+| **Soziale Präsenz (B)** | **35** (26,7 %) | 20 (19,6 %) | Gemeinsamer Raum einstimmig bejaht (8/8); Körpersprache gespalten (5 ja / 5 nein, fehlende Mimik); **Vertrauen kritisch** (4 pro / 5 contra, teils „zu stark gamifiziert“) |
+| **Immersion (A)** | **34** (26,0 %) | 29 (28,4 %) | Spaß 11/11 bejaht; Stress deutlich niedriger (7/11 kein/geringer Stress); aber auch Überforderung durch Neuheit (*„Zu viel war zu neu“*) |
+| **Praxispotenzial (D)** | **29** (22,1 %) | 17 (16,7 %) | **Neu 2026 explizit als No-Gos genannt:** **Datensicherheit**, **Gerätehygiene** (kranke Kollegen) und **Arzt-/Personalgespräche**; Chancen in Remote-Assistenz, internationalen/taktischen Meetings & gamifiziertem Lernen |
+| **Technische Umsetzung (E)** | **21** (16,0 %) | 19 (18,6 %) | Erneut fehlende **Notizfunktion** & Wunsch nach realistischeren Avataren; neu: **Internet/Latenz** und **KI-Sprecherverwechslung** → Vorschlag einer **Rederechtvergabe** |
+| **Diskussionsszenario (F)** | **7** (5,3 %) | 9 (8,8 %) | Lerneffekt über die Runden; *„schwer, die KI zu überzeugen“*; Verwirrung in WS 6 bremste Interaktion |
+| **Vergleich Online-Meeting (C)** | **5** (3,8 %) | 8 (7,8 %) | *„In Zoom ist man weit weg, in VR sitzt man zusammen“* — aber **„persönlicher, jedoch weniger professionell“** wegen der Avatare |
+| **Summe** | **131** (100 %) | **102** (100 %) | **Kernkonsens bestätigt: Funktionale Ergänzung, kein universeller Ersatz** |
+
+![Qualitative Inhaltsanalyse im Jahresvergleich: Verteilung der 102 (2025) vs. 131 (2026) kodierten Aussagen nach Mayring-Kategorien und Kernaussagen 2026](assets/charts/qualitative_vergleich_2025_2026.svg){#fig-qual-vergleich fig-alt="Gruppiertes horizontales Balkendiagramm zum Vergleich der sechs qualitativen Interviewkategorien zwischen Workshop I 2025 und Workshop II 2026"}
+
+::: {.callout-tip title="Praxistreffer: Teilnehmende bestätigen zentrale KMU-No-Gos eigenständig"}
+Bemerkenswert für mittelständische Entscheider: Während Risiken wie sensible Personalgespräche, **Datensicherheit** und **Gerätehygiene bei gemeinsam genutzten Headsets** in Workshop I (2025) noch aus dem Fachkontext abgeleitet werden mussten, benannten die Befragten 2026 genau diese drei Punkte **spontan und eigenständig als No-Go-Kriterien**. Und die wiederkehrende Kritik beider Jahrgänge an **fehlender Notizfunktion** und **zu spielerischen Avataren** markiert exakt die Schwelle zwischen „Ausprobieren“ und produktivem Büroalltag.
+:::
+
+---
+
+### Technische Architektur & Datenschutz: Cloud-Realtime vs. On-Premise
+
+**Warum in Workshop II bewusst eine Cloud-Lösung genutzt wurde — und warum zeitnah lokale Alternativen folgen:** Obwohl unser Projekt leitmotivisch darauf ausgerichtet war, möglichst viele Verarbeitungsschritte auf erschwinglicher, lokaler Hardware (im KI-Bereich u. a. einem leistungsfähigen **Mac Studio** mit großem Unified Memory) abzubilden, kam für die reale Feldstudie von Workshop II (2026) mit fiktiven Szenariodaten bewusst die **OpenAI Realtime API** (Pfad A in @fig-ki-architektur) zum Einsatz. Der Grund ist rein technischer Natur: Eine natürlich klingende, unterbrechbare Echtzeit-Sprachverhandlung mit zwei menschlichen Gesprächspartnern gleichzeitig war zum Erhebungszeitpunkt mit lokalen Open-Source-Modellen noch deutlich schwieriger und störanfälliger umzusetzen als über kommerzielle Cloud-Echtzeit-APIs. Angesichts des extremen Entwicklungstempos bei offenen Sprach- und Multimodalen Modellen ist jedoch **zeitnah mit einer praxistauglichen, vollständig lokalen KMU-Lösung** auf bezahlbarer Büro-Hardware (wie einem Mac Studio) zu rechnen — genau für diesen Übergang wurde die lokale Referenzarchitektur (Pfad B) bereits mitkonzipiert.
+
+Zugleich deckte der Cloud-Realbetrieb in Workshop II genau zwei Schwachstellen auf, die für produktive KMU-Anwendungen kritisch sind:
+
+1. **Sprecherverwechslung & Latenz:** Bei zwei gleichzeitig anwesenden menschlichen Agenten verwechselte die Cloud-KI in Workshop 1 vereinzelt die Sprechenden und bevorzugte inhaltlich eine Person; zudem wurden Internet- und Latenzprobleme als Hürde benannt.
+2. **Datenschutz bei echten Geschäftsdaten:** Sobald ein KI-Avatar im Unternehmen über vertrauliche Kalkulationen, Personal- oder Kundendaten spricht (Schutzstufe 2 oder 3, vgl. Kap. 8), scheidet eine ungeschützte US-Cloud-API regelmäßig aus.
+
+Aus den Erkenntnissen des Projekts ergibt sich daher für den Mittelstand eine **zweigleisige Referenzarchitektur** (@fig-ki-architektur):
+
+![Systemarchitektur für KI-Voice-Avatare im VR-Meeting: Realisierte Feldstudie 2026 (Pfad A: OpenAI Realtime API) vs. DSGVO-konforme KMU-Zielarchitektur (Pfad B: 100 % lokal auf Apple Silicon / MLX)](assets/charts/ki_avatar_architecture.svg){#fig-ki-architektur fig-alt="Zweigleisiges Architekturdiagramm eines VR-KI-Voice-Avatars: Unity VR-Client und Audio-Middleware angebunden an Pfad A OpenAI Realtime API (Workshop II) sowie Pfad B lokale Apple-MLX-Pipeline"}
+
+- **Pfad A — Cloud-Echtzeit-API (wie in Workshop II 2026 realisiert):** Geeignet für **interne Trainings-, Rollen- und Übungsszenarien mit fiktiven Fällen** (z. B. Vertriebs-, Einwandbehandlungs- oder Verhandlungstraining in geschütztem Rahmen ohne echte Kunden- oder Personaldaten). Pflichtbaustein aus unserer Empirie: eine **hardwareseitige Sprechertrennung / Rederecht-Steuerung**, damit die KI keine Teilnehmenden verwechselt.
+- **Pfad B — Lokale On-Premise-Zielarchitektur (Apple Silicon / MLX, im Projekt konzipiert):** Für produktive KMU-Szenarien mit schützenswerten Daten lässt sich derselbe Unity-Client über eine `FastAPI`-Middleware mit `Silero VAD` (< 2 ms Latenz, explizite Mikrofonkanal-Trennung), *Active Preemption* (`StopGeneration` bei kritischen Spiel- oder Prozess-Events) und einem lokalen Open-Weights-Stack (z. B. `Mistral-Voxtral-24B` + `Llama-3-70B` im überlappenden 5-Minuten-Reset-Zyklus auf einem Mac Studio mit Unified Memory) **ohne externe Cloud-API** betreiben.
+
+*Zeitliche Einordnung:* Mit der Ende 2026 verfügbaren Generation multimodaler KI-Modelle (z. B. *GPT-6.3 Astra* mit deutlich stärkerem 3D-Raum- und Kontextverständnis) rücken künftig sogar KI-Avatare in Reichweite, die neben Sprache auch Zeigegesten und räumliche Blickrichtungen der Teilnehmenden im 3D-Raum mitverstehen.
+
+---
+
+### Methodische Limitationen und Gesamtfazit über beide Workshop-Serien (n = 26)
+
+Für eine faire wissenschaftliche und praktische Einordnung der Ergebnisse aus Workshop II (2026) sind vier zentrale Grenzen klar festzuhalten:
+
+- **Konfundierte Faktoren zwischen 2025 und 2026:** Gegenüber Workshop I änderten sich gleichzeitig der Prinzipal (KI statt Mensch), die Gruppengröße (zwei statt drei Menschen) und die Stichprobe (Informatik statt BWL). Unterschiede zwischen den Jahrgängen lassen sich daher keinem einzelnen Faktor kausal isoliert zuschreiben.
+- **Kleine, technikaffine Stichprobe:** n = 11 Studierende (Wirtschafts-/Medieninformatik, ATI-S = 5,03) sind nicht repräsentativ für typische KMU-Belegschaften; weniger technikaffine Mitarbeitende dürften Bedienhürden noch deutlicher erleben.
+- **Leitfaden & Protokollierung:** Die bewusste Beibehaltung des Leitfadens aus 2025 sicherte die Vergleichbarkeit, enthielt aber keine expliziten KI-Fragen (KI-Aussagen fielen daher nur spontan). Die Interviews wurden als stichwortartige Paarprotokolle geführt (mögliche Konformitätseffekte) und KI-gestützt erstkodiert (mit manueller Prüfung durch die Versuchsleitung, ohne unabhängige Zweitkodierung).
+- **Workshop 5:** Durch die Teilnahme der Versuchsleitung als zweiter Agent wurden dessen Selbstauskünfte ausgeschlossen; Beobachtungsdaten dieses Durchgangs sind entsprechend als beeinflusst gekennzeichnet.
+
+**Gesamtfazit aus beiden Workshop-Serien (2025 & 2026, gesamt n = 26):** Beide Erhebungswellen konvergieren in einer für KMU klaren Botschaft: **VR-Meetings schaffen zuverlässig räumliche Ko-Präsenz, hohe Aufmerksamkeit und Spaß — scheitern im produktiven Alltag aber rasch an pragmatischer Bedienbarkeit (fehlende Notizfunktion, filigrane UI), mangelnder Professionalität spielerischer Avatare, Motion Sickness sowie offenen Datenschutz- und Hygienefragen.** KI-Avatare eröffnen insbesondere für **geschützte Trainings- und Verhandlungssimulationen** einen vielversprechenden neuen Anwendungsraum, erfordern jedoch zwingend klare Sprecherzuordnung, eine verständliche Einführung und — sobald echte Betriebsdaten im Spiel sind — DSGVO-konforme (lokale oder EU-gehostete) KI-Architekturen.
 
 ---
 

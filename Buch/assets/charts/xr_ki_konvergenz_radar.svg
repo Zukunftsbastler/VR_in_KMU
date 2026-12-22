@@ -6,7 +6,7 @@
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-12-21T17:29:50.056435</dc:date>
+    <dc:date>2026-12-22T11:53:43.939316</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -40,17 +40,17 @@ Q 16.925143 101.391429 16.925143 107.501143
 L 16.925143 228.677143 
 Q 16.925143 234.786857 23.408571 234.786857 
 z
-" clip-path="url(#p972cba7fc2)" style="fill: #f4f7fa; stroke: #102a43; stroke-width: 1.3; stroke-linejoin: miter"/>
+" clip-path="url(#p1b96bfd6b4)" style="fill: #f4f7fa; stroke: #102a43; stroke-width: 1.3; stroke-linejoin: miter"/>
    </g>
    <g id="patch_3">
     <path d="M 230.178526 75.934286 
 Q 234.929871 75.934286 237.668755 75.934286 
-" clip-path="url(#p972cba7fc2)" style="fill: none; stroke: #486581; stroke-width: 1.8; stroke-linecap: round"/>
+" clip-path="url(#p1b96bfd6b4)" style="fill: none; stroke: #486581; stroke-width: 1.8; stroke-linecap: round"/>
     <path d="M 232.868755 73.534286 
 L 237.668755 75.934286 
 L 232.868755 78.334286 
 z
-" clip-path="url(#p972cba7fc2)" style="fill: #486581; stroke: #486581; stroke-width: 1.8; stroke-linecap: round"/>
+" clip-path="url(#p1b96bfd6b4)" style="fill: #486581; stroke: #486581; stroke-width: 1.8; stroke-linecap: round"/>
    </g>
    <g id="patch_4">
     <path d="M 248.707714 234.786857 
@@ -63,17 +63,17 @@ Q 242.224286 101.391429 242.224286 107.501143
 L 242.224286 228.677143 
 Q 242.224286 234.786857 248.707714 234.786857 
 z
-" clip-path="url(#p972cba7fc2)" style="fill: #ccfbf1; stroke: #0f766e; stroke-width: 1.3; stroke-linejoin: miter"/>
+" clip-path="url(#p1b96bfd6b4)" style="fill: #ccfbf1; stroke: #0f766e; stroke-width: 1.3; stroke-linejoin: miter"/>
    </g>
    <g id="patch_5">
     <path d="M 455.477669 75.934286 
 Q 460.229014 75.934286 462.967898 75.934286 
-" clip-path="url(#p972cba7fc2)" style="fill: none; stroke: #486581; stroke-width: 1.8; stroke-linecap: round"/>
+" clip-path="url(#p1b96bfd6b4)" style="fill: none; stroke: #486581; stroke-width: 1.8; stroke-linecap: round"/>
     <path d="M 458.167898 73.534286 
 L 462.967898 75.934286 
 L 458.167898 78.334286 
 z
-" clip-path="url(#p972cba7fc2)" style="fill: #486581; stroke: #486581; stroke-width: 1.8; stroke-linecap: round"/>
+" clip-path="url(#p1b96bfd6b4)" style="fill: #486581; stroke: #486581; stroke-width: 1.8; stroke-linecap: round"/>
    </g>
    <g id="patch_6">
     <path d="M 474.006857 234.786857 
@@ -86,7 +86,7 @@ Q 467.523429 101.391429 467.523429 107.501143
 L 467.523429 228.677143 
 Q 467.523429 234.786857 474.006857 234.786857 
 z
-" clip-path="url(#p972cba7fc2)" style="fill: #dbeafe; stroke: #2563eb; stroke-width: 1.3; stroke-linejoin: miter"/>
+" clip-path="url(#p1b96bfd6b4)" style="fill: #dbeafe; stroke: #2563eb; stroke-width: 1.3; stroke-linejoin: miter"/>
    </g>
    <g id="text_1">
     <!-- Technologie-Horizont 2025–2030: Warum VR-Einstiegshürden für KMU rapide sinken -->
@@ -1758,7 +1758,7 @@ Q 16.925143 53.532 16.925143 60.66
 L 16.925143 91.717714 
 Q 16.925143 98.845714 24.489143 98.845714 
 z
-" clip-path="url(#p972cba7fc2)" style="fill: #102a43; stroke: #102a43; stroke-width: 1.4; stroke-linejoin: miter"/>
+" clip-path="url(#p1b96bfd6b4)" style="fill: #102a43; stroke: #102a43; stroke-width: 1.4; stroke-linejoin: miter"/>
    </g>
    <g id="patch_8">
     <path d="M 249.788286 98.845714 
@@ -1771,7 +1771,7 @@ Q 242.224286 53.532 242.224286 60.66
 L 242.224286 91.717714 
 Q 242.224286 98.845714 249.788286 98.845714 
 z
-" clip-path="url(#p972cba7fc2)" style="fill: #0f766e; stroke: #0f766e; stroke-width: 1.4; stroke-linejoin: miter"/>
+" clip-path="url(#p1b96bfd6b4)" style="fill: #0f766e; stroke: #0f766e; stroke-width: 1.4; stroke-linejoin: miter"/>
    </g>
    <g id="patch_9">
     <path d="M 475.087429 98.845714 
@@ -1784,7 +1784,7 @@ Q 467.523429 53.532 467.523429 60.66
 L 467.523429 91.717714 
 Q 467.523429 98.845714 475.087429 98.845714 
 z
-" clip-path="url(#p972cba7fc2)" style="fill: #2563eb; stroke: #2563eb; stroke-width: 1.4; stroke-linejoin: miter"/>
+" clip-path="url(#p1b96bfd6b4)" style="fill: #2563eb; stroke: #2563eb; stroke-width: 1.4; stroke-linejoin: miter"/>
    </g>
    <g id="text_3">
     <!-- Strategie-Regel: Nicht auf Hardware-Generationen wetten — heute in offene Datenformate (glTF, OpenXR, WebXR) und kleine Piloten investieren. -->
@@ -3688,7 +3688,7 @@ z
   </g>
  </g>
  <defs>
-  <clipPath id="p972cba7fc2">
+  <clipPath id="p1b96bfd6b4">
    <rect x="7.2" y="7.2" width="680.76" height="249.48"/>
   </clipPath>
  </defs>

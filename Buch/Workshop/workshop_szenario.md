@@ -8,7 +8,7 @@ Dieses Kapitel dokumentiert den konkreten Aufbau, die Spielmechanik, die Stichpr
 
 ## VR-Umgebung und Szenario-Design
 
-Der Workshop bildet eine räumlich verteilte, strategische Verhandlungssituation im Unternehmenskontext ab — formalisiert als **Principal-Agent-Dilemma mit zwei konkurrierenden Agenten** (vgl. das formale Modell im Folgekapitel *Spieltheoretisches Modell*). Die Anwendung wurde eigenständig in **Unity** mit Mehrbenutzer-Synchronisation (**Photon**) für Standalone-Headsets (zwei Meta Quest Pro, eine Meta Quest 3) entwickelt.
+Der Workshop bildet eine räumlich verteilte, strategische Verhandlungssituation im Unternehmenskontext ab — formalisiert als **Principal-Agent-Dilemma mit zwei konkurrierenden Agenten** (vgl. das formale Modell im Folgekapitel *Spieltheoretisches Modell*). Die Anwendung wurde eigenständig in **Unity** mit Mehrbenutzer-Synchronisation (**Photon**) für erschwingliche, weit verbreitete Standalone-Headsets (zwei Meta Quest Pro, eine Meta Quest 3; ergänzende Geräteprüfungen erfolgten auch auf Meta Quest 2 und Pico) entwickelt. Damit wurde bewusst getestet, wie weit sich eine für KMU bezahlbare, in Belegschaften zunehmend vertraute Geräteklasse mit eigener Szenenkontrolle und lokalem Master-Client betreiben lässt, statt vollständig von geschlossenen kommerziellen Meeting-Clouds abhängig zu sein.
 
 ### Virtueller Besprechungsraum und Sitzordnung
 

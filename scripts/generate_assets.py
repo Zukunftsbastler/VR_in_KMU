@@ -548,59 +548,209 @@ def chart_dsgvo_tree():
 
 
 def chart_ki_architecture():
-    """Systemarchitektur des lokalen Multi-User-VR-Voice-Agents (Workshop II)."""
-    fig, ax = plt.subplots(figsize=(12.2, 5.8))
+    """Zwei Betriebsmodi für KI-Voice-Avatare: Workshop-II-Prototyp (OpenAI Realtime) vs. KMU-On-Premise-Zielarchitektur (Apple MLX)."""
+    fig, ax = plt.subplots(figsize=(12.2, 6.2))
     ax.set_xlim(0, 12.6)
-    ax.set_ylim(0, 6.4)
+    ax.set_ylim(0, 6.8)
     ax.axis("off")
 
-    ax.text(0.2, 6.08, "Workshop II: Lokale Low-Latency-Architektur des KI-Voice-Avatars",
-            fontsize=14, fontweight="bold", color=NAVY)
-    ax.text(0.2, 5.74, "100 % lokaler Betrieb auf Apple Silicon (Mac Studio M3 Ultra, 512 GB Unified Memory) — keine Cloud-API, vollständige DSGVO-Datenhoheit",
-            fontsize=8.6, color=SLATE)
+    ax.text(0.2, 6.46, "Workshop II & KMU-Transfer: Architektur eines KI-Voice-Avatars im VR-Meeting",
+            fontsize=13.8, fontweight="bold", color=NAVY)
+    ax.text(0.2, 6.12, "Reale Feldstudie 2026 via OpenAI Realtime API (fiktive Daten) vs. datenschutzkonforme KMU-Zielarchitektur (100 % lokal auf Apple Silicon / MLX)",
+            fontsize=8.4, color=SLATE)
 
     # Left: Unity VR Client
-    draw_box(ax, 0.2, 1.45, 3.1, 3.8, "", fc=LIGHT_BG, ec=NAVY, lw=1.6)
-    ax.text(1.75, 4.98, "Unity VR-Client", ha="center", va="center", fontsize=10.0, fontweight="bold", color=NAVY)
-    ax.text(1.75, 4.66, "(Standalone-Headsets)", ha="center", va="center", fontsize=8.0, color=SLATE)
-    draw_box(ax, 0.42, 3.62, 2.66, 0.76, "Agent A & Agent B", "Getrennte Mikrofonkanäle\n(PCM Audio A / B)", fc=WHITE, ec=TEAL, title_fs=8.6, body_fs=7.3)
-    draw_box(ax, 0.42, 2.66, 2.66, 0.76, "Szenario-Zustand", "Asynchrone JSON-Events\n(Gebote, Budget, Timer)", fc=WHITE, ec=BLUE_ACC, title_fs=8.6, body_fs=7.3)
-    draw_box(ax, 0.42, 1.70, 2.66, 0.76, "KI-Prinzipal (Avatar)", "Spatial AudioSource\nim virtuellen Raum", fc=TEAL_SOFT, ec=TEAL, title_fs=8.6, body_fs=7.3)
+    draw_box(ax, 0.2, 1.55, 3.05, 4.15, "", fc=LIGHT_BG, ec=NAVY, lw=1.6)
+    ax.text(1.725, 5.42, "Unity VR-Client", ha="center", va="center", fontsize=10.0, fontweight="bold", color=NAVY)
+    ax.text(1.725, 5.10, "(2 menschliche Agenten)", ha="center", va="center", fontsize=8.0, color=SLATE)
+    draw_box(ax, 0.40, 3.95, 2.65, 0.85, "Agent A & Agent B", "Getrennte Mikrofonkanäle\n(Audio-Stream + Sprecher-ID)", fc=WHITE, ec=TEAL, title_fs=8.5, body_fs=7.2)
+    draw_box(ax, 0.40, 2.88, 2.65, 0.85, "Szenario-Zustand", "Asynchrone JSON-Events\n(Gebote, Budget, Runden-Timer)", fc=WHITE, ec=BLUE_ACC, title_fs=8.5, body_fs=7.2)
+    draw_box(ax, 0.40, 1.80, 2.65, 0.85, "KI-Prinzipal (CEO-Avatar)", "Spatial AudioSource am\nKopf des Verhandlungstisches", fc=TEAL_SOFT, ec=TEAL, title_fs=8.4, body_fs=7.2)
 
-    # Middle: FastAPI Middleware
-    draw_box(ax, 4.05, 1.45, 3.3, 3.8, "", fc="#EFF6FF", ec=BLUE_ACC, lw=1.6)
-    ax.text(5.7, 4.98, "FastAPI Middleware", ha="center", va="center", fontsize=10.0, fontweight="bold", color=NAVY)
-    ax.text(5.7, 4.66, "(NativeWebSocket / Python)", ha="center", va="center", fontsize=8.0, color=SLATE)
-    draw_box(ax, 4.27, 3.62, 2.86, 0.76, "Silero VAD (< 2 ms)", "Sprechertrennung & Blocken\nvon Übersprechen (Cross-Talk)", fc=WHITE, ec=BLUE_ACC, title_fs=8.6, body_fs=7.3)
-    draw_box(ax, 4.27, 2.66, 2.86, 0.76, "Active Preemption", "Kritischer JSON-Trigger →\nStopGeneration an MLX", fc=AMBER_SOFT, ec=AMBER, title_fs=8.6, body_fs=7.3)
-    draw_box(ax, 4.27, 1.70, 2.86, 0.76, "Rolling State Manager", "Minute 4: Start Summary\nMinute 5: KV-Cache Reset", fc=WHITE, ec=NAVY_MID, title_fs=8.6, body_fs=7.3)
+    # Middle: Steuerungs-Middleware
+    draw_box(ax, 3.85, 1.55, 3.1, 4.15, "", fc="#EFF6FF", ec=BLUE_ACC, lw=1.6)
+    ax.text(5.40, 5.42, "Audio- & State-Middleware", ha="center", va="center", fontsize=9.6, fontweight="bold", color=NAVY)
+    ax.text(5.40, 5.10, "(WebSocket / Turn-Taking)", ha="center", va="center", fontsize=8.0, color=SLATE)
+    draw_box(ax, 4.05, 3.95, 2.70, 0.85, "Sprechertrennung (VAD)", "Silero VAD / Rederecht-Gate\n(verhindert KI-Verwechslung)", fc=WHITE, ec=BLUE_ACC, title_fs=8.3, body_fs=7.1)
+    draw_box(ax, 4.05, 2.88, 2.70, 0.85, "Active Preemption", "Kritisches Spiel-Event →\nsofortiger Sprach-Abbruch", fc=AMBER_SOFT, ec=AMBER, title_fs=8.4, body_fs=7.1)
+    draw_box(ax, 4.05, 1.80, 2.70, 0.85, "Kontext- & Rollen-Prompt", "Prinzipal-Zielfunktion +\nRunden-Zusammenfassung", fc=WHITE, ec=NAVY_MID, title_fs=8.3, body_fs=7.1)
 
-    # Right: Apple MLX Inference Server
-    draw_box(ax, 8.1, 1.45, 4.3, 3.8, "", fc="#F0FDFA", ec=TEAL, lw=1.8)
-    ax.text(10.25, 4.98, "Apple MLX Inferenz-Server", ha="center", va="center", fontsize=10.0, fontweight="bold", color=NAVY)
-    ax.text(10.25, 4.66, "(Mac Studio M3 Ultra · 512 GB RAM)", ha="center", va="center", fontsize=8.0, color=TEAL)
-    draw_box(ax, 8.32, 3.22, 3.86, 1.16, "Phase 1 · Live-Gespräch (Audio + JSON)",
-             "Mistral-Voxtral-24B-Instruct (MLX)\nEchtzeit-Antworten & Sprecher-Attribution\n(Alternative: GLM-4-Voice-9B)",
-             fc=NAVY, ec=NAVY, title_col=WHITE, body_col="#D9E2EC", title_fs=8.4, body_fs=7.3)
-    draw_box(ax, 8.32, 1.70, 3.86, 1.28, "Phase 2 · Episodisches Gedächtnis",
-             "Meta-Llama-3-70B-Instruct (4-bit MLX)\nParallel im RAM: überlappende\nRunden-Zusammenfassung (STATE_INJECT)",
-             fc=WHITE, ec=TEAL, title_col=NAVY, body_col=SLATE, title_fs=8.4, body_fs=7.3)
+    # Right Top: Pfad A (Workshop II 2026 - real durchgeführt)
+    draw_box(ax, 7.60, 3.78, 4.80, 1.92, "", fc=AMBER_SOFT, ec=AMBER, lw=1.8)
+    ax.text(10.0, 5.42, "Pfad A · Workshop II 2026 (realisiert)", ha="center", va="center", fontsize=9.4, fontweight="bold", color=AMBER)
+    ax.text(10.0, 5.12, "Cloud-Echtzeit-API (fiktive Forschungsdaten)", ha="center", va="center", fontsize=7.8, color=NAVY_MID)
+    draw_box(ax, 7.82, 3.98, 4.36, 0.94, "OpenAI Realtime API (Speech-to-Speech)",
+             "• Schneller Labor-Prototyp, sehr flüssige Stimme\n• Befund: Latenz- & Sprecherverwechslungsrisiko;\n  US-Cloud für echte KMU-Geheimdaten ungeeignet",
+             fc=WHITE, ec=AMBER, title_col=NAVY, body_col=SLATE, title_fs=8.2, body_fs=7.0)
+
+    # Right Bottom: Pfad B (KMU Zielarchitektur - On-Premise)
+    draw_box(ax, 7.60, 1.55, 4.80, 1.98, "", fc="#F0FDFA", ec=TEAL, lw=1.8)
+    ax.text(10.0, 3.26, "Pfad B · KMU-Zielarchitektur (On-Premise)", ha="center", va="center", fontsize=9.4, fontweight="bold", color=TEAL)
+    ax.text(10.0, 2.96, "100 % lokal auf Apple Silicon (Mac Studio / MLX)", ha="center", va="center", fontsize=7.8, color=NAVY_MID)
+    draw_box(ax, 7.82, 1.74, 4.36, 1.02, "Lokale Open-Weights-Pipeline (ohne Cloud-API)",
+             "• Live-Voice: Mistral-Voxtral-24B / GLM-4-Voice (MLX)\n• Episodisches Gedächtnis: Llama-3-70B (5-Min-Reset)\n• Volle DSGVO-Datenhoheit für sensible Betriebsdaten",
+             fc=NAVY, ec=NAVY, title_col=WHITE, body_col="#D9E2EC", title_fs=8.1, body_fs=7.0)
 
     # Arrows
-    draw_arrow(ax, (3.32, 4.0), (4.03, 4.0), col=NAVY, lw=1.5)
-    draw_arrow(ax, (3.32, 3.04), (4.03, 3.04), col=BLUE_ACC, lw=1.5)
-    draw_arrow(ax, (4.03, 2.08), (3.32, 2.08), col=TEAL, lw=1.7)
+    draw_arrow(ax, (3.27, 4.37), (3.83, 4.37), col=NAVY, lw=1.5)
+    draw_arrow(ax, (3.27, 3.30), (3.83, 3.30), col=BLUE_ACC, lw=1.5)
+    draw_arrow(ax, (3.83, 2.22), (3.27, 2.22), col=TEAL, lw=1.7)
 
-    draw_arrow(ax, (7.37, 3.8), (8.08, 3.8), col=NAVY, lw=1.5, style="<|-|>")
-    draw_arrow(ax, (7.37, 2.34), (8.08, 2.34), col=TEAL, lw=1.5, style="<|-|>")
+    draw_arrow(ax, (6.97, 4.55), (7.58, 4.65), col=AMBER, lw=1.6, style="<|-|>")
+    draw_arrow(ax, (6.97, 2.65), (7.58, 2.55), col=TEAL, lw=1.6, style="<|-|>")
 
-    # Bottom bar: 2-line clean wrap
-    draw_box(ax, 0.2, 0.2, 12.2, 0.92,
-             "Überlappender 5-Minuten-Zyklus (4–5 Verhandlungsrunden ohne Latenzsprung)",
-             "Min. 0–4: Aktive VR-Verhandlung  →  Min. 4: Hintergrund-Summary (Llama-3-70B)  →  Min. 5: clear_cache() + STATE_INJECT  →  nahtloser Start Runde t+1",
-             fc=LIGHT_BG, ec=BORDER, title_col=NAVY, body_col=SLATE, title_fs=8.5, body_fs=7.8)
+    # Bottom takeaway bar
+    draw_box(ax, 0.2, 0.20, 12.2, 1.02,
+             "Zentrale Design-Lehre aus Workshop II (n = 11) für KMU-Projekte mit KI-Avataren",
+             "1. Explizite Sprecherzuordnung / Rederecht-Steuerung ist Pflicht (verhindert inhaltliche Verwechslungen).  "
+             "2. Für interne Trainings ohne Echtdaten reicht Cloud-Realtime;\n"
+             "für vertrauliche Betriebs- oder Kundendaten (Stufe 2/3, Kap. 8) ist eine lokale On-Premise-Pipeline oder EU-gehostete Inferenz zwingend.",
+             fc=LIGHT_BG, ec=BORDER, title_col=NAVY, body_col=SLATE, title_fs=8.4, body_fs=7.5)
 
     save_fig(fig, CHARTS / "ki_avatar_architecture.svg")
+
+
+def chart_workshop_vergleich_2025_2026():
+    """Direkter Vergleich Workshop I (2025, Mensch-Prinzipal, n=15) vs. Workshop II (2026, KI-Prinzipal, n=11)."""
+    fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(12.2, 5.4), gridspec_kw={"width_ratios": [1.35, 1.0]})
+    fig.suptitle("Jahrgangsvergleich: Workshop I (2025, Mensch) vs. Workshop II (2026, KI-Prinzipal)",
+                 fontsize=13.5, fontweight="bold", x=0.02, ha="left", y=1.02, color=NAVY)
+
+    # Panel 1: UEQ-S 8 Items (centered -3 to +3 or raw 1 to 7 — use 1 to 7 consistent with Kap. 6!)
+    items = [
+        "behindernd ↔ unterstützend",
+        "kompliziert ↔ einfach",
+        "ineffizient ↔ effizient",
+        "verwirrend ↔ übersichtlich",
+        "langweilig ↔ spannend",
+        "uninteressant ↔ interessant",
+        "konventionell ↔ originell",
+        "herkömmlich ↔ neuartig",
+    ]
+    v2025 = [5.67, 5.53, 6.00, 4.93, 6.00, 6.33, 5.73, 6.67]
+    v2026 = [4.64, 5.27, 5.18, 5.00, 6.55, 6.36, 5.73, 6.45]
+
+    y = np.arange(len(items))[::-1]
+    h = 0.34
+    ax1.axhspan(3.5, 7.6, color="#F0F4F8", alpha=0.65, zorder=0)
+    ax1.axhspan(-0.6, 3.5, color="#F0FDFA", alpha=0.75, zorder=0)
+    ax1.axvline(4.0, color=MUTED, linestyle=":", linewidth=1.1, zorder=1)
+    ax1.axvline(4.8, color=TEAL, linestyle="--", linewidth=1.0, alpha=0.5, zorder=1)
+
+    ax1.barh(y + h / 2, [v - 1 for v in v2025], left=1.0, height=h, color=NAVY_MID, alpha=0.88,
+             label="2025 · Mensch-Prinzipal (n = 15 · BWL)", zorder=3)
+    ax1.barh(y - h / 2, [v - 1 for v in v2026], left=1.0, height=h, color=TEAL, alpha=0.92,
+             label="2026 · KI-Prinzipal (n = 11 · Informatik)", zorder=3)
+
+    for yi, a, b in zip(y, v2025, v2026):
+        ax1.text(a + 0.08, yi + h / 2, f"{a:.2f}".replace(".", ","), va="center", ha="left", fontsize=7.6, color=NAVY_MID, fontweight="bold")
+        ax1.text(b + 0.08, yi - h / 2, f"{b:.2f}".replace(".", ","), va="center", ha="left", fontsize=7.6, color=TEAL, fontweight="bold")
+
+    ax1.set_yticks(y)
+    ax1.set_yticklabels(items, fontsize=8.5, color=NAVY)
+    ax1.set_xlim(1.0, 7.85)
+    ax1.set_ylim(-0.6, 7.75)
+    ax1.set_xticks([1, 2, 3, 4, 5, 6, 7])
+    ax1.set_xlabel("UEQ-S Rohwert (1–7 · > 4,8 entspricht > +0,8 = positiv)", fontsize=8.4, color=SLATE)
+    ax1.set_title("A · User Experience im Detail (UEQ-S)", fontsize=10.2, fontweight="bold", loc="left", color=NAVY, pad=8)
+    ax1.text(7.75, 5.55, "Pragmatisch\n2025: 5,53\n2026: 5,02\n(−0,51)", ha="right", va="center",
+             fontsize=7.6, fontweight="bold", color=AMBER,
+             bbox=dict(boxstyle="round,pad=0.35", fc=AMBER_SOFT, ec=AMBER, lw=0.9))
+    ax1.text(7.75, 1.45, "Hedonisch\n2025: 6,18\n2026: 6,27\n(+0,09)", ha="right", va="center",
+             fontsize=7.6, fontweight="bold", color=TEAL,
+             bbox=dict(boxstyle="round,pad=0.35", fc=WHITE, ec=TEAL, lw=0.9))
+    ax1.spines["top"].set_visible(False)
+    ax1.spines["right"].set_visible(False)
+    ax1.grid(axis="x", linestyle="--", alpha=0.35, color=MUTED)
+    ax1.legend(loc="upper center", bbox_to_anchor=(0.48, -0.14), ncol=1, frameon=False, fontsize=8.2)
+
+    # Panel 2: Kernkennzahlen-Vergleich (ATI-S, Pragmatisch, Hedonisch, FMS Post)
+    metrics = [
+        "Technikaffinität\nATI-S (1–6)",
+        "UEQ-S Pragmat.\nQualität (1–7)",
+        "UEQ-S Hedon.\nQualität (1–7)",
+        "FMS Post-Wert\nMittelwert (0–20)",
+    ]
+    m25 = [3.62, 5.53, 6.18, 3.00]
+    m26 = [5.03, 5.02, 6.27, 3.18]
+    x = np.arange(len(metrics))
+    w = 0.34
+
+    b1 = ax2.bar(x - w / 2, m25, width=w, color=NAVY_MID, alpha=0.88, label="2025 (Mensch)", zorder=3)
+    b2 = ax2.bar(x + w / 2, m26, width=w, color=TEAL, alpha=0.92, label="2026 (KI-Prinzipal)", zorder=3)
+
+    for bar, val in zip(b1, m25):
+        ax2.text(bar.get_x() + bar.get_width() / 2, val + 0.14, f"{val:.2f}".replace(".", ","),
+                 ha="center", va="bottom", fontsize=8.0, fontweight="bold", color=NAVY_MID)
+    for bar, val in zip(b2, m26):
+        ax2.text(bar.get_x() + bar.get_width() / 2, val + 0.14, f"{val:.2f}".replace(".", ","),
+                 ha="center", va="bottom", fontsize=8.0, fontweight="bold", color=TEAL)
+
+    ax2.annotate("Usability-Paradoxon:\n+1,41 höhere ATI-S,\naber −0,51 niedrigere\nPragmatik (KI/UI)!",
+                 xy=(1 + w / 2, 5.52), xytext=(0.15, 7.05),
+                 arrowprops=dict(arrowstyle="->", color=AMBER, lw=1.3),
+                 fontsize=7.6, fontweight="bold", color=AMBER,
+                 bbox=dict(boxstyle="round,pad=0.35", fc=AMBER_SOFT, ec=AMBER, lw=0.9))
+
+    ax2.set_xticks(x)
+    ax2.set_xticklabels(metrics, fontsize=8.1, color=NAVY)
+    ax2.set_ylim(0, 8.6)
+    ax2.set_ylabel("Mittelwert (jeweilige Skala)", fontsize=8.4, color=SLATE)
+    ax2.set_title("B · Kernkennwerte (deskriptiv, ohne E2)", fontsize=10.2, fontweight="bold", loc="left", color=NAVY, pad=8)
+    ax2.spines["top"].set_visible(False)
+    ax2.spines["right"].set_visible(False)
+    ax2.grid(axis="y", linestyle="--", alpha=0.35, color=MUTED)
+    ax2.text(0.0, -0.22, "Hinweis: FMS 2025 basiert auf n = 11 vollst. Pre-Post-Paaren (alle 14 Post: 36 % > 0).\n2026 (n = 11): 5/11 Anstieg Pre→Post, 2 Personen FMS ≥ 10 (10 & 12).",
+             transform=ax2.transAxes, fontsize=7.3, color=SLATE, style="italic")
+
+    plt.tight_layout()
+    save_fig(fig, CHARTS / "workshop_vergleich_2025_2026.svg")
+
+
+def chart_qualitative_vergleich_2025_2026():
+    """Qualitative Inhaltsanalyse im Vergleich: 2025 (102 Aussagen) vs. 2026 (131 Aussagen)."""
+    cats = [
+        ("Soziale Präsenz (B)", 19.6, 26.7, "Raumgefühl stabil; Vertrauen gespalten (4 pro / 5 contra)"),
+        ("Immersion (A)", 28.4, 26.0, "Spaß 11/11; Stress gering (7/11), aber Neuheits-Überforderung"),
+        ("Praxispotenzial (D)", 16.7, 22.1, "Neu 2026: Datensicherheit, Hygiene & Personalgespräch-No-Go"),
+        ("Technische Umsetzung (E)", 18.6, 16.0, "Fehlende Notizfunktion, Latenz & KI-Sprecherverwechslung"),
+        ("Diskussionsszenario (F)", 8.8, 5.3, "Spielerisch im Interview, aber realer Wettkampf mit KI"),
+        ("Vergleich Online-Meeting (C)", 7.8, 3.8, "„Persönlicher, aber weniger professionell“ (Avatare)"),
+    ]
+    fig, ax = plt.subplots(figsize=(10.6, 5.1))
+    y = np.arange(len(cats))[::-1]
+    h = 0.34
+
+    for i, (name, p25, p26, note) in enumerate(cats):
+        yi = y[i]
+        ax.barh(yi + h / 2, p25, height=h, color=NAVY_MID, alpha=0.82,
+                label="Workshop I · 2025 (102 Aussagen, n = 15)" if i == 0 else None, zorder=3)
+        ax.barh(yi - h / 2, p26, height=h, color=TEAL, alpha=0.92,
+                label="Workshop II · 2026 (131 Aussagen, n = 11)" if i == 0 else None, zorder=3)
+        ax.text(p25 + 0.5, yi + h / 2, f"{p25:.1f} %".replace(".", ","), va="center", ha="left",
+                fontsize=7.9, color=NAVY_MID, fontweight="bold")
+        ax.text(p26 + 0.5, yi - h / 2, f"{p26:.1f} %".replace(".", ","), va="center", ha="left",
+                fontsize=7.9, color=TEAL, fontweight="bold")
+        ax.text(33.2, yi, note, va="center", ha="left", fontsize=7.9, color=SLATE,
+                bbox=dict(boxstyle="round,pad=0.28", fc=LIGHT_BG, ec=BORDER, lw=0.7))
+
+    ax.set_yticks(y)
+    ax.set_yticklabels([c[0] for c in cats], fontsize=9.1, fontweight="bold", color=NAVY)
+    ax.set_xlim(0, 72)
+    ax.set_xticks([0, 10, 20, 30])
+    ax.set_xticklabels(["0 %", "10 %", "20 %", "30 %"], fontsize=8.8)
+    ax.spines["top"].set_visible(False)
+    ax.spines["right"].set_visible(False)
+    ax.grid(axis="x", linestyle="--", alpha=0.38, color=MUTED)
+    ax.set_axisbelow(True)
+
+    ax.set_title("Qualitative Inhaltsanalyse im Vergleich: Workshop I (2025) vs. Workshop II (2026)",
+                 fontsize=13, fontweight="bold", loc="left", pad=24, color=NAVY)
+    ax.text(0, 1.03, "Deduktive Übernahme des Mayring-Kategoriensystems (2025: 102 Aussagen; 2026: 131 Aussagen, personenbezogen protokolliert)",
+            transform=ax.transAxes, fontsize=8.4, color=SLATE)
+    ax.legend(loc="upper center", bbox_to_anchor=(0.35, -0.11), ncol=2, frameon=False, fontsize=8.5)
+
+    save_fig(fig, CHARTS / "qualitative_vergleich_2025_2026.svg")
 
 
 def chart_roadmap():
@@ -655,5 +805,7 @@ if __name__ == "__main__":
     chart_qualitative()
     chart_dsgvo_tree()
     chart_ki_architecture()
+    chart_workshop_vergleich_2025_2026()
+    chart_qualitative_vergleich_2025_2026()
     chart_roadmap()
     print("\n✅ Alle Charts, Diagramme und Screenshots erfolgreich erzeugt.")

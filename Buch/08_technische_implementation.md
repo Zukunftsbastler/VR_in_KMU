@@ -18,6 +18,10 @@ Die technische Umsetzung von Virtual Reality (VR) im Mittelstand entscheidet üb
 
 *Hinweis zur Marktentwicklung:* Frühere Smartphone-Halterungen (z. B. Google Cardboard) sowie Windows Mixed Reality (WMR) sind heute abgekündigt und für Unternehmenseinsätze nicht mehr relevant.
 
+::: {.callout-tip title="Praxisprinzip aus unseren Projekttests: Lokale Ausführung auf bezahlbarer Hardware"}
+In allen Praxisexperimenten dieses Projekts (Kap. 6) haben wir bewusst geprüft, wie weit sich **erschwingliche, im Mittelstand bereits verbreitete oder in Belegschaften vertraute Consumer- und Prosumer-Hardware** — etwa iPhones, Meta Quest 2/3/Pro, Pico-Headsets, 360°-Kameras oder ein leistungsstarker Desktop wie ein **Mac Studio** — für **lokale Abläufe im eigenen Netz** nutzen lässt. Der Grundgedanke: Selbst wenn große kommerzielle Cloud-Anbieter kurzfristig mehr Komfort oder Rechenleistung bieten, schützt die lokale Verarbeitung auf eigener Hardware vertrauliche Betriebs-, Konstruktions- und Kundendaten ungleich besser — und wird durch moderne Chips (z. B. Apple Silicon) und offene Standards (*OpenXR*, *WebXR*, lokale Open-Weights-KI) auch für KMU rasch praxistauglich.
+:::
+
 ### Zentrale technische Kennzahlen für KMU
 
 - **Display & Schärfe:** Mindestens ~2.000 × 2.000 Pixel pro Auge (z. B. Pancake-Optik mit LCD oder Micro-OLED) sind heute erforderlich, damit Texte, Kennzahlen und CAD-Details ermüdungsfrei lesbar sind.

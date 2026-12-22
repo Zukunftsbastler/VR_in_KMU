@@ -11,6 +11,7 @@ Nach dem Build (`quarto render Buch/`) liegen alle veröffentlichungsfertigen Da
 - **`Buch/_book/`** — Das komplette, 100 % statische Online-Handbuch (HTML, CSS, JS, Suche, Bilder, SVG-Diagramme) **inklusive** `VR-im-Mittelstand-Handbuch.pdf` (direkt über den Download-Button in der Seitenleiste abrufbar).
 - **`Publikation/VR-im-Mittelstand-Handbuch.pdf`** — Kopie des vollständigen Publikations-PDFs (E-Mail-optimiert < 8 MB).
 - **`Publikation/VR-im-Mittelstand-Executive-Summary.pdf`** — Eigenständige 2-seitige Management-Kurzfassung als kompakter E-Mail-Appetizer.
+- **`Publikation/Flensburger_Hefte_Nr24/`** — Versandfertiges Word-Paket (`.docx`) für das Jackstädt-Zentrum (Titelblatt & Impressum, Abstract/Keywords/JEL-Codes sowie vollständiges Manuskript).
 - **`Publikation/EMAIL_VORLAGE.md`** — Fertige Anschreiben für Entscheider, Praxispartner und Netzwerke.
 
 ---
@@ -33,14 +34,13 @@ Da `Buch/_book/` eine rein statische Website ohne Datenbank und ohne serverseiti
 
 ---
 
-## 3. Workshop-II-Auswertung in wenigen Minuten nachpflegen
+## 3. Spätere Aktualisierungen in einem Schritt ausrollen
 
-Sobald nächste Woche die Auswertung des abschließenden KI-Avatar-Workshops vorliegt:
+Die Auswertungen beider Workshops (2025 & 2026) sind bereits vollständig integriert. Für spätere Ergänzungen (z. B. Entanonymisierung der Vorläufer-Fallstudien oder 2. Auflage):
 
-1. Ergebnisse (Tabellen, Interpretation) in **`Buch/06_empirische_untersuchung.md`** im vorbereiteten Abschnitt *„Abschlussstudie (Workshop II)“* einfügen und den Hinweis-Kasten in `Buch/index.md` von „Vorab-Publikation“ auf „1. Auflage (vollständige Ausgabe)“ umstellen.
-2. Optional neue Diagramme über `scripts/generate_assets.py` ergänzen.
-3. Gesamtbau (Online-Handbuch, Voll-PDF & Executive Summary) in einem Schritt neu erzeugen:
+1. Gewünschte Kapitel in `Buch/` bearbeiten (optional Grafiken über `scripts/generate_assets.py` / `scripts/generate_diagrams_extra.py` aktualisieren).
+2. Gesamtbau (Online-Handbuch, Voll-PDF, Executive Summary & Heft-24-Word-Paket) in einem Schritt neu erzeugen:
    ```bash
    python3 scripts/build_publication.py
    ```
-4. Inhalt von `Buch/_book/` erneut nach `www.tillalbert.de/vr-handbuch/` hochladen — fertig!
+3. Inhalt von `Buch/_book/` erneut nach `www.tillalbert.de/vr-handbuch/` hochladen — fertig!

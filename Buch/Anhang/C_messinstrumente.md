@@ -4,7 +4,7 @@ title: "Messinstrumente des Workshops"
 
 ## Eingesetzte Messinstrumente (Workshop I, November–Dezember 2025)
 
-Aus Gründen der Durchführbarkeit — kurze Interventionszeit, Stichprobengröße n = 15, primärer Fokus auf das Verhandlungsexperiment — wurden statt einer vollständigen UTAUT-Fragebogenbatterie [@venkatesh2003] standardisierte, international validierte **Kurzinstrumente** eingesetzt. Dies sicherte eine hohe Antwortquote und verhinderte Ermüdungseffekte vor der eigentlichen Verhandlung, schränkt jedoch die direkte Vorhersage langfristiger Adoptionsentscheidungen ein (vgl. Kap. 5).
+Aus Gründen der Durchführbarkeit — kurze Interventionszeit, explorative Stichprobengrößen (Workshop I: n = 15; Workshop II: n = 11), primärer Fokus auf das Verhandlungsexperiment — wurden statt einer vollständigen UTAUT-Fragebogenbatterie [@venkatesh2003] standardisierte, international validierte **Kurzinstrumente** eingesetzt. Dies sicherte eine hohe Antwortquote und verhinderte Ermüdungseffekte vor der eigentlichen Verhandlung, schränkt jedoch die direkte Vorhersage langfristiger Adoptionsentscheidungen ein (vgl. Kap. 5).
 
 | Zeitpunkt | Instrument | Erfasstes Konstrukt | Dauer |
 |---|---|---|---:|
@@ -84,8 +84,8 @@ Anhand der Master-Client-Aufzeichnungen wurden beobachtbare Interaktions- und Pr
 
 ---
 
-## Qualitatives Kurzinterview & Erweiterung für Workshop II
+## Qualitatives Kurzinterview & Vergleichbarkeit (2025 & 2026)
 
-Der halbstrukturierte Interviewleitfaden deckte vier Themenfelder ab: (1) initiales Bauchgefühl, (2) Vergleich zu klassischen Videokonferenzen, (3) Usability und Arbeitswert sowie (4) Praxisübertragbarkeit und Hürden im Mittelstand. Die Auswertung erfolgte mittels strukturierender qualitativer Inhaltsanalyse (102 codierte Aussagen in 6 Kategorien, Kap. 6).
+Der halbstrukturierte Interviewleitfaden deckte vier Themenfelder ab: (1) initiales Bauchgefühl, (2) Vergleich zu klassischen Videokonferenzen, (3) Usability und Arbeitswert sowie (4) Praxisübertragbarkeit und Hürden im Mittelstand. Die Auswertung erfolgte mittels strukturierender qualitativer Inhaltsanalyse nach @mayring2022 (Workshop I 2025: 102 codierte Aussagen; Workshop II 2026: 131 codierte Aussagen in demselben sechsstufigen Kategoriensystem, Kap. 6).
 
-**Erweiterung im Folge-Workshop (Workshop II — KI-Avatar):** Aufbauend auf dem stabilen Zeitbudget aus Workshop I wird die Erhebungsbatterie um ausgewählte **UTAUT-/UTAUT2-Konstrukte** (*Performance Expectancy*, *Effort Expectancy*, *Hedonic Motivation*, *Behavioral Intention*) [@venkatesh2003; @venkatesh2012utaut2] erweitert, um direkte Technologieakzeptanz-Prognosen zu ermöglichen.
+**Methodische Kontinuität in Workshop II (2026) & Empfehlung für Folgestudien:** Um die Vergleichbarkeit beider Workshop-Serien (Mensch-Prinzipal 2025 vs. KI-Prinzipal 2026) zu wahren, wurde das Erhebungsinstrumentarium in Workshop II bewusst unverändert beibehalten. Für künftige betriebliche Feldstudien in KMU empfiehlt sich eine Erweiterung um ausgewählte **UTAUT-/UTAUT2-Konstrukte** (*Performance Expectancy*, *Effort Expectancy*, *Hedonic Motivation*, *Behavioral Intention*) [@venkatesh2003; @venkatesh2012utaut2] sowie explizite KI-bezogene Interviewfragen.

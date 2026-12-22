@@ -342,7 +342,7 @@ def fig_projekt_zeitstrahl():
         (4.1, "Nov.–Dez. 2025", "Workshop I (n = 15):\nVR-Verhandlung", "Menschlicher Prinzipal;\nUEQ-S 6,18 / FMS 36 %\n(Unity-Plattform)", NAVY, False),
         (6.9, "Ende 2025 / 2026", "3DGS & TRELLIS.2\nDurchbruch", "LiDAR + 3DGS & O-Voxel\nPBR-3D-Generierung\nlösen Mesh-Hürde", TEAL, True),
         (9.5, "Feb. 2026", "Marktbereinigung\nUS-Apps", "Meta Workrooms & MS\nMesh eingestellt → Fokus\nauf EU-B2B & OpenXR", AMBER, False),
-        (11.35, "Ende 2026", "Workshop II &\nSpatial AI", "Lokaler KI-Voice-Avatar;\n3D-Verständnis (z. B.\nGPT-6.3 Astra)", BLUE_ACC, True),
+        (11.35, "2026", "Workshop II (n = 11)\n& Spatial AI", "KI-Prinzipal (OpenAI\nRealtime) ausgewertet;\n3D-KI (GPT-6.3 Astra)", BLUE_ACC, True),
     ]
 
     for x, date_lbl, title, desc, col, above in milestones:

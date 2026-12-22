@@ -15,11 +15,11 @@ Genau für diese Fragen ist dieses Handbuch entstanden. Es richtet sich an Gesch
 Dazu verbindet das Handbuch drei Blickwinkel:
 
 1. **Ein klares Sieben-Domänen-Framework**, das Wirtschaftlichkeit, Anwendungsfälle, Mensch, Technik, Datenschutz und Zukunftstrends systematisch zusammenführt.
-2. **Eigene Praxisexperimente und empirische Forschung** an der Hochschule Flensburg — darunter eine selbst entwickelte VR-Verhandlungssimulation, Feldtests zu Smartphone-LiDAR, 360°-Fotografie und VR-Messen sowie eine ehrliche Dokumentation von Negativbefunden, die KMU vor Fehlinvestitionen bewahren.
+2. **Eigene Praxisexperimente und empirische Forschung** an der Hochschule Flensburg — darunter zwei selbst entwickelte VR-Verhandlungsstudien (Mensch-Prinzipal 2025 und KI-Sprachavatar 2026), Feldtests zu Smartphone-LiDAR, 360°-Fotografie und VR-Messen sowie eine ehrliche Dokumentation von Negativbefunden. Durchgängiges Leitmotiv war dabei die Prüfung **bezahlbarer, im Mittelstand verbreiteter und vertrauter Consumer- und Prosumer-Hardware** (u. a. iPhones, Meta Quest 2/3/Pro, Pico, Insta360, Muse S und ein lokaler Mac Studio) auf ihre Eignung für **lokale, datensparsame Abläufe** — um betriebliche Daten besser zu schützen als bei rein kommerziellen Cloud-Diensten. Zudem haben wir das Projekt bewusst über den ursprünglichen Antrag (2023) hinaus um die **Kombination von VR und generativer KI** erweitert, weil KI-Avatare für die Skalierbarkeit von Trainings- und Beratungsszenarien im Mittelstand ab 2024/25 eine Schlüsselrolle einnehmen.
 3. **Direkt nutzbare Werkzeuge für den Betriebsalltag** — von der Meeting-Eignungsmatrix über realistische Kosten-Nutzen-Rechnungen (ausdrücklich auch für kleine Betriebe unter 20 Mitarbeitenden) und einen datenschutzorientierten Hardware-Entscheidungsbaum bis hin zu Branchen-Checklisten und regionalen Anlaufstellen.
 
-::: {.callout-note title="Hinweis zum aktuellen Publikationsstand"}
-Diese Vorab-Ausgabe (Version 1.0-pre) dokumentiert den vollständigen Stand des Projekts inklusive der empirischen Auswertung des ersten VR-Verhandlungsworkshops (n = 15) sowie aller begleitenden Feldtests. Die Auswertung des abschließenden Folge-Workshops zum Einsatz eines **lokal betriebenen KI-Sprach-Avatars als Verhandlungspartner** wird unmittelbar nach Abschluss der Datenanalyse in Kapitel 6 ergänzt. Die Online-Ausgabe unter [www.tillalbert.de/vr-handbuch/](https://www.tillalbert.de/vr-handbuch/) wird dabei fortlaufend aktualisiert.
+::: {.callout-note title="Publikationsstand — Vollständige 1. Auflage (Heft Nr. 24)"}
+Diese **vollständige 1. Auflage** dokumentiert sämtliche Projektergebnisse des Forschungsprojekts *VR-Leitfaden* einschließlich der empirischen Auswertungen beider VR-Verhandlungsworkshops (**Workshop I 2025 mit menschlichem Prinzipal, n = 15**, sowie **Workshop II 2026 mit KI-gesteuertem Prinzipal via OpenAI Realtime API, n = 11** — insgesamt n = 26 Teilnehmende und 233 kodierte Interviewaussagen) sowie aller begleitenden Feldtests. Die frei zugängliche Online-Ausgabe steht unter [www.tillalbert.de/vr-handbuch/](https://www.tillalbert.de/vr-handbuch/) bereit.
 :::
 
 ## Förderhinweis, Autorenteam und Dank {.unnumbered}
@@ -51,7 +51,7 @@ Flensburg, Dezember 2026
 | **Herausgeber / Institution** | Dr. Werner Jackstädt-Zentrum für Unternehmertum und Mittelstand Flensburg · Hochschule Flensburg, Fachbereich Wirtschaft |
 | **Kontakt** | Kanzleistraße 91–93, 24943 Flensburg · `till.albert@hs-flensburg.de` · [www.tillalbert.de](https://www.tillalbert.de) |
 | **Förderung** | Gefördert durch das Land Schleswig-Holstein (FKZ: III 504-15449/2023) |
-| **Ausgabe** | 1. Auflage (Vorab-Publikation vor Integration Workshop II), Dezember 2026 |
+| **Ausgabe** | 1. Auflage (vollständige Ausgabe), Dezember 2026 |
 | **Keywords** | Virtual Reality, Mittelstand, KMU, Technologieadoption, Investitionsentscheidung, Digitalisierung, Datenschutz, KI-Avatare |
 | **JEL-Klassifikation** | O33, O32, M15, L26, D22 |
 | **Lizenz** | **CC BY-SA 4.0** — [Creative Commons Namensnennung – Weitergabe unter gleichen Bedingungen 4.0 International](https://creativecommons.org/licenses/by-sa/4.0/deed.de). Inhalte dürfen unter Angabe der Autoren und unter gleichen Bedingungen geteilt und weiterverwendet werden. |

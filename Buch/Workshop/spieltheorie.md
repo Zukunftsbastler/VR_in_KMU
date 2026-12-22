@@ -382,8 +382,8 @@ Der folgende Hypothesenkatalog leitet aus der spieltheoretischen Literatur sowie
 
 Dieser Abschnitt stellt die theoretischen Gleichgewichtsvorhersagen den empirischen Beobachtungen aus Workshop I (n = 15, 5 Gruppen, November–Dezember 2025) gegenüber. Da Workshop I als **explorative Pilotstudie** angelegt wurde und die interne Spiellogik ohne exportierte Allokationsrohdaten ausgewertet wurde, erfolgt die erste empirische Prüfung auf qualitativer und verhaltensbezogener Ebene (Kurzinterviews, CIPD-Kodierung, UEQ-S).
 
-::: {.callout-note title="Methodische Rahmung: Explorative Pilotstudie"}
-Die qualitative Triangulation liefert eine belastbare erste Evidenz für zentrale Verhaltens- und VR-Präsenzeffekte (insbesondere H4, H9, H10, H14 und H16–H18). Eine quantitative Prüfung einzelner Allokationsvektoren gegen theoretische Gleichgewichtspfade ist Gegenstand der anschließenden Weiterentwicklung der Forschungsplattform (inkl. Workshop II mit KI-Prinzipal).
+::: {.callout-note title="Methodische Rahmung: Explorative Pilotstudien (2025 & 2026)"}
+Die qualitative Triangulation liefert eine belastbare erste Evidenz für zentrale Verhaltens- und VR-Präsenzeffekte (insbesondere H4, H9, H10, H14 und H16–H18). In der **Workshop-Serie II (2026, n = 11, KI-Prinzipal via OpenAI Realtime API)** traten zudem erstmals explizit auf die KI zugeschnittene Strategien auf (z. B. Rederecht-Verknappung in Workshop 1 und präferenzangepasste Angebote in Workshop 4; detaillierte Auswertung in Kap. 6). Eine quantitative Prüfung einzelner Allokationsvektoren gegen theoretische Gleichgewichtspfade bleibt Gegenstand künftiger Folgestudien mit automatisiertem Log-Export.
 :::
 
 ### Beobachtungen zu H1 (Folk-Theorem-Kooperation)
@@ -464,5 +464,5 @@ Die qualitative Triangulation liefert eine belastbare erste Evidenz für zentral
 
 **Weiterführende Forschungsfragen (für Folgeexperimente mit vollständiger Allokationsprotokollierung):**
 - Quantitative Überprüfung von H1–H5 über sequenzielle Allokationsvektoren
-- Identifikation von Reputationsstrategien im Vergleich Mensch-Prinzipal vs. KI-Prinzipal (Workshop II)
+- Systematische Trennung von Mensch-Mensch- und Mensch-KI-Bedingungen auf Basis der Befunde aus Workshop II (2026)
 - Messung der Allokationskonvergenz über Runden (Stereotypisierungseffekt aus H7)
