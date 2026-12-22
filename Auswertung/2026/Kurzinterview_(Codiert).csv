@@ -1,0 +1,93 @@
+Nr,,Frage,Aussage Proband 1,Kategorie Proband 1,Aussage Proband 2,Kategorie Proband 2
+1,Einstieg (Bauchgefühl),Stresslevel,kein Stress,A,hoch,A
+,,Immersion,moderat,A,hoch,A
+,,Spaß,sehr hoch,A,hoch,A
+,Vergleich (Video-Call),Präsenz,höher vs Herkömmlich,C,höher,B
+,,Körpersprache,Ist erkennbar,B,"Ja, Körpersprache ist lesbar",B
+,,Vertrauen,-,-,-,-
+,,Gemeinsam,Ja,B,Ja,B
+,Usability (Arbeit / Uni),Haptik,-,-,-,-
+,,Cognitiv Load,Wenig bis Moderat,-,Es war nicht zu einfach.,-
+,,Visualisierung,-,-,-,-
+,Transfer (Praxis),Szenarien,-,-,Kreativ Meeting,D
+,,Hürden,Keine,D,Keine,D
+,,No-Go Kriterien,Keine,D,Private bzw Persöhnliche Meetings ,D
+,Andere Fragen,,"Aufgrund merkbarer Verwirrung der AI bzgl sprechender Personen wurde vorgeschlagen, eine art Rede-Recht zu vergeben, damit das Gespräch keine Inhaltlichen Inkonsistenzen erzeugt.",E,,
+,,,"Die Probanden waren sich einig, das Verhältnis in dem VR Meeting war persöhnlicher, jedoch weniger Professionell aufgrund der Avatare im vergleich zu herkömmlichen remote Meetings.",C,,
+,,,"Auf die Frage, ob es sich die Probanden vorstellen könnten diese Technick in z.B. der Uni für Vorlesungen zu verwenden war die Meinung von Person 1 ein klares ja und von Person 2 Ausprobieren durchaus in kurzen Sitzungen (kein ganzen Tag).",D,,
+,,,Proband 1 hat zusätzlich ergänzt sie würde diese Technickt einem herkömmlichen Telefonat nicht vorziehen.,C,,
+2,Einstieg (Bauchgefühl),Stresslevel,Niedrig,A,Moderat,A
+,,Immersion,Hoch,A,Moderat,A
+,,Spaß,Ja,A,Ja,A
+,Vergleich (Video-Call),Präsenz,-,-,-,-
+,,Körpersprache,Große Bewegungen und generelle orientierung ja. Mimik und feine Bewegungen eher nein.,B,Gestekulieren war möglich.,B
+,,Vertrauen,"Aufbauen, ja",B,Vorhanden,B
+,,Gemeinsam,-,-,-,-
+,Usability (Arbeit / Uni),Haptik,kaum Intuitiv,E,mehr visuelles Feedback,E
+,,Cognitiv Load,filigrane UI Nutzung war anstrengen.,E,"Die ersten Runden waren komplizierter, danach ging es.",F
+,,Visualisierung,-,-,-,-
+,Transfer (Praxis),Szenarien,IT Remote Assistence,D,-,-
+,,Hürden,Internet Probleme und Latency,E,Motionsickness,D
+,,No-Go Kriterien,Keine,D,Gesundheitliche Einwände (geteilte Geräte mit kranken Arbeitskollegen),D
+,Andere Fragen,,Dasd Szenario wurde als eher spielerisch wahrgenommen.,F,,
+,,,"Proband 1 hätte sich gerne Avatare gewünscht, die eher der der Realität entsprechen. Probant 2 war dies egal.",E,,
+,,,"Die Probanden waren sich einig, dass die Technick durchaus noch ein paar Iterationen benötigt, bis dahin ist es eher ein Ausprobieren.",D,,
+3,Einstieg (Bauchgefühl),Stresslevel,Nein,A,"Unter Zeitdruck, ja",A
+,,Immersion,Moderat,A,Hoch,A
+,,Spaß,Ja,A,Ja,A
+,Vergleich (Video-Call),Präsenz,-.,-,Vorhanden durch Avatar,B
+,,Körpersprache,Nicht lesbar,B,Nein,B
+,,Vertrauen,Kein Problem,B,Kein Vertrauen,B
+,,Gemeinsam,ja,B,ja,B
+,Usability (Arbeit / Uni),Haptik,War möglich,E,ja,E
+,,Cognitiv Load,moderat,-,moderat,-
+,,Visualisierung,"Es war nicht zu viel, daher sehr übersichtlich",E,Wie Proband 1,E
+,Transfer (Praxis),Szenarien,Internationale Remote Meetings,D,Teamarbeit,D
+,,Hürden,-,-,"Finanzielle Schwierigkeiten (große Teams, teure Technick)",D
+,,No-Go Kriterien,-,-,-,-
+,Andere Fragen,,Man hat sich ein bisschen alleine gefühlt.,B,,
+,,,Für eine Vorlesung wäre es zu viel Aufwand.,D,,
+4,Einstieg (Bauchgefühl),Stresslevel,Nein,A,Moderat,A
+,,Immersion,moderat,A,sehr Hoch,A
+,,Spaß,ja,A,ja,A
+,Vergleich (Video-Call),Präsenz,moderat,B,moderat,B
+,,Körpersprache,Gut lesbar,B,kaum,B
+,,Vertrauen,Sieht es ähnlich wie Proband 2,B,"Kein Vertrauen, zu stark Gamifiziert",B
+,,Gemeinsam,Ja,B,Ja,B
+,Usability (Arbeit / Uni),Haptik,Ja,E,"Ja, zeigen war möglich.",E
+,,Cognitiv Load,"Kaum, so wie Proband 2",-,"Niedrig, 3/10",-
+,,Visualisierung,Ausreichend,E,Ausreichend,E
+,Transfer (Praxis),Szenarien,Nützlich für kurze Treffen,D,Taktische Besprechungen,D
+,,Hürden,Niedrige Technik Affinität,D,Motionsickness,D
+,,No-Go Kriterien,Keine,D,Datensicherheit,D
+,Andere Fragen,,"Es war schwer, die KI zu überzeugen.",F,,
+,,,,,Ich konnte mich besser Konzentrieren.,C
+5,Einstieg (Bauchgefühl),Stresslevel,Keiner,A,-,-
+,,Immersion,Hoch,A,-,-
+,,Spaß,Ja,A,-,-
+,Vergleich (Video-Call),Präsenz,Hoch,B,-,-
+,,Körpersprache,Ja,B,-,-
+,,Vertrauen,Ja,B,-,-
+,,Gemeinsamkeit,"In Zoom ist man weit weg, in VR sitzt man zusammen.",C,-,-
+,Usability (Arbeit / Uni),Haptik,Zeigen war möglich,E,-,-
+,,Cognitiv Load,Niedrig,-,-,-
+,,Visualisierung,War okay,E,-,-
+,Transfer (Praxis),Szenarien,Alles ohne physische Interaktionen,D,-,-
+,,Hürden,Gewicht und Druck der VR Brille,D,-,-
+,,No-Go Kriterien,keine,D,-,-
+,Andere Fragen,,"Im Fahrradladen gibt es keine Verwendung dafür, jedoch für Labor Nachbesprechungen kann ich mir das vorstellen.",D,-,-
+6,Einstieg (Bauchgefühl),Stresslevel,Keiner,A,Keiner,A
+,,Immersion,Hoch,A,Hoch,A
+,,Spaß,moderat,A,Ja,A
+,Vergleich (Video-Call),Präsenz,Es war ein Miteinander,B,Es fühlt sich gemeinsam an,B
+,,Körpersprache,Kaum nur ganz grob.,B,Nicht wirklich aufgrund virtueller visueller Hindernisse,B
+,,Vertrauen,Nein,B,"Garnicht, nein",B
+,,Gemeinsamkeit,,,Man war gemeinsam im Raum sich gegenüber.,B
+,Usability (Arbeit / Uni),Haptik,Nein,E,Nicht wirklich getestet,E
+,,Cognitiv Load,"NKeiner, nur ausprobiert.",F,So wie Proband 1,F
+,,Visualisierung,War alles etwas Groß,E,"Der Raum war zu groß, es wirkte nicht wie ein Meeting",E
+,Transfer (Praxis),Szenarien,Gamifizierte Lernszenarios,D,Durch mangelnde Möglichkeit zum Notizen machen sind Anwendungsszenarien schwierig.,E
+,,Hürden,Zwischenmenschlichkeit Bewahren,D,Alter und Technick Affinität,D
+,,No-Go Kriterien,"Persöhnliche Gespräche (Arzt, Personalmanagement usw.)",D,-,-
+,Andere Fragen,,Das Setting und die Aufgabe waren verwirrend.,F,Zu viel war zu neu und man konnte nicht alles testen.,A
+,,,Aufgrund der Verwirrung wurde nichts wirklich ausprobiert noch der Kontakt gesucht.,F,,
