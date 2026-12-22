@@ -4,7 +4,7 @@ title: "Person und Individuum"
 
 ## Individuelle Einflussfaktoren auf die VR-Akzeptanz
 
-Ob eine VR-Initiative im Mittelstand erfolgreich angenommen wird, entscheidet sich selten allein an der Technik — sondern maßgeblich an den Menschen, die das Headset aufsetzen sollen. Akzeptanzmodelle wie UTAUT und UTAUT2 [@venkatesh2003; @venkatesh2012utaut2] zeigen, dass individuelle Merkmale wie Technikaffinität, Alter, Vorerfahrung und wahrgenommener Bedienaufwand die Nutzungsbereitschaft stark moderieren.
+Ob eine VR-Initiative im Mittelstand erfolgreich angenommen wird, entscheidet sich selten allein an der Technik, sondern maßgeblich an den Menschen, die das Headset aufsetzen sollen. Akzeptanzmodelle wie UTAUT und UTAUT2 [@venkatesh2003; @venkatesh2012utaut2] zeigen, dass individuelle Merkmale wie Technikaffinität, Alter, Vorerfahrung und wahrgenommener Bedienaufwand die Nutzungsbereitschaft stark moderieren.
 
 ### Technikaffinität (ATI)
 
@@ -30,7 +30,7 @@ Ein für Handwerk, Handel, Architektur und Messen besonders wichtiger Sonderfall
 
 VR-Sickness (Cybersickness) entsteht durch einen sensorischen Konflikt zwischen visuell wahrgenommener Bewegung und dem Gleichgewichtssinn im Innenohr. Typische Symptome sind Übelkeit, Schwindel, Kopfschmerzen, Schwitzen und Augenbelastung [@kennedy1993ssq].
 
-![Prinzip-Skizze: Wie Motion Sickness durch den Konflikt zwischen Auge und Gleichgewichtsorgan entsteht — und die vier wirksamsten Stellschrauben im Betrieb](assets/charts/motion_sickness_prinzip.svg){#fig-motion-sickness fig-alt="Prinzip-Skizze zur Entstehung von Motion Sickness und vier praktischen Gegenmaßnahmen für KMU"}
+![Prinzip-Skizze: Wie Motion Sickness durch den Konflikt zwischen Auge und Gleichgewichtsorgan entsteht und welche vier Stellschrauben im Betrieb wirken](assets/charts/motion_sickness_prinzip.svg){#fig-motion-sickness fig-alt="Prinzip-Skizze zur Entstehung von Motion Sickness und vier praktischen Gegenmaßnahmen für KMU"}
 
 **Hauptauslöser und Gegenmaßnahmen:**
 
@@ -41,7 +41,7 @@ VR-Sickness (Cybersickness) entsteht durch einen sensorischen Konflikt zwischen 
 | **Enge oder bewegte Räume** | Schiffsräume, Seegang, schnelle Kamerafahrten | Fester Referenzhorizont, geringe Rotationsgeschwindigkeit |
 | **Session-Dauer bei Erstnutzern** | > 25–30 Minuten am Stück | Kurze Blöcke (15–20 Min.) mit festen Pausen |
 
-In unserem eigenen Workshop (Kap. 6) wiesen trotz sitzender Durchführung **36 % der auswertbaren Teilnehmenden (5 von 14)** nach der Session erhöhte FMS-Werte auf — inklusive eines Extremfalls (FMS = 20), der Beschwerden erst nach Versuchsende meldete. Proaktives Kurz-Screening mit der Fast Motion Sickness Scale (FMS) [@keshavarz2011fms] und eine explizit enttabuisierte Ausstiegsmöglichkeit sind daher im Betrieb unverzichtbar.
+In unserem eigenen Workshop (Kap. 6) wiesen trotz sitzender Durchführung **36 % der auswertbaren Teilnehmenden (5 von 14)** nach der Session erhöhte FMS-Werte auf, inklusive eines Extremfalls (FMS = 20), der Beschwerden erst nach Versuchsende meldete. Proaktives Kurz-Screening mit der Fast Motion Sickness Scale (FMS) [@keshavarz2011fms] und eine explizit enttabuisierte Ausstiegsmöglichkeit sind daher im Betrieb unverzichtbar.
 
 ### Alter, Generationen und körperliche Zugänglichkeit
 
@@ -62,7 +62,7 @@ Gerade für KMU in Schleswig-Holstein und dem **deutsch-dänischen Grenzraum** s
 
 ### Psychologische Sicherheit und Fehlerkultur
 
-Ein oft unterschätzter Vorteil von VR liegt in der **psychologischen Sicherheit**: In virtuellen Trainings- und Verhandlungsszenarien bleiben Fehler folgenlos — es gehen weder Maschinen noch Kundenbeziehungen verloren. Voraussetzung ist jedoch, dass Mitarbeitende die Gewissheit haben, dass VR-Sessions **nicht zur verdeckten Leistungsüberwachung** genutzt werden (vgl. Betriebsrat & Mitbestimmung, Kap. 10).
+Ein oft unterschätzter Vorteil von VR liegt in der **psychologischen Sicherheit**: In virtuellen Trainings- und Verhandlungsszenarien bleiben Fehler folgenlos; es gehen weder Maschinen noch Kundenbeziehungen verloren. Voraussetzung ist jedoch, dass Mitarbeitende die Gewissheit haben, dass VR-Sessions **nicht zur verdeckten Leistungsüberwachung** genutzt werden (vgl. Betriebsrat & Mitbestimmung, Kap. 10).
 
 ---
 
@@ -77,7 +77,7 @@ Ein oft unterschätzter Vorteil von VR liegt in der **psychologischen Sicherheit
 
 ## Einordnung & nächste Schritte im Handbuch
 
-Technik allein schafft noch keine produktive Nutzung — erst die Passung zur Belegschaft macht VR im Mittelstand erfolgreich:
+Technik allein schafft noch keine produktive Nutzung; erst die Passung zur Belegschaft macht VR im Mittelstand erfolgreich:
 
 - **→ Kap. 4 (VR-Anwendungsszenarien):** Prüfen Sie stets gemeinsam, ob das gewünschte Szenario *und* Ihre Zielgruppe (Mitarbeitende oder Kunden) zusammenpassen.
 - **→ Kap. 3 (Betriebswirtschaftlicher Nutzen):** Rechnen Sie realistischen Onboarding- und Schulungsaufwand von Beginn an in Ihr Projektbudget ein.
@@ -87,7 +87,7 @@ Technik allein schafft noch keine produktive Nutzung — erst die Passung zur Be
 
 ## Wissenschaftliche Vertiefung: Schlüsselstudien zum Faktor Mensch
 
-### Adaptive Avatare bei körperlichen Unterschieden — Piumsomboon et al. (2018)
+### Adaptive Avatare bei körperlichen Unterschieden (Piumsomboon et al., 2018)
 
 | Eigenschaft | Wert |
 |---|---|
@@ -98,7 +98,7 @@ Technik allein schafft noch keine produktive Nutzung — erst die Passung zur Be
 
 ---
 
-### Altersunterschiede in immersiver VR — Plechatá et al. (2019)
+### Altersunterschiede in immersiver VR (Plechatá et al., 2019)
 
 | Eigenschaft | Wert |
 |---|---|
@@ -109,7 +109,7 @@ Technik allein schafft noch keine produktive Nutzung — erst die Passung zur Be
 
 ---
 
-### Der Proteus-Effekt — Yee & Bailenson (2007)
+### Der Proteus-Effekt (Yee & Bailenson, 2007)
 
 | Eigenschaft | Wert |
 |---|---|

@@ -14,12 +14,12 @@ Gerade für KMU lohnt sich vor einer eigenen Investition der Weg über **kostenl
 |---|---|---|
 | **Jackstädt-Zentrum / Hochschule Flensburg** | Forschung & Transfer zu Digitalisierung, VR und KI im Mittelstand; Projektträger dieses Handbuchs | [hs-flensburg.de](https://hs-flensburg.de) / [jackstaedt-flensburg.de](https://www.jackstaedt-flensburg.de) |
 | **Mittelstand-Digital Zentrum Schleswig-Holstein (MDZ SH)** | Kostenlose VR-Demonstratoren (u. a. Montageplanung, Digitaler Zwilling), Workshops und praxisnahe Erstberatung für SH-KMU | [digitalzentrum-sh.de](https://www.digitalzentrum-sh.de) |
-| **ULD — Unabhängiges Landeszentrum für Datenschutz SH** | Zuständige Datenschutzaufsicht in Kiel; kostenlose Erst- und Vorabberatung zu DSGVO-Fragen (z. B. biometrische VR-Daten, Plattformwahl) | [datenschutzzentrum.de](https://www.datenschutzzentrum.de) |
-| **WTSH — Wirtschaftsförderung und Technologietransfer SH** | Innovationsberatung, Technologietransfer und Orientierung zu betrieblichen Förderprogrammen in Schleswig-Holstein | [wtsh.de](https://wtsh.de) |
-| **IB.SH — Investitionsbank Schleswig-Holstein** | Förderkredite, Digitalisierungs- und Innovationsförderung für mittelständische Betriebe in SH (aktuelle Programmkonditionen direkt prüfen) | [ib-sh.de](https://www.ib-sh.de) |
+| **ULD (Unabhängiges Landeszentrum für Datenschutz SH)** | Zuständige Datenschutzaufsicht in Kiel; kostenlose Erst- und Vorabberatung zu DSGVO-Fragen (z. B. biometrische VR-Daten, Plattformwahl) | [datenschutzzentrum.de](https://www.datenschutzzentrum.de) |
+| **WTSH (Wirtschaftsförderung und Technologietransfer SH)** | Innovationsberatung, Technologietransfer und Orientierung zu betrieblichen Förderprogrammen in Schleswig-Holstein | [wtsh.de](https://wtsh.de) |
+| **IB.SH (Investitionsbank Schleswig-Holstein)** | Förderkredite, Digitalisierungs- und Innovationsförderung für mittelständische Betriebe in SH (aktuelle Programmkonditionen direkt prüfen) | [ib-sh.de](https://www.ib-sh.de) |
 | **Interreg Deutschland–Danmark** | EU-Förderprogramm für grenzüberschreitende Innovations-, Bildungs- und Transferprojekte zwischen SH und Syddanmark | [interreg-de-dk.eu](https://www.interreg-de-dk.eu) |
 | **IHK Schleswig-Holstein / IHK Flensburg** | Digitalisierungsberatung, Unternehmernetzwerke und Fachveranstaltungen in der Region | [ihk.de/schleswig-holstein](https://www.ihk.de/schleswig-holstein) |
-| **WiREG — Wirtschaftsförderung Region Flensburg** | Regionale Anlaufstelle für Innovations- und Förderprojekte im Raum Flensburg / Schleswig-Flensburg | [wireg.de](https://www.wireg.de) |
+| **WiREG (Wirtschaftsförderung Region Flensburg)** | Regionale Anlaufstelle für Innovations- und Förderprojekte im Raum Flensburg / Schleswig-Flensburg | [wireg.de](https://www.wireg.de) |
 | **Mittelstand-Digital Zentrum Hamburg / Bremen** | Ergänzende norddeutsche Demonstratoren zu Handwerk, maritimer Wartung, Onboarding und AR/VR-Assistenzsystemen | [digitalzentrum-hamburg.de](https://digitalzentrum-hamburg.de) |
 
 ---
@@ -27,8 +27,8 @@ Gerade für KMU lohnt sich vor einer eigenen Investition der Weg über **kostenl
 ## Bundesweite Programme, Netzwerke und Verbände
 
 - **Mittelstand-Digital (Netzwerk des Bundes):** Bundesweites, kostenfreies Kompetenznetzwerk mit branchen- und themenspezifischen Demonstratoren für KMU ([mittelstand-digital.de](https://www.mittelstand-digital.de)).
-- **ZIM — Zentrales Innovationsprogramm Mittelstand:** Bundesförderung für anspruchsvolle Forschungs- und Entwicklungsprojekte von KMU (inkl. Kooperationsprojekten mit Hochschulen) ([zim.de](https://www.zim.de)).
-- **Forschungszulage (BSFZ):** Steuerliche Förderung eigener und in Auftrag gegebener F&E-Vorhaben — auch für individuelle VR-/KI-Prototypen prüfbar ([bescheinigung-forschungszulage.de](https://www.bescheinigung-forschungszulage.de)).
+- **ZIM (Zentrales Innovationsprogramm Mittelstand):** Bundesförderung für anspruchsvolle Forschungs- und Entwicklungsprojekte von KMU (inkl. Kooperationsprojekten mit Hochschulen) ([zim.de](https://www.zim.de)).
+- **Forschungszulage (BSFZ):** Steuerliche Förderung eigener und in Auftrag gegebener F&E-Vorhaben, auch für individuelle VR-/KI-Prototypen prüfbar ([bescheinigung-forschungszulage.de](https://www.bescheinigung-forschungszulage.de)).
 - **Bitkom e.V.:** Deutscher Digitalverband mit Studien und Leitfäden zu XR, KI und Datenschutz im Mittelstand ([bitkom.org](https://www.bitkom.org)).
 - **XR Association (XRA) & VRARA:** Internationale Branchenverbände mit Marktberichten, Sicherheits- und Accessibility-Leitfäden ([xra.org](https://xra.org), [thevrara.com](https://www.thevrara.com)).
 

@@ -39,7 +39,7 @@ Die *Unified Theory of Acceptance and Use of Technology* (UTAUT) [@venkatesh2003
 3. **Social Influence:** Wahrgenommene Erwartung relevanter Bezugspersonen (Führungskräfte, Kollegen, Kunden).
 4. **Facilitating Conditions:** Verfügbarkeit technischer Infrastruktur, Support und Schulung im Betrieb.
 
-Moderiert werden diese Effekte durch Alter, Geschlecht, Erfahrung und Freiwilligkeit der Nutzung. Die Erweiterung **UTAUT2** ergänzt unter anderem *Hedonic Motivation* (Freude/Erlebniswert) und *Habit* (Gewohnheit) [@venkatesh2012utaut2] — ein Konstrukt, das angesichts der extrem hohen hedonischen UEQ-S-Werte in unserer empirischen Studie (Kap. 6) für VR besonders erklärungskräftig ist.
+Moderiert werden diese Effekte durch Alter, Geschlecht, Erfahrung und Freiwilligkeit der Nutzung. Die Erweiterung **UTAUT2** ergänzt unter anderem *Hedonic Motivation* (Freude/Erlebniswert) und *Habit* (Gewohnheit) [@venkatesh2012utaut2], ein Konstrukt, das angesichts der extrem hohen hedonischen UEQ-S-Werte in unserer empirischen Studie (Kap. 6) für VR besonders erklärungskräftig ist.
 
 ![Prinzip-Skizze der wissenschaftlichen Wirkungskette: Von technischer Immersion über Präsenzerleben (Place & Plausibility Illusion) und Akzeptanzfaktoren (UTAUT/UTAUT2) zur nachhaltigen Nutzung im Betrieb](assets/charts/utaut_praesenz_modell.svg){#fig-utaut-praesenz fig-alt="Wirkungsmodell von technischer Immersion über Präsenzerleben und UTAUT-Faktoren bis zur betrieblichen VR-Nutzung"}
 
@@ -49,12 +49,12 @@ Moderiert werden diese Effekte durch Alter, Geschlecht, Erfahrung und Freiwillig
 
 ### Place Illusion und Plausibility Illusion
 
-Ein Schlüsselkonzept der VR-Forschung ist das **Präsenzerleben** — das subjektive Gefühl, „wirklich dort zu sein“. Slater unterscheidet zwei komplementäre Illusionen [@slater2016enhancing; @slater2018immersion]:
+Ein Schlüsselkonzept der VR-Forschung ist das **Präsenzerleben**, also das subjektive Gefühl, „wirklich dort zu sein“. Slater unterscheidet zwei komplementäre Illusionen [@slater2016enhancing; @slater2018immersion]:
 
 - **Place Illusion (PI):** Die sensorisch erzeugte Illusion, sich physisch an einem anderen Ort zu befinden (getrieben durch Display-Auflösung, Sichtfeld, Latenz und Tracking-Präzision).
 - **Plausibility Illusion (Psi):** Die Illusion, dass die in der virtuellen Welt ablaufenden Ereignisse und sozialen Reaktionen real und persönlich bedeutsam sind.
 
-Erst das Zusammenspiel beider Illusionen führt dazu, dass Nutzende in VR-Meetings und -Simulationen realistisch reagieren — etwa spontan auf virtuelle Objekte zeigen oder in Verhandlungen emotional engagiert agieren [@slater2018immersion].
+Erst das Zusammenspiel beider Illusionen führt dazu, dass Nutzende in VR-Meetings und -Simulationen realistisch reagieren, etwa spontan auf virtuelle Objekte zeigen oder in Verhandlungen emotional engagiert agieren [@slater2018immersion].
 
 ### Nonverbale Kommunikation, Zoom Fatigue und Avatar-Effekte
 
@@ -78,7 +78,7 @@ KMU adoptieren neue Technologien nach anderen Gesetzmäßigkeiten als Großkonze
 
 Die wissenschaftliche Literatur belegt den Nutzen von VR bislang deutlich stärker für **Training, Simulation und Produktentwicklung** als für alltägliche Büro-Meetings [@wohlgenannt2020virtual; @cipresso2018past]:
 
-- **Training und Bildung:** Eine Metaanalyse von Sitzmann (65 Studien, N = 6.476) zeigt im Mittel **11 % höheres deklaratives Wissen**, **14 % höheres prozedurales Handlungswissen** und **20 % höhere Selbstwirksamkeit** bei simulationsbasierten Trainings gegenüber klassischer Instruktion — wobei Simulationen am besten *ergänzend* zu anderen Lernformen wirken und die Autorin zugleich auf Publikationsverzerrungen (*Publication Bias*) in der Literatur hinweist [@sitzmann2011]. Systematische Reviews im Hochschul- und Weiterbildungsbereich bestätigen hohe Lerneffekte insbesondere für prozedurale, räumliche und sicherheitskritische Kompetenzen [@radianti2020systematic; @teichmann2023vr].
+- **Training und Bildung:** Eine Metaanalyse von Sitzmann (65 Studien, N = 6.476) zeigt im Mittel **11 % höheres deklaratives Wissen**, **14 % höheres prozedurales Handlungswissen** und **20 % höhere Selbstwirksamkeit** bei simulationsbasierten Trainings gegenüber klassischer Instruktion, wobei Simulationen am stärksten *ergänzend* zu anderen Lernformen wirken und die Autorin zugleich auf Publikationsverzerrungen (*Publication Bias*) in der Literatur hinweist [@sitzmann2011]. Systematische Reviews im Hochschul- und Weiterbildungsbereich bestätigen hohe Lerneffekte insbesondere für prozedurale, räumliche und sicherheitskritische Kompetenzen [@radianti2020systematic; @teichmann2023vr].
 - **Industrielles Prototyping:** Berg und Vance dokumentieren in ihrem Industriereview substanzielle Einsparungen bei physischen Prototypen und kürzere Design-Iterationszyklen [@berg2017].
 - **Handel und Customer Experience:** Bonetti et al. sowie Flavián et al. belegen positive Effekte immersiver Visualisierungen auf Kaufentscheidungen, Markenbindung und Produkterleben [@bonetti2018; @flavian2019impact].
 - **Forschungslücke VR-Meetings & KMU-Verhandlungen:** Während Training und Prototyping gut dokumentiert sind, sind komplexe, interessengeleitete Geschäftsmeetings (wie Verhandlungen mit asymmetrischer Information) in VR noch vergleichsweise wenig empirisch erforscht [@grabowski2024metaverse; @slapakova2025vr]. Genau diese Lücke adressiert das eigene Principal-Agent-Experiment (Kap. 6 und Workshop-Teil).
@@ -97,7 +97,7 @@ Dieses Kapitel liefert das theoretische und methodische Fundament für alle Empf
 
 ## Zentrale wissenschaftliche Referenzwerke
 
-### Business & Information Systems Engineering: Virtual Reality — Wohlgenannt, Simons & Stieglitz (2020)
+### Business & Information Systems Engineering: Virtual Reality (Wohlgenannt, Simons & Stieglitz, 2020)
 
 | Eigenschaft | Wert |
 |---|---|
@@ -109,7 +109,7 @@ Dieses Kapitel liefert das theoretische und methodische Fundament für alle Empf
 
 ---
 
-### Systematic Review of Immersive VR in Education — Radianti et al. (2020)
+### Systematic Review of Immersive VR in Education (Radianti et al., 2020)
 
 | Eigenschaft | Wert |
 |---|---|
@@ -117,11 +117,11 @@ Dieses Kapitel liefert das theoretische und methodische Fundament für alle Empf
 | **Quelle** | Radianti et al. (2020), DOI: [10.1016/j.compedu.2019.103778](https://doi.org/10.1016/j.compedu.2019.103778) [@radianti2020systematic] |
 | **Relevanz für WB** | Systematisierung von Design-Elementen, Lernzielen und Evaluationsmethoden in VR-Studien |
 
-**Kernaussage:** Die Analyse zeigt, dass ein erheblicher Teil früher VR-Studien stark technologiegetrieben war und pädagogische bzw. nutzerzentrierte Evaluationsstandards vernachlässigte. Die Autoren leiten klare Empfehlungen für den Einsatz validierter Usability- und Lernerfolgsmetriken ab — eine Leitlinie, der das vorliegende Projekt durch die Kombination aus ATI-S, FMS, UEQ-S, Verhaltensbeobachtung und Interviews folgt.
+**Kernaussage:** Die Analyse zeigt, dass ein erheblicher Teil früher VR-Studien stark technologiegetrieben war und pädagogische bzw. nutzerzentrierte Evaluationsstandards vernachlässigte. Die Autoren leiten klare Empfehlungen für den Einsatz validierter Usability- und Lernerfolgsmetriken ab. Dieser Leitlinie folgt das vorliegende Projekt durch die Kombination aus ATI-S, FMS, UEQ-S, Verhaltensbeobachtung und Interviews.
 
 ---
 
-### User Acceptance of Information Technology (UTAUT) — Venkatesh et al. (2003)
+### User Acceptance of Information Technology / UTAUT (Venkatesh et al., 2003)
 
 | Eigenschaft | Wert |
 |---|---|
@@ -133,7 +133,7 @@ Dieses Kapitel liefert das theoretische und methodische Fundament für alle Empf
 
 ---
 
-### Network and Cluster Analysis of VR Research — Cipresso et al. (2018)
+### Network and Cluster Analysis of VR Research (Cipresso et al., 2018)
 
 | Eigenschaft | Wert |
 |---|---|
@@ -141,4 +141,4 @@ Dieses Kapitel liefert das theoretische und methodische Fundament für alle Empf
 | **Quelle** | Cipresso et al. (2018), DOI: [10.3389/fpsyg.2018.02086](https://doi.org/10.3389/fpsyg.2018.02086) [@cipresso2018past] |
 | **Relevanz für WB** | Historische und thematische Kartierung des gesamten VR-Forschungsfeldes |
 
-**Kernaussage:** Die Netzwerkanalyse belegt den Paradigmenwechsel der VR-Forschung von einer rein ingenieurwissenschaftlichen Hardware-Disziplin hin zu anwendungsorientierter Forschung in Training, Therapie, Kollaboration und Unternehmenspraxis — und bestätigt die Relevanz interdisziplinärer Projekte an der Schnittstelle von Wirtschaft, Psychologie und Informatik.
+**Kernaussage:** Die Netzwerkanalyse belegt den Paradigmenwechsel der VR-Forschung von einer rein ingenieurwissenschaftlichen Hardware-Disziplin hin zu anwendungsorientierter Forschung in Training, Therapie, Kollaboration und Unternehmenspraxis und bestätigt die Relevanz interdisziplinärer Projekte an der Schnittstelle von Wirtschaft, Psychologie und Informatik.

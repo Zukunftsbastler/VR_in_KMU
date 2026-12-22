@@ -14,13 +14,13 @@ Die wichtigsten Begriffe rund um Virtual Reality, Evaluation und betriebliche Ei
 - **Avatar:** Digitale Repräsentation einer realen Person oder eines KI-Agenten in der virtuellen Umgebung (von stilisierten Kopf-Hand-Modellen bis zu fotorealistischen Ganzkörper-Avataren).
 - **CIPD (Coded Interaction and Process Data):** Strukturierte Verhaltens- und Prozesskodierung in VR-Studien (z. B. deiktische Gesten, soziale Zuwendung, technische Störungen).
 - **Cloud-Rendering:** Auslagerung rechenintensiver 3D-Grafikberechnungen auf externe Server, sodass auch mobile Headsets komplexe Modelle (z. B. große CAD-Baugruppen) darstellen können.
-- **Extended Reality (XR):** Überbegriff für das gesamte Kontinuum immersiver Technologien — umfasst Virtual Reality (VR), Augmented Reality (AR) und Mixed Reality (MR).
+- **Extended Reality (XR):** Überbegriff für das gesamte Kontinuum immersiver Technologien; umfasst Virtual Reality (VR), Augmented Reality (AR) und Mixed Reality (MR).
 - **Eye-Tracking:** Sensorische Erfassung von Blickrichtung, Fixationen und Pupillengröße im Headset; ermöglicht *Foveated Rendering* und realistische Avatar-Blicke, ist aber datenschutz- und mitbestimmungssensibel.
 - **FMS (Fast Motion Sickness Scale):** Validierte Ein-Item-Kurzskala (0–20) zur schnellen Erfassung von VR-Übelkeit vor und nach einer Sitzung [@keshavarz2011fms].
 - **Foveated Rendering:** Grafikoptimierung, bei der nur der aktuell vom Auge fokussierte Bildbereich in voller Schärfe gerendert wird, während der periphere Bereich Rechenleistung spart (erfordert Eye-Tracking).
 - **glTF 2.0:** Offener, lizenzfreier Industriestandard für die effiziente Speicherung und Übertragung von 3D-Modellen und -Szenen (oft als „JPEG der 3D-Welt“ bezeichnet).
 - **Haptisches Feedback:** Taktile oder kraftbasierte Rückmeldung (von Controller-Vibration bis zu Force-Feedback-Handschuhen), um virtuelle Objekte spürbar zu machen.
-- **Immersion:** Technisch-objektive Eigenschaft eines VR-Systems (Auflösung, Sichtfeld, Tracking, Audio), die sensorische Abschirmung von der realen Welt erzeugt — Grundlage für subjektive *Präsenz* [@slater2018immersion].
+- **Immersion:** Technisch-objektive Eigenschaft eines VR-Systems (Auflösung, Sichtfeld, Tracking, Audio), die sensorische Abschirmung von der realen Welt erzeugt und die Grundlage für subjektive *Präsenz* bildet [@slater2018immersion].
 - **Inside-Out-Tracking:** Positions- und Bewegungserfassung durch im Headset verbaute Kameras und Sensoren ohne externe Basisstationen; heute Standard für KMU-Headsets.
 - **Interoperabilität:** Fähigkeit verschiedener VR-Headsets, Plattformen und 3D-Werkzeuge, über offene Standards (z. B. OpenXR, glTF) zusammenzuarbeiten.
 - **Latenz (Motion-to-Photon):** Zeitverzögerung zwischen realer Kopfbewegung und aktualisierter Bilddarstellung im Display; Werte unter 20 ms sind entscheidend zur Vermeidung von Motion Sickness.
@@ -38,7 +38,7 @@ Die wichtigsten Begriffe rund um Virtual Reality, Evaluation und betriebliche Ei
 - **Spatial Computing:** Übergreifendes Paradigma (u. a. durch Apple Vision Pro geprägt), bei dem digitale Anwendungen nicht mehr auf 2D-Bildschirme begrenzt sind, sondern räumlich im physischen Umfeld platziert werden.
 - **Standalone-Headset:** Autarkes VR-/MR-Headset mit integriertem Prozessor, Speicher und Akku, das ohne angeschlossenen PC funktioniert.
 - **UEQ-S (User Experience Questionnaire Short):** Validierter 8-Item-Kurzfragebogen zur Messung pragmatischer (Usability) und hedonischer (Erlebniswert) Qualität interaktiver Systeme [@schrepp2017ueqs].
-- **UTAUT / UTAUT2:** *Unified Theory of Acceptance and Use of Technology* — führendes theoretisches Modell zur Erklärung und Prognose betrieblicher Technologieakzeptanz [@venkatesh2003; @venkatesh2012utaut2].
+- **UTAUT / UTAUT2:** *Unified Theory of Acceptance and Use of Technology*, führendes theoretisches Modell zur Erklärung und Prognose betrieblicher Technologieakzeptanz [@venkatesh2003; @venkatesh2012utaut2].
 - **Virtual Reality (VR):** Computergenerierte, vollständig immersive 3D-Umgebung, die typischerweise über ein Head-Mounted Display (HMD) erlebt wird.
 - **VR-Sickness / Motion Sickness / Cybersickness:** Unwohlsein, Schwindel oder Übelkeit durch eine Diskrepanz zwischen visuell wahrgenommener Bewegung und dem menschlichen Gleichgewichtssinn.
-- **WebXR:** Offener Webstandard (W3C), der VR- und AR-Erlebnisse direkt im Browser ohne App-Store-Installation und ohne Herstellerkonto ermöglicht — besonders interessant für selbst gehostete, datenschutzkonforme KMU-Anwendungen.
+- **WebXR:** Offener Webstandard (W3C), der VR- und AR-Erlebnisse direkt im Browser ohne App-Store-Installation und ohne Herstellerkonto ermöglicht. Besonders interessant für selbst gehostete, datenschutzkonforme KMU-Anwendungen.

@@ -12,17 +12,17 @@ Virtual Reality (VR) entwickelt sich dynamisch von einer spezialisierten Einzell
 
 ### 1. Hardware, Optik und Ergonomie
 
-- **Leichtere Formfaktoren & höhere Auflösung:** Pancake-Optiken und Micro-OLED-Displays ermöglichen deutlich kompaktere, leichtere Headsets mit gestochen scharfer Textdarstellung (4K+ pro Auge) — entscheidend für ermüdungsfreies Arbeiten in Meetings und Design-Reviews.
+- **Leichtere Formfaktoren & höhere Auflösung:** Pancake-Optiken und Micro-OLED-Displays ermöglichen deutlich kompaktere, leichtere Headsets mit gestochen scharfer Textdarstellung (4K+ pro Auge). Das ist entscheidend für ermüdungsfreies Arbeiten in Meetings und Design-Reviews.
 - **Konvergenz zu Mixed Reality (MR/XR):** Farb-Passthrough verbindet virtuelle 3D-Objekte nahtlos mit der realen Büro-, Werkstatt- oder Produktionsumgebung. Die frühere harte Grenze zwischen isolierter VR und durchsichtiger AR verschwimmt zu einem kontinuierlichen XR-Spektrum [@flavian2019impact].
-- **Eye-Tracking & Foveated Rendering als neuer Standard:** Integriertes Eye-Tracking senkt die erforderliche Rechenleistung drastisch und ermöglicht realistischere Blickkontakte zwischen Avataren — erhöht jedoch zugleich die Anforderungen an Datenschutz und Mitbestimmung (Kap. 8 & 10).
+- **Eye-Tracking & Foveated Rendering als neuer Standard:** Integriertes Eye-Tracking senkt die erforderliche Rechenleistung drastisch und ermöglicht realistischere Blickkontakte zwischen Avataren, erhöht jedoch zugleich die Anforderungen an Datenschutz und Mitbestimmung (Kap. 8 & 10).
 - **Haptik für Spezialanwendungen:** Haptische Handschuhe und Force-Feedback-Systeme bleiben vorerst ein Nischensegment für industrielle Montage- und Sicherheits-Simulatoren, gewinnen dort aber an Zuverlässigkeit.
 
 ### 2. KI-Integration, 3D-Raumverständnis und automatisierte 3D-Erzeugung
 
-- **KI-Modelle mit echtem 3D-Raumverständnis (*Spatial AI*):** Die jüngste Generation multimodaler Frontier-Modelle (wie z. B. *GPT-6.3 Astra* Ende 2026 und vergleichbare räumlich verstehende Systeme) macht einen qualitativen Sprung beim Verständnis dreidimensionaler Räume, Perspektiven und Objektbeziehungen. Für VR im Mittelstand bedeutet das: Virtuelle Assistenten können künftig nicht nur mitsprechen, sondern tatsächlich **„sehen“ und verstehen**, worauf ein Ingenieur oder Kunde im 3D-Raum zeigt — viele komplexe VR-Konzepte, die 2024 noch an manueller Programmierung scheiterten, werden damit erstmals realistisch umsetzbar.
+- **KI-Modelle mit echtem 3D-Raumverständnis (*Spatial AI*):** Die jüngste Generation multimodaler Frontier-Modelle (wie z. B. *GPT-6.3 Astra* Ende 2026 und vergleichbare räumlich verstehende Systeme) macht einen qualitativen Sprung beim Verständnis dreidimensionaler Räume, Perspektiven und Objektbeziehungen. Für VR im Mittelstand bedeutet das: Virtuelle Assistenten können künftig nicht nur mitsprechen, sondern tatsächlich **„sehen“ und verstehen**, worauf ein Ingenieur oder Kunde im 3D-Raum zeigt. Viele komplexe VR-Konzepte, die 2024 noch an manueller Programmierung scheiterten, werden damit erstmals realistisch umsetzbar.
 - **Lokale KI-Sprach-Avatare ohne Cloud-Zwang:** Parallel reifen leistungsfähige lokale Open-Weights-Modelle (wie im eigenen Workshop II auf Apple Silicon demonstriert, Kap. 6), die wiederholbare Trainings-, Beratungs- und Verhandlungspartner bei **voller DSGVO-Datenhoheit** ermöglichen [@klaue2020beat; @ding2020simulated].
-- **Durchbruch bei der 3D-Inhaltserstellung (3DGS & TRELLIS.2):** Die bisher größte Kostenbremse für KMU — teures manuelles 3D-Modellieren — schmilzt rasant. **3D Gaussian Splatting (3DGS)** verwandelt Handy- oder Drohnenvideos in fotorealistische Räume, während Open-Source-3D-Generatoren wie das stark verbesserte **Microsoft TRELLIS.2** (4-Mrd.-Parameter-Modell auf O-Voxel-Basis) aus einzelnen Produktfotos binnen Sekunden bis unter einer Minute nutzbare 3D-Modelle inklusive realistischer Materialien und Transparenz erzeugen.
-- **Natürlichere Schnittstellen:** Verbessertes Hand-Tracking und robuste Sprachsteuerung reduzieren die Abhängigkeit von komplexen Controllern — besonders wichtig für VR-Einsteiger und Kundenkontakte.
+- **Durchbruch bei der 3D-Inhaltserstellung (3DGS & TRELLIS.2):** Die bisher größte Kostenbremse für KMU (teures manuelles 3D-Modellieren) schmilzt rasant. **3D Gaussian Splatting (3DGS)** verwandelt Handy- oder Drohnenvideos in fotorealistische Räume, während Open-Source-3D-Generatoren wie das stark verbesserte **Microsoft TRELLIS.2** (4-Mrd.-Parameter-Modell auf O-Voxel-Basis) aus einzelnen Produktfotos binnen Sekunden bis unter einer Minute nutzbare 3D-Modelle inklusive realistischer Materialien und Transparenz erzeugen.
+- **Natürlichere Schnittstellen:** Verbessertes Hand-Tracking und robuste Sprachsteuerung reduzieren die Abhängigkeit von komplexen Controllern, was besonders für VR-Einsteiger und Kundenkontakte wichtig ist.
 
 ![Entwicklungspfad 2025–2030: Wie 3DGS, generative 3D-Modelle (TRELLIS.2), räumlich verstehende KI (Spatial AI) und offene Standards die Einstiegshürden für KMU schrittweise senken](assets/charts/xr_ki_konvergenz_radar.svg){#fig-xr-ki-radar fig-alt="Prinzip-Skizze der Konvergenz von XR, 3DGS, TRELLIS.2 und Spatial AI von 2025 bis 2030"}
 
@@ -68,14 +68,14 @@ Die Trendanalyse schützt Sie davor, heute in Auslaufmodelle zu investieren:
 
 ## Schlüsselreferenzen zur Trendeinordnung
 
-### Apple Vision Pro — Spatial Computing als Marktindikator
+### Apple Vision Pro: Spatial Computing als Marktindikator
 
-Mit der Einführung von *Apple Vision Pro* (ab 2024) wurden hochauflösende Micro-OLED-Displays, kombiniertes Eye- und Hand-Tracking sowie Farb-Passthrough als Qualitätsmaßstab etabliert. Für KMU ist das Gerät zum aktuellen Preisniveau (~3.500 €+) nur in ausgewählten Premium- oder Spezialfällen wirtschaftlich — strategisch relevant ist jedoch der **Diffusionsimpuls**: Features der ersten Spatial-Computing-Generation wandern erfahrungsgemäß binnen weniger Jahre in bezahlbare Mittelklasse-Headsets und erhöhen die gesellschaftliche Akzeptanz immersiver Arbeitsmittel.
+Mit der Einführung von *Apple Vision Pro* (ab 2024) wurden hochauflösende Micro-OLED-Displays, kombiniertes Eye- und Hand-Tracking sowie Farb-Passthrough als Qualitätsmaßstab etabliert. Für KMU ist das Gerät zum aktuellen Preisniveau (~3.500 €+) nur in ausgewählten Premium- oder Spezialfällen wirtschaftlich; strategisch relevant ist jedoch der **Diffusionsimpuls**: Features der ersten Spatial-Computing-Generation wandern erfahrungsgemäß binnen weniger Jahre in bezahlbare Mittelklasse-Headsets und erhöhen die gesellschaftliche Akzeptanz immersiver Arbeitsmittel.
 
-### Beschleunigte Digitalisierungsadoption — Dwivedi et al. (2020)
+### Beschleunigte Digitalisierungsadoption (Dwivedi et al., 2020)
 
 Die multidisziplinäre Analyse von Dwivedi et al. dokumentiert am Beispiel der COVID-19-Pandemie, wie externe Rahmenbedingungen und sozialer Einfluss (*Social Influence*) die betriebliche Adoption digitaler Kollaborationswerkzeuge sprunghaft beschleunigen können [@dwivedi2020impact]. Für KMU zeigt dies: Wer grundlegende digitale Kompetenzen und Datenpipelines frühzeitig aufbaut, reduziert seine Anpassungskosten bei künftigen Markt- oder Regulierungsschüben deutlich.
 
-### Konvergenz zu Extended Reality (XR) — Flavián et al. (2019)
+### Konvergenz zu Extended Reality / XR (Flavián et al., 2019)
 
 Flavián, Ibáñez-Sánchez und Orús zeigen, wie VR, AR und MR zu einem einheitlichen Kontinuum (*Extended Reality*) verschmelzen und über *Embodiment*, *Agency* und *Presence* die Kundenerfahrung transformieren [@flavian2019impact]. Für die langfristige KMU-Planung bedeutet dies: Investitionen sollten stets XR-fähig (VR + MR/AR) und plattformoffen gedacht werden.

@@ -6,7 +6,7 @@
 ## Wer / Was / Warum
 
 - **Projekt:** Forschungs- und Transferprojekt *„Produktive Nutzung von Virtual Reality im operativen Geschäft von kleinen und mittleren Unternehmen“* (Akronym: VR-Leitfaden), gefördert durch **LandSH** (FKZ: `III 504-15449/2023`, Titel `0720 - 685 20 MG 06`, Laufzeit 01.01.2024–31.12.2026)
-- **Autoren:** Prof. Dr. Till Albert (Projektleitung & Redaktion), Robin Grebe (gesamte Laufzeit · vollständige Unity-Softwareentwicklung & Empirie) & Phillip Jatzke (1 Jahr, halbe Stelle · operatives Projektmanagement & maßgebliche Framework-Gestaltung) · Dr. Werner Jackstädt-Zentrum für Unternehmertum und Mittelstand, Hochschule Flensburg
+- **Autoren:** Prof. Dr. Till Albert (Projektleitung & Redaktion), Robin Grebe (gesamte Laufzeit · vollständige Unity-Softwareentwicklung & Empirie) & Phillip Jatzke (1 Jahr, halbe Stelle · operatives Projektmanagement & maßgebliche Framework-Gestaltung) · Jackstädt-Zentrum Flensburg, Hochschule Flensburg
 - **Schriftenreihe:** *Flensburger Hefte zu Unternehmertum und Mittelstand*, **Heft Nr. 24** (ISSN 2196-3347)
 - **Ziel:** Publikationsreifes Praxishandbuch für KMU-Entscheider (`www.tillalbert.de/vr-handbuch/` + E-Mail-PDF + 2-Seiten-Executive-Summary)
 - **Lizenz:** CC BY-SA 4.0

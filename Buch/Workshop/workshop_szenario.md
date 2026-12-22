@@ -8,12 +8,12 @@ Dieses Kapitel dokumentiert den konkreten Aufbau, die Spielmechanik, die Stichpr
 
 ## VR-Umgebung und Szenario-Design
 
-Der Workshop bildet eine räumlich verteilte, strategische Verhandlungssituation im Unternehmenskontext ab — formalisiert als **Principal-Agent-Dilemma mit zwei konkurrierenden Agenten** (vgl. das formale Modell im Folgekapitel *Spieltheoretisches Modell*). Die Anwendung wurde eigenständig in **Unity** mit Mehrbenutzer-Synchronisation (**Photon**) für erschwingliche, weit verbreitete Standalone-Headsets (zwei Meta Quest Pro, eine Meta Quest 3; ergänzende Geräteprüfungen erfolgten auch auf Meta Quest 2 und Pico) entwickelt. Damit wurde bewusst getestet, wie weit sich eine für KMU bezahlbare, in Belegschaften zunehmend vertraute Geräteklasse mit eigener Szenenkontrolle und lokalem Master-Client betreiben lässt, statt vollständig von geschlossenen kommerziellen Meeting-Clouds abhängig zu sein.
+Der Workshop bildet eine räumlich verteilte, strategische Verhandlungssituation im Unternehmenskontext ab, formalisiert als **Principal-Agent-Dilemma mit zwei konkurrierenden Agenten** (vgl. das formale Modell im Folgekapitel *Spieltheoretisches Modell*). Die Anwendung wurde eigenständig in **Unity** mit Mehrbenutzer-Synchronisation (**Photon**) für erschwingliche, weit verbreitete Standalone-Headsets (zwei Meta Quest Pro, eine Meta Quest 3; ergänzende Geräteprüfungen erfolgten auch auf Meta Quest 2 und Pico) entwickelt. Damit wurde bewusst getestet, wie weit sich eine für KMU bezahlbare, in Belegschaften zunehmend vertraute Geräteklasse mit eigener Szenenkontrolle und lokalem Master-Client betreiben lässt, statt vollständig von geschlossenen kommerziellen Meeting-Clouds abhängig zu sein.
 
 ### Virtueller Besprechungsraum und Sitzordnung
 
 - **Raumkonzept (Glasbox):** Die Verhandlung findet in einem gläsernen Konferenzraum mit einer großen, schwebenden Ergebniswand statt, auf der aktuelle Runde, verbleibender Timer, Gesamtbudget sowie die öffentlichen Unternehmenskennzahlen beider Vorschläge live angezeigt werden.
-- **Austauschbare Außenumgebung:** Die äußere Kulisse außerhalb der Glasbox ist umschaltbar — etwa von einem modernen **Coworking-Office** (@fig-vr-coworking in Kapitel 6) zu einer futuristischen **Weltraum-/Galaxie-Umgebung** (@fig-ws-galaxy). Dies demonstriert unmittelbar die subjektive Gestaltungsfreiheit virtueller Räume.
+- **Austauschbare Außenumgebung:** Die äußere Kulisse außerhalb der Glasbox ist umschaltbar, etwa von einem modernen **Coworking-Office** (@fig-vr-coworking in Kapitel 6) zu einer futuristischen **Weltraum-/Galaxie-Umgebung** (@fig-ws-galaxy). Dies demonstriert unmittelbar die subjektive Gestaltungsfreiheit virtueller Räume.
 - **Sitzordnung:** Die drei Teilnehmenden sitzen an einem elliptischen Konferenztisch. Der **Prinzipal (CEO)** sitzt am Kopfende des Tisches; die beiden **Agenten** (Abteilungsleitungen) sitzen sich an den Längsseiten gegenüber, jeweils mit privaten Tischeinblendungen für ihre Eingaben und persönlichen Nutzenwerte.
 
 ![Alternative Umgebungskulisse der VR-Verhandlungsplattform: identische Glasbox im Weltraum-/Galaxie-Setting](assets/screenshots/overview_galaxy.jpg){#fig-ws-galaxy fig-alt="Screenshot der Unity-VR-Umgebung mit umschaltbarer Galaxie-Kulisse rund um den gläsernen Konferenzraum"}
@@ -46,7 +46,7 @@ Zwischen dem **13. November und 2. Dezember 2025** wurden **fünf auswertbare Ex
 
 Um akustisches Übersprechen (*Audio Bleed*) zu verhindern und authentische räumliche Distanz herzustellen, wurden die Teilnehmenden für die gesamte VR-Phase in **drei getrennte physische Räume** aufgeteilt:
 
-![Flussdiagramm des 7-Phasen-Ablaufs in Workshop I — von Pre-Assessment und 1:1-Onboarding über den räumlich getrennten VR-Durchlauf bis zum Kurzinterview](assets/charts/workshop_ablauf_7phasen.svg){#fig-ws-ablauf fig-alt="Prozessdiagramm der sieben Durchführungsphasen im VR-Verhandlungsworkshop"}
+![Flussdiagramm des 7-Phasen-Ablaufs in Workshop I (vom Pre-Assessment und 1:1-Onboarding über den räumlich getrennten VR-Durchlauf bis zum Kurzinterview)](assets/charts/workshop_ablauf_7phasen.svg){#fig-ws-ablauf fig-alt="Prozessdiagramm der sieben Durchführungsphasen im VR-Verhandlungsworkshop"}
 
 1. **Vorbereitungsphase:** Begrüßung der Gruppe in einem ruhigen Seminar- oder Büroraum.
 2. **Pre-Assessment:** Einverständniserklärung, Ausfüllen der ATI-Kurzskala (3 Items) [@franke2019ati] sowie der Baseline-Messung auf der Fast Motion Sickness Scale (FMS, Pre) [@keshavarz2011fms].
@@ -61,5 +61,5 @@ Um akustisches Übersprechen (*Audio Bleed*) zu verhindern und authentische räu
 ## Zentrale Beobachtungen aus dem Workshop-Betrieb
 
 - **Spontane räumliche Kommunikation:** Über die Master-Client-Aufzeichnungen ließen sich trotz physischer Trennung regelmäßig natürliche Zeigegesten sowie Kopf- und Körperdrehungen zum jeweils aktiven Sprecher beobachten.
-- **Selektiver Informationsumgang:** Teilnehmende schützten ihre privaten Nutzenpunkte (*Hidden Agenda*) konsequent, sprachen jedoch überraschend offen über ihre Inputvariablen — teils in der irrigen Annahme, der Prinzipal könne diese ohnehin einsehen (vgl. Cheap-Talk-Hypothese H10).
-- **Umgang mit Motion Sickness:** Das sitzende Design minimierte Beschwerden bei der Mehrheit (64 % bzw. 9 von 14 auswertbaren Post-Messungen mit FMS = 0). Eine Person (bereits im Pre-Test mit FMS = 8 vorbelastet) entwickelte jedoch starke Übelkeit (FMS = 20) und hielt aus Pflichtgefühl bis zum Ende durch, ohne die Versuchsleitung zu informieren — ein wichtiger Befund für betriebliche Abbruch- und Check-in-Protokolle (Kap. 6 & 7).
+- **Selektiver Informationsumgang:** Teilnehmende schützten ihre privaten Nutzenpunkte (*Hidden Agenda*) konsequent, sprachen jedoch überraschend offen über ihre Inputvariablen, teils in der irrigen Annahme, der Prinzipal könne diese ohnehin einsehen (vgl. Cheap-Talk-Hypothese H10).
+- **Umgang mit Motion Sickness:** Das sitzende Design minimierte Beschwerden bei der Mehrheit (64 % bzw. 9 von 14 auswertbaren Post-Messungen mit FMS = 0). Eine Person (bereits im Pre-Test mit FMS = 8 vorbelastet) entwickelte jedoch starke Übelkeit (FMS = 20) und hielt aus Pflichtgefühl bis zum Ende durch, ohne die Versuchsleitung zu informieren. Dies ist ein wichtiger Befund für betriebliche Abbruch- und Check-in-Protokolle (Kap. 6 & 7).

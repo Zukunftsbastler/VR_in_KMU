@@ -8,11 +8,11 @@ Das Handbuch wird aus einer einzigen Markdown-Quelle (`Buch/`) mit **Quarto** er
 
 Nach dem Build (`quarto render Buch/`) liegen alle veröffentlichungsfertigen Dateien in:
 
-- **`Buch/_book/`** — Das komplette, 100 % statische Online-Handbuch (HTML, CSS, JS, Suche, Bilder, SVG-Diagramme) **inklusive** `VR-im-Mittelstand-Handbuch.pdf` (direkt über den Download-Button in der Seitenleiste abrufbar).
-- **`Publikation/VR-im-Mittelstand-Handbuch.pdf`** — Kopie des vollständigen Publikations-PDFs (E-Mail-optimiert < 8 MB).
-- **`Publikation/VR-im-Mittelstand-Executive-Summary.pdf`** — Eigenständige 2-seitige Management-Kurzfassung als kompakter E-Mail-Appetizer.
-- **`Publikation/Flensburger_Hefte_Nr24/`** — Versandfertiges Word-Paket (`.docx`) für das Jackstädt-Zentrum (Titelblatt & Impressum, Abstract/Keywords/JEL-Codes sowie vollständiges Manuskript).
-- **`Publikation/EMAIL_VORLAGE.md`** — Fertige Anschreiben für Entscheider, Praxispartner und Netzwerke.
+- **`Buch/_book/`:** Das komplette, 100 % statische Online-Handbuch (HTML, CSS, JS, Suche, Bilder, SVG-Diagramme) **inklusive** `VR-im-Mittelstand-Handbuch.pdf` (direkt über den Download-Button in der Seitenleiste abrufbar).
+- **`Publikation/VR-im-Mittelstand-Handbuch.pdf`:** Kopie des vollständigen Publikations-PDFs (E-Mail-optimiert < 8 MB).
+- **`Publikation/VR-im-Mittelstand-Executive-Summary.pdf`:** Eigenständige 2-seitige Management-Kurzfassung als kompakter E-Mail-Appetizer.
+- **`Publikation/Flensburger_Hefte_Nr24/`:** Versandfertiges Word-Paket (`.docx`) für das Jackstädt-Zentrum Flensburg (Titelblatt & Impressum, Abstract/Keywords/JEL-Codes sowie vollständiges Manuskript).
+- **`Publikation/EMAIL_VORLAGE.md`:** Fertige Anschreiben für Entscheider, Praxispartner und Netzwerke.
 
 ---
 
@@ -43,4 +43,4 @@ Die Auswertungen beider Workshops (2025 & 2026) sind bereits vollständig integr
    ```bash
    python3 scripts/build_publication.py
    ```
-3. Inhalt von `Buch/_book/` erneut nach `www.tillalbert.de/vr-handbuch/` hochladen — fertig!
+3. Inhalt von `Buch/_book/` erneut nach `www.tillalbert.de/vr-handbuch/` hochladen. Fertig!

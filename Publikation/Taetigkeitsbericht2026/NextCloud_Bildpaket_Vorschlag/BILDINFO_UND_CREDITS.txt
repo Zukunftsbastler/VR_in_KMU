@@ -1,0 +1,132 @@
+BILDMATERIAL & CREDITS FÜR KERSTINS NEXTCLOUD-ORDNER (TÄTIGKEITSBERICHT JZF 2026)
+=================================================================================
+NextCloud-Zielordner: https://nextcloud.hs-flensburg.de/nextcloud/index.php/s/w5Lw8FDqiwKdLd3
+Ansprechpartnerin Grafik/Fotos: stefanie.jordt@hs-flensburg.de
+
+1. Unterordner: 01_VR_Leitfaden (BEREITS VOLLSTÄNDIG BEFÜLLT & DRUCKFÄHIG)
+---------------------------------------------------------------------------
+- prinzip_vr_entscheidung_kmu.png (300 DPI) + prinzip_vr_entscheidung_kmu.svg (Vektor)
+  Beschreibung: Entscheidungsprinzip des VR-Leitfadens für KMU: Aus drei
+  Vorab-Filtern (3D-Mehrwert, wirtschaftliche Tragfähigkeit, lokale/DSGVO-konforme
+  Hardware) folgen klare Empfehlungen von „Investieren“ über „Gezielt testen“
+  bis „Abwarten“.
+  Credits: Prof. Dr. Till Albert / Jackstädt-Zentrum Flensburg.
+
+- cover.jpg
+  Beschreibung: Buchcover des zum Projektabschluss erschienenen Praxishandbuchs
+  „VR im Mittelstand: Investieren oder abwarten?“ (Flensburger Hefte Nr. 24).
+  Credits: Jackstädt-Zentrum Flensburg / Hochschule Flensburg.
+
+- overview_coworking.jpg
+  Beschreibung: Einblick in den eigenständig in Unity entwickelten virtuellen
+  Verhandlungsraum (Glasbox im Coworking-Office) im VR-Labor des JZF.
+  Credits: Robin Grebe / Jackstädt-Zentrum Flensburg.
+
+- ots_principal.jpg
+  Beschreibung: Perspektive am virtuellen Verhandlungstisch mit Avataren und
+  Live-Kennzahlen während der experimentellen VR-Verhandlungsstudien.
+  Credits: Robin Grebe / Jackstädt-Zentrum Flensburg.
+
+- workshop_vergleich_2025_2026.png
+  Beschreibung: Jahrgangsvergleich der beiden VR-Verhandlungsstudien (Workshop I
+  2025 mit menschlichem Prinzipal vs. Workshop II 2026 mit KI-Prinzipal).
+  Credits: Jackstädt-Zentrum Flensburg / Hochschule Flensburg.
+
+- MacStudio.jpg
+  Beschreibung: Lokaler Apple Mac Studio im Praxiseinsatz am Jackstädt-Zentrum
+  Flensburg als erschwingliche KMU-Referenzhardware für datensparsame, lokale
+  VR- und KI-Prozesse.
+  Credits: Prof. Dr. Till Albert / Jackstädt-Zentrum Flensburg.
+
+2. Unterordner: 02_Jugend_Forscht_2026 (PRINZIPGRAFIK DRUCKFÄHIG; FOTO ALS JPG ERGÄNZEN)
+---------------------------------------------------------------------------
+- prinzip_jugend_forscht_ki_projekte.png (300 DPI) + prinzip_jugend_forscht_ki_projekte.svg (Vektor)
+  Beschreibung: Systemprinzip der beiden betreuten und prämierten Jugend-forscht-
+  Projekte 2026 im Fachgebiet Mathematik/Informatik: Wearable-Sensorik mit Deep
+  Learning („Tennisanalyse mit KI“, 1. Preis) sowie KI-gestützter MAPE-K-Regelkreis
+  mit Human-in-the-loop-Sicherheitsstufe („Self-healing networks“, 2. Preis).
+  Credits: Prof. Dr. Till Albert / Jackstädt-Zentrum Flensburg.
+
+- Optional: Wettbewerbsfoto vom 5. März 2026 (Phänomenta Flensburg) hier als JPG ablegen.
+  Beschreibung: Preisverleihung beim Regionalwettbewerb Jugend forscht am 5. März 2026
+  in der Phänomenta Flensburg (ausgerichtet von Phänomenta und Hochschule Flensburg).
+  Credits: Prof. Dr. Till Albert / privat (oder Fotograf*in eintragen).
+
+3. Unterordner: 03_KI_Lehre_und_TillAlbert_de (ZWEI PRINZIPGRAFIKEN DRUCKFÄHIG; FOTOS OPTIONAL)
+---------------------------------------------------------------------------
+- prinzip_ki_lehre_zweistufig.png (300 DPI) + prinzip_ki_lehre_zweistufig.svg (Vektor)
+  Beschreibung: Zweistufiges Lehrprinzip für KI in der Hochschullehre: Lokale
+  Lehrproduktion nach dem Grundsatz „Policies statt Prompts“ (u. a. mit Sylabary)
+  speist modulübergreifende Videoreihen, die flexibel in fünf Bachelor- und
+  Mastermodule eingebunden werden.
+  Credits: Prof. Dr. Till Albert / Jackstädt-Zentrum Flensburg.
+
+- prinzip_offene_ki_experimente.png (300 DPI) + prinzip_offene_ki_experimente.svg (Vektor)
+  Beschreibung: Transferprinzip der offenen Plattform www.TillAlbert.de: Offene
+  Verwaltungs-, Kataster- und Kulturdaten sowie akademische Konzepte werden über
+  lokale und transparente Prototypen (u. a. „Flensburg Zeitsprung“, FutureForge,
+  Sylabary, Project Ludos) für Region, Lehre und Mittelstand erlebbar gemacht.
+  Credits: Prof. Dr. Till Albert / Jackstädt-Zentrum Flensburg.
+
+- Optionales Porträtfoto: /Users/macadmin/tillalbert.de/Till-400x600.jpg
+  Beschreibung: Prof. Dr. Till Albert (Hochschule Flensburg / Jackstädt-Zentrum Flensburg).
+  Credits: [Bitte Fotograf*in / Prof. Dr. Till Albert eintragen]
+- Optionale Modellaufnahme „Flensburg Zeitsprung“: z. B. strasse_1825.jpg und strasse_2025.jpg
+  aus /Users/macadmin/Games/FjordBrawler/Praesentation_Rotary/bilder/
+  Beschreibung: Virtuelle Rekonstruktion der Flensburger Altstadt von 1825 aus offenen
+  Verwaltungs- und Kulturdaten im Browser-Experiment „Flensburg Zeitsprung“.
+  Credits: Prof. Dr. Till Albert (eigene Modellaufnahmen).
+
+4. Unterordner: 04_Nordischer_Abend_2026 (VOLLSTÄNDIG BEFÜLLT & DRUCKFÄHIG)
+---------------------------------------------------------------------------
+- prinzip_nordischer_abend_ki_grenzregion.png (300 DPI) + prinzip_nordischer_abend_ki_grenzregion.svg (Vektor)
+  Beschreibung: Themenarchitektur des 14. Nordischen Abends für Wissenschaft und
+  Wirtschaft am 19. November 2026 („Künstliche Intelligenz verbindet“): Die vier
+  gastgebenden Institutionen aus Deutschland und Dänemark verbinden Impulse aus
+  Industrie, Robotik (RobOdin) und Pflege (Care-AI) in der Podiumsdiskussion
+  „Wer arbeitet, wer pflegt?“.
+  Credits: Prof. Dr. Till Albert / Jackstädt-Zentrum Flensburg.
+
+- nordischer_abend_2026_11_19_podium.jpg (freigestellt, druckfähiges JPG)
+  Beschreibung: Podiumsrunde beim 14. Nordischen Abend für Wissenschaft und
+  Wirtschaft am 19. November 2026 im Strandhotel Glücksburg (u. a. mit Prof. Dr.
+  Till Albert, Jørgen Mads Clausen, Prof. Dr. Annina Neumann und Christina Bober).
+  Credits: [Bitte Fotograf*in / Pressestelle Hochschule Flensburg eintragen]
+
+- nordischer_abend_2026_11_19_saal.jpg (freigestellt, druckfähiges JPG)
+  Beschreibung: Rund 100 Gäste aus Wirtschaft, Wissenschaft, Politik und
+  Gesellschaft beim 14. Nordischen Abend für Wissenschaft und Wirtschaft am
+  19. November 2026 im Strandhotel Glücksburg.
+  Credits: [Bitte Fotograf*in / Pressestelle Hochschule Flensburg eintragen]
+
+5. Unterordner: 05_Vortraege_2026 (VOLLSTÄNDIG BEFÜLLT & DRUCKFÄHIG)
+---------------------------------------------------------------------------
+- prinzip_vortraege_wissenstransfer_2026.png (300 DPI) + prinzip_vortraege_wissenstransfer_2026.svg (Vektor)
+  Beschreibung: Überblick über vier öffentliche Vortrags- und Dialogformate 2026
+  in Flensburg und Glücksburg (Gelehrte Gläser am 30.06., Rotary Club Flensburg
+  am 09.11., 14. Nordischer Abend am 19.11. und Phänomenta „KI und Handwerk“ am
+  23.11.2026) entlang des gemeinsamen Transferprinzips.
+  Credits: Prof. Dr. Till Albert / Jackstädt-Zentrum Flensburg.
+
+- gelehrte_glaeser_2026_06_30.jpg
+  Beschreibung: Öffentlicher Vortrag „Die Kunst der produktiven Zeitverschwendung“
+  von Prof. Dr. Till Albert im Rahmen der Reihe „Gelehrte Gläser“ am 30. Juni 2026
+  im Käte-Lassen-Hof (Pizza Renate) in Flensburg.
+  Credits: [Bitte Fotograf*in / CIVU bzw. Hochschule Flensburg eintragen]
+
+- ki_im_handwerk_2026_11_23_buehne.jpg
+  Beschreibung: Gemeinsamer Praxisvortrag „KI und Handwerk“ im Rahmen der Reihe
+  „Flensburger Winterzeit“ (Rotary Club Flensburg) am 23. November 2026 in der
+  Phänomenta Flensburg, u. a. mit Digitalminister Dirk Schrödter (links),
+  Prof. Dr. Till Albert und Leander Messerschmidt-Lühr (Malerei Ottens).
+  Credits: [Bitte Fotograf*in / Rotary Club Flensburg bzw. Malerei Ottens eintragen]
+
+- ki_im_handwerk_2026_11_23_vortrag.jpg
+  Beschreibung: Prof. Dr. Till Albert während des Vortrags „KI und Handwerk“
+  am 23. November 2026 in der Phänomenta Flensburg.
+  Credits: [Bitte Fotograf*in / Rotary Club Flensburg bzw. Malerei Ottens eintragen]
+
+- ki_im_handwerk_2026_11_23_gruppe.jpg
+  Beschreibung: Referenten und Mitwirkende nach dem Abendvortrag „KI und Handwerk“
+  am 23. November 2026 in der Phänomenta Flensburg.
+  Credits: [Bitte Fotograf*in / Rotary Club Flensburg bzw. Malerei Ottens eintragen]

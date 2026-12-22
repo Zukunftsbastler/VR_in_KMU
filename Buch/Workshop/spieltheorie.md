@@ -267,7 +267,7 @@ Da die Persona-Typen privat sind, liegt ein Spiel mit unvollständiger Informati
 Das stochastische Spielende mit Fortsetzungswahrscheinlichkeit $P(t) = \frac{1}{t-2}$ für $t \geq 3$ erzeugt effektiv eine unendliche Horizont-Situation in den frühen Runden. Das Folk Theorem besagt, dass unter diesen Bedingungen ein breites Spektrum an kooperativen und nicht-kooperativen Gleichgewichten möglich ist. Konkret: Reputationsaufbau durch den Principal (oder durch Agenten) ist als Gleichgewichtsstrategie rationalisierbar.
 
 **Typ 3: Relative Performance Evaluation (Holmström 1982)**
-Da beide Agenten ihre Allokation dem Principal präsentieren und der Principal eine wählt, entsteht automatisch ein Vergleichsmechanismus — der Principal nutzt Agenten B als relativen Maßstab für Agenten A und umgekehrt. Dies eliminiert gemeinsame Schocks und erhöht Anreizintensität.
+Da beide Agenten ihre Allokation dem Principal präsentieren und der Principal eine wählt, entsteht automatisch ein Vergleichsmechanismus: Der Principal nutzt Agenten B als relativen Maßstab für Agenten A und umgekehrt. Dies eliminiert gemeinsame Schocks und erhöht die Anreizintensität.
 
 ---
 
@@ -277,78 +277,78 @@ Der folgende Hypothesenkatalog leitet aus der spieltheoretischen Literatur sowie
 
 ### Cluster I: Wiederholtes Spiel und Reputationsaufbau
 
-**H1 — Folk-Theorem-Kooperation** *(Fudenberg & Maskin, 1986)*
+**H1: Folk-Theorem-Kooperation** *(Fudenberg & Maskin, 1986)*
 > In einem wiederholten Spiel mit stochastischem Ende und hinreichend hoher Fortsetzungswahrscheinlichkeit sollten kooperative Strategien auf dem Gleichgewichtspfad erscheinen. Konkreter: Der Anteil von Allokationsvorschlägen, die die Unternehmensperformance maximieren (statt private Nutzen), sollte mit zunehmender Rundenzahl steigen.
 
-**H2 — Reputation durch sequentielle Signale** *(Kreps & Wilson, 1982)*
+**H2: Reputation durch sequentielle Signale** *(Kreps & Wilson, 1982)*
 > Sowohl Principal als auch Agenten können durch frühes strategisches Verhalten Reputation aufbauen. Vorhersage: Agenten, die in Runde 1 einen unternehmensdienlichen Vorschlag machen (auch auf Kosten ihrer Persona), werden in späteren Runden bevorzugt ausgewählt und sichern sich damit höhere Gesamtpunkte.
 
-**H3 — Kein vollständiges Backward Induction** *(Selten, 1978 — Chain Store Paradox)*
+**H3: Kein vollständiges Backward Induction** *(Selten, 1978, Chain Store Paradox)*
 > Bei endlichen Spielen mit vollständiger Rationalität würde Backward Induction Kooperation ausschließen. Das stochastische Spielende verhindert diesen Mechanismus: Teilnehmer können die letzte Runde nicht sicher identifizieren und spielen deshalb nicht-defizierende Strategien noch in späten Runden.
 
 ---
 
 ### Cluster II: Drei Spieler und Moral Hazard
 
-**H4 — Relative Performance Evaluation** *(Holmström, 1982 — Moral Hazard in Teams)*
+**H4: Relative Performance Evaluation** *(Holmström, 1982, Moral Hazard in Teams)*
 > Mit zwei konkurrierenden Agenten verwendet der Principal implizit eine relative Performance Evaluation: Er wählt den Agenten, dessen Vorschlag besser zur eigenen (unbekannten) Zielfunktion passt. Vorhersage: Agenten werden nicht nur die Unternehmensperformance optimieren, sondern auch versuchen, den Vorschlag des Gegners zu antizipieren und zu übertreffen (strategischer Wettbewerb).
 
-**H5 — Adverse Selection durch Personas** *(Demski & Sappington, 1984)*
+**H5: Adverse Selection durch Personas** *(Demski & Sappington, 1984)*
 > Die zufällig zugewiesenen Personas erzeugen heterogene Typen (unterschiedliche private Nutzenfunktionen). Der Principal kann Typen ex ante nicht beobachten. Vorhersage: Agenten mit stark divergierenden Personas vom Unternehmensinteresse werden systematisch abgewählt; dieser Selektionseffekt verändert die Allokationsmuster über Runden.
 
-**H6 — Koalitionsbildung gegen den Principal** *(Gamson, 1961)*
+**H6: Koalitionsbildung gegen den Principal** *(Gamson, 1961)*
 > In Dreiparteienverhandlungen ist Koalitionsbildung eine häufige Strategie, wenn zwei Parteien gemeinsame Interessen gegen eine dritte haben. Vorhersage: Wenn der Principal aus Sicht beider Agenten systematisch unfair alloziert, sollten Agenten implizite Koalitionsstrategien entwickeln (z. B. ähnliche Allokationsvorschläge, gegenseitige Unterstützung in verbaler Kommunikation).
 
 ---
 
 ### Cluster III: Zeitdruck und kognitive Belastung
 
-**H7 — Zeitdruck und Entscheidungsqualität** *(Carnevale & Lawler, 1986; Stuhlmacher et al., 1998)*
+**H7: Zeitdruck und Entscheidungsqualität** *(Carnevale & Lawler, 1986; Stuhlmacher et al., 1998)*
 > Zeitdruck führt zu vereinfachten Heuristiken. Mit 3–5 Minuten pro Runde und vier Inputvariablen mit unbekannten nichtlinearen Transformationen ist die kognitive Last hoch. Vorhersage: Agenten fokussieren systematisch auf 1–2 Variablen statt alle vier zu optimieren; Allokationsstrategien werden über Runden stereotyper (Anchoring-Effekt auf Vorrundenallokation).
 
-**H8 — Zeitdruck und distributive Verhandlung** *(Pruitt & Kim, 1994)*
+**H8: Zeitdruck und distributive Verhandlung** *(Pruitt & Kim, 1994)*
 > Unter Zeitdruck tendieren Verhandlungsführer zu distributiven Strategien (Kuchenteilung statt Kuchenwachstum). Vorhersage: Je näher an der Rundengrenze ein Vorschlag eingereicht wird, desto stärker orientiert er sich am privaten Nutzen des Agenten, weniger an der Unternehmensperformance.
 
-**H9 — Kognitiver Overload durch nichtlineare Transformationen** *(Sweller, 1988 — Cognitive Load Theory)*
+**H9: Kognitiver Overload durch nichtlineare Transformationen** *(Sweller, 1988, Cognitive Load Theory)*
 > Nichtlineare und unbekannte Transformationsfunktionen erhöhen den intrinsischen kognitiven Load stark. Vorhersage: Teilnehmer werden die Inputs als Black Box behandeln und Allokationsstrategien durch Trial-and-Error oder soziales Lernen (Beobachtung der Outputs anderer) entwickeln, statt analytisch zu optimieren.
 
 ---
 
 ### Cluster IV: Informationsasymmetrie und Cheap Talk
 
-**H10 — Cheap-Talk-Signaling** *(Crawford & Sobel, 1982)*
+**H10: Cheap-Talk-Signaling** *(Crawford & Sobel, 1982)*
 > Wenn Agenten private Information haben (Persona/Nutzenfunktion) und über einen verbalen Kommunikationskanal verfügen, entsteht Cheap Talk. Vorhersage: Agenten werden verbale Hinweise auf ihre Präferenzen geben, die strategisch verzerrt sind; der Principal lernt, diese Signale zu diskontieren. Über Runden sollte die Signaldichte abnehmen, wenn der Principal als misstrauisch wahrgenommen wird.
 
-**H11 — Hidden-Information-Problem und Signalgleichgewicht** *(Akerlof, 1970; Spence, 1973)*
+**H11: Hidden-Information-Problem und Signalgleichgewicht** *(Akerlof, 1970; Spence, 1973)*
 > Agenten mit hohem privatem Nutzen relativ zum Unternehmensinteresse (hohe Agenda-Divergenz) werden diesen Typ zu verschleiern suchen. Vorhersage: Agenten mit stark von der Unternehmensperformance abweichenden Personas zeigen weniger transparente Allokationsbegründungen und mehr strategische Ambiguität in der verbalen Kommunikation.
 
 ---
 
 ### Cluster V: Soziale Präferenzen und Vertrauen
 
-**H12 — Reziprozität und Vertrauensaufbau** *(Berg, Dickhaut & McCabe, 1995)*
+**H12: Reziprozität und Vertrauensaufbau** *(Berg, Dickhaut & McCabe, 1995)*
 > Wenn der Principal in einer frühen Runde einen Vorschlag eines Agenten wählt und dieser Vorschlag die Unternehmensperformance verbessert, baut sich gegenseitiges Vertrauen auf. Vorhersage: Wiederholte Auswahl desselben Agenten sollte über Runden hinweg kooperativeres Verhalten dieses Agenten erzeugen (Reziprozitätsspirale).
 
-**H13 — Inequity Aversion** *(Fehr & Schmidt, 1999)*
+**H13: Inequity Aversion** *(Fehr & Schmidt, 1999)*
 > Agenten, die wiederholt abgewählt werden, empfinden Ungerechtigkeit. Vorhersage: Wiederholt abgewählte Agenten zeigen in späteren Runden aggressivere Allokationsvorschläge oder Verweigerungsverhalten (Sabotage durch extreme Allokationen), die das Gesamtergebnis verschlechtern.
 
-**H14 — Bounded Rationality und Satisficing** *(Simon, 1955)*
+**H14: Bounded Rationality und Satisficing** *(Simon, 1955)*
 > Keine der Versuchspersonen ist in der Lage, die optimale Allokation zu berechnen. Vorhersage: Allokationsentscheidungen orientieren sich nicht am Optimum, sondern an einem satisfizierenden Schwellenwert; Entscheidungen verbessern sich mit Erfahrung (spätere Runden) nur geringfügig.
 
 ---
 
 ### Cluster VI: VR-spezifische Effekte
 
-**H15 — Proteus-Effekt und Avatar-Verhalten** *(Yee & Bailenson, 2007)*
+**H15: Proteus-Effekt und Avatar-Verhalten** *(Yee & Bailenson, 2007)*
 > Avatare beeinflussen das Verhalten ihrer Nutzer. Vorhersage: Teilnehmer, die im VR-Experiment einen dominanten Rang (Principal/CEO) einnehmen, verhalten sich selbstbewusster und treffen konfidentere Entscheidungen als in einer realen oder videobasierten Verhandlung; der Avatar-Typ moduliert Verhandlungsintensität.
 
-**H16 — Erhöhte soziale Präsenz durch VR** *(Short, Williams & Christie, 1976)*
+**H16: Erhöhte soziale Präsenz durch VR** *(Short, Williams & Christie, 1976)*
 > VR-Umgebungen mit 3D-Avataren und räumlichem Audio erzeugen höhere soziale Präsenz als Text- oder Videokonferenz. Vorhersage: Die Wettbewerbsdynamik zwischen den Agenten sollte emotional intensiver erlebt werden als in einem entsprechenden Online-Experiment; qualitative Berichte sollten stärkeres Involvement zeigen.
 
-**H17 — Media Richness und Kommunikationsqualität** *(Daft & Lengel, 1986)*
+**H17: Media Richness und Kommunikationsqualität** *(Daft & Lengel, 1986)*
 > VR bietet durch Avatar-Gestik, räumliche Nähe und synchrone Kommunikation eine höhere „Information Richness" als Textkanal oder 2D-Video. Vorhersage: Missverständnisse über Verhandlungsintentionen sollten in VR seltener auftreten als in textbasierten Vergleichsstudien; verbale und nonverbale Signale verstärken sich gegenseitig.
 
-**H18 — Immersion und Entscheidungsqualität** *(Ding, Brinkman & Neerincx, 2020)*
+**H18: Immersion und Entscheidungsqualität** *(Ding, Brinkman & Neerincx, 2020)*
 > VR-Immersion steigert Engagement und Self-Efficacy in Verhandlungsszenarien. Vorhersage: Teilnehmer mit höherem Immersionserleben (gemessen per UEQ-S hedonischer Subskala) zeigen aktivere Verhandlungsstrategien und höhere Entscheidungsqualität als Teilnehmer mit niedrigerem Immersionserleben.
 
 ---
@@ -390,7 +390,7 @@ Die qualitative Triangulation liefert eine belastbare erste Evidenz für zentral
 
 **Vorhersage:** Kooperationsanteil steigt mit Rundenzahl.
 
-**Beobachtung:** Qualitative Berichte zeigen, dass Flow-Phasen (gruppenspezifisches Engagement) erst ab Runde 2–3 einsetzten. In Gruppe 3 entstand ab Runde 2 eine ausgeprägte Wettbewerbsorientierung der Agenten gegenüber dem Principal — dies ist konsistent mit der Folk-Theorem-Vorhersage, wenngleich Wettbewerb statt Kooperation dominierte. Gruppe 5 zeigte CEO-zentriertes strategisches Handeln in späten Runden — kongruent mit Reputationsaufbau (H2).
+**Beobachtung:** Qualitative Berichte zeigen, dass Flow-Phasen (gruppenspezifisches Engagement) erst ab Runde 2–3 einsetzten. In Gruppe 3 entstand ab Runde 2 eine ausgeprägte Wettbewerbsorientierung der Agenten gegenüber dem Principal; dies ist konsistent mit der Folk-Theorem-Vorhersage, wenngleich Wettbewerb statt Kooperation dominierte. Gruppe 5 zeigte CEO-zentriertes strategisches Handeln in späten Runden, kongruent mit Reputationsaufbau (H2).
 
 **Fazit:** H1/H2 partiell bestätigt für Gruppen 3 und 5; kein eindeutiger Trend über alle Gruppen.
 
@@ -410,7 +410,7 @@ Die qualitative Triangulation liefert eine belastbare erste Evidenz für zentral
 
 **Vorhersage:** Agenten fokussieren auf 1–2 Variablen; Allokationen werden über Runden stereotyper.
 
-**Beobachtung:** Die Fragen an die Versuchsleitung betrafen überwiegend die Simulationsmechanik (Inputs/Outputs), nicht die VR-Hardware. Die UEQ-S-Subskala „Übersichtlichkeit" zeigte mit SD=1,79 die höchste Streuung aller Items — ein direkter Indikator für kognitive Überforderung durch die Simulationsvariablen. Qualitative Berichte dokumentieren Confusion über Kausalzusammenhänge.
+**Beobachtung:** Die Fragen an die Versuchsleitung betrafen überwiegend die Simulationsmechanik (Inputs/Outputs), nicht die VR-Hardware. Die UEQ-S-Subskala „Übersichtlichkeit" zeigte mit SD=1,79 die höchste Streuung aller Items, ein direkter Indikator für kognitive Überforderung durch die Simulationsvariablen. Qualitative Berichte dokumentieren Confusion über Kausalzusammenhänge.
 
 **Fazit:** H9 (kognitiver Overload durch nichtlineare Transformationen) klar bestätigt. H7 (Heuristiken unter Zeitdruck) plausibel, aber ohne Allokationsdaten nicht quantifizierbar.
 

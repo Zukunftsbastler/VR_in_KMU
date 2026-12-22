@@ -78,8 +78,8 @@
   [*Design-Reviews & Virtuelles Prototyping*], [#text(fill: teal, weight: "bold")[Jetzt pilotieren]], [5–25 T€], [Vorhandene 3D/CAD-Daten, teure Mock-ups, verteilte Kunden/Ingenieure],
   [*Kundenpräsentation & 360°-Showrooms*], [#text(fill: navy-mid, weight: "bold")[Selektiv sinnvoll]], [3–15 T€], [Maßgefertigte/große Produkte (Küchen, Bäder, Boote, Anlagen), weniger Reklamationen],
   [*Strategie- & Kreativ-Workshops (3–8 P.)*], [#text(fill: amber, weight: "bold")[Bei Bedarf testen]], [3–10 T€], [Räumlich verteilte Teams mit Fokus-Bedarf; VR *ergänzt* Video-Calls],
-  [*Routine- & Status-Meetings*], [#text(fill: rgb("#B91C1C"), weight: "bold")[Abwarten / Nein]], [—], [Rüstzeit, fehlende Mimik und Hardware-Hürde überwiegen den Nutzen],
-  [*Vertrauliche Beratung auf Meta Quest*], [#text(fill: rgb("#B91C1C"), weight: "bold")[Nicht empfohlen]], [—], [US-Cloud-/Biometrie-Risiken kollidieren mit DSGVO & § 203 StGB → Alternativen nutzen],
+  [*Routine- & Status-Meetings*], [#text(fill: rgb("#B91C1C"), weight: "bold")[Abwarten / Nein]], [–], [Rüstzeit, fehlende Mimik und Hardware-Hürde überwiegen den Nutzen],
+  [*Vertrauliche Beratung auf Meta Quest*], [#text(fill: rgb("#B91C1C"), weight: "bold")[Nicht empfohlen]], [–], [US-Cloud-/Biometrie-Risiken kollidieren mit DSGVO & § 203 StGB → Alternativen nutzen],
 )
 
 #v(6pt)
@@ -132,7 +132,7 @@ VR-Headsets verarbeiten hochsensible biometrische Signale (Bewegung, Stimme, ggf
   inset: 8pt,
 )[
   #set text(size: 8.5pt)
-  #text(weight: "bold", fill: amber)[Betriebsrat (§ 87 Abs. 1 Nr. 6 BetrVG) & Hygiene:] Bereits die *objektive Eignung* zur Leistungs- oder Verhaltenskontrolle löst Mitbestimmung aus — bestehende IT-Rahmenvereinbarungen vorab prüfen und Eye-Tracking/Aufzeichnungen deaktiviert lassen. Für geteilte Headsets sind abwischbare PU-/Silikon-Polster und alkoholfreie Desinfektion bzw. UV-C-Boxen Pflicht.
+  #text(weight: "bold", fill: amber)[Betriebsrat (§ 87 Abs. 1 Nr. 6 BetrVG) & Hygiene:] Bereits die *objektive Eignung* zur Leistungs- oder Verhaltenskontrolle löst Mitbestimmung aus. Bestehende IT-Rahmenvereinbarungen sollten vorab geprüft und Eye-Tracking sowie Aufzeichnungen deaktiviert gelassen werden. Für geteilte Headsets sind abwischbare PU-/Silikon-Polster und alkoholfreie Desinfektion bzw. UV-C-Boxen Pflicht.
 ]
 
 #v(8pt)
@@ -144,7 +144,7 @@ VR-Headsets verarbeiten hochsensible biometrische Signale (Bewegung, Stimme, ggf
   gutter: 10pt,
   [
     #set text(size: 8.6pt)
-    *1. Engpass vor Technologie:* Starten Sie bei einem konkreten Problem (z. B. teure Mock-ups, lange Einarbeitung, Reisekosten) — nicht beim Wunsch nach „VR-Image“. \
+    *1. Engpass vor Technologie:* Starten Sie bei einem konkreten Problem (z. B. teure Mock-ups, lange Einarbeitung, Reisekosten) und nicht beim Wunsch nach „VR-Image“. \
     #v(4pt)
     *2. Kostenlos testen vor dem Kauf:* Nutzen Sie Demonstratoren des *Mittelstand-Digital Zentrums Schleswig-Holstein (MDZ SH)* oder Hochschulkooperationen. \
     #v(4pt)

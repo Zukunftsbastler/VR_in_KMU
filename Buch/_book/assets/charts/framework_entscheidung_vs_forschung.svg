@@ -6,7 +6,7 @@
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-12-22T11:53:42.789072</dc:date>
+    <dc:date>2026-12-22T13:01:31.082437</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -40,7 +40,7 @@ Q 16.925143 119.339146 16.925143 127.457817
 L 16.925143 205.600027 
 Q 16.925143 213.718698 25.569714 213.718698 
 z
-" clip-path="url(#p0f1c0a87bf)" style="fill: #f8fafc; stroke: #102a43; stroke-width: 1.4; stroke-linejoin: miter"/>
+" clip-path="url(#paa6cc84df9)" style="fill: #f8fafc; stroke: #102a43; stroke-width: 1.4; stroke-linejoin: miter"/>
    </g>
    <g id="patch_3">
     <path d="M 25.569714 297.442495 
@@ -53,37 +53,37 @@ Q 16.925143 230.463458 16.925143 238.582129
 L 16.925143 289.323824 
 Q 16.925143 297.442495 25.569714 297.442495 
 z
-" clip-path="url(#p0f1c0a87bf)" style="fill: #ccfbf1; stroke: #0f766e; stroke-width: 1.4; stroke-linejoin: miter"/>
+" clip-path="url(#paa6cc84df9)" style="fill: #ccfbf1; stroke: #0f766e; stroke-width: 1.4; stroke-linejoin: miter"/>
    </g>
    <g id="patch_4">
     <path d="M 347.58 103.07455 
 Q 347.58 110.208179 347.58 115.329348 
-" clip-path="url(#p0f1c0a87bf)" style="fill: none; stroke: #b91c1c; stroke-width: 1.8; stroke-linecap: round"/>
+" clip-path="url(#paa6cc84df9)" style="fill: none; stroke: #b91c1c; stroke-width: 1.8; stroke-linecap: round"/>
     <path d="M 349.98 110.529348 
 L 347.58 115.329348 
 L 345.18 110.529348 
 z
-" clip-path="url(#p0f1c0a87bf)" style="fill: #b91c1c; stroke: #b91c1c; stroke-width: 1.8; stroke-linecap: round"/>
+" clip-path="url(#paa6cc84df9)" style="fill: #b91c1c; stroke: #b91c1c; stroke-width: 1.8; stroke-linecap: round"/>
    </g>
    <g id="patch_5">
     <path d="M 183.873429 229.475258 
 Q 183.873429 222.090686 183.873429 216.494968 
-" clip-path="url(#p0f1c0a87bf)" style="fill: none; stroke: #0f766e; stroke-width: 1.6; stroke-linecap: round"/>
+" clip-path="url(#paa6cc84df9)" style="fill: none; stroke: #0f766e; stroke-width: 1.6; stroke-linecap: round"/>
     <path d="M 181.473429 221.294968 
 L 183.873429 216.494968 
 L 186.273429 221.294968 
 z
-" clip-path="url(#p0f1c0a87bf)" style="fill: #0f766e; stroke: #0f766e; stroke-width: 1.6; stroke-linecap: round"/>
+" clip-path="url(#paa6cc84df9)" style="fill: #0f766e; stroke: #0f766e; stroke-width: 1.6; stroke-linecap: round"/>
    </g>
    <g id="patch_6">
     <path d="M 511.286571 229.475258 
 Q 511.286571 222.090686 511.286571 216.494968 
-" clip-path="url(#p0f1c0a87bf)" style="fill: none; stroke: #0f766e; stroke-width: 1.6; stroke-linecap: round"/>
+" clip-path="url(#paa6cc84df9)" style="fill: none; stroke: #0f766e; stroke-width: 1.6; stroke-linecap: round"/>
     <path d="M 508.886571 221.294968 
 L 511.286571 216.494968 
 L 513.686571 221.294968 
 z
-" clip-path="url(#p0f1c0a87bf)" style="fill: #0f766e; stroke: #0f766e; stroke-width: 1.6; stroke-linecap: round"/>
+" clip-path="url(#paa6cc84df9)" style="fill: #0f766e; stroke: #0f766e; stroke-width: 1.6; stroke-linecap: round"/>
    </g>
    <g id="text_1">
     <!-- Praxis-Architektur des Frameworks: Zwei Ebenen + vorgeschalteter K.o.-Filter -->
@@ -1440,7 +1440,7 @@ Q 16.925143 53.374942 16.925143 60.47878
 L 16.925143 94.983132 
 Q 16.925143 102.086969 24.489143 102.086969 
 z
-" clip-path="url(#p0f1c0a87bf)" style="fill: #fee2e2; stroke: #b91c1c; stroke-width: 1.6; stroke-linejoin: miter"/>
+" clip-path="url(#paa6cc84df9)" style="fill: #fee2e2; stroke: #b91c1c; stroke-width: 1.6; stroke-linejoin: miter"/>
    </g>
    <g id="text_3">
     <!-- EBENE 1 · FÜNF BETRIEBLICHE PRÜFFELDER (vom KMU selbst zu bewerten) -->
@@ -1808,7 +1808,7 @@ Q 28.811429 140.143241 28.811429 147.247078
 L 28.811429 197.988773 
 Q 28.811429 205.09261 36.375429 205.09261 
 z
-" clip-path="url(#p0f1c0a87bf)" style="fill: #ffffff; stroke: #102a43; stroke-width: 1.4; stroke-linejoin: miter"/>
+" clip-path="url(#paa6cc84df9)" style="fill: #ffffff; stroke: #102a43; stroke-width: 1.4; stroke-linejoin: miter"/>
    </g>
    <g id="patch_9">
     <path d="M 166.044 205.09261 
@@ -1821,7 +1821,7 @@ Q 158.48 140.143241 158.48 147.247078
 L 158.48 197.988773 
 Q 158.48 205.09261 166.044 205.09261 
 z
-" clip-path="url(#p0f1c0a87bf)" style="fill: #ffffff; stroke: #102a43; stroke-width: 1.4; stroke-linejoin: miter"/>
+" clip-path="url(#paa6cc84df9)" style="fill: #ffffff; stroke: #102a43; stroke-width: 1.4; stroke-linejoin: miter"/>
    </g>
    <g id="patch_10">
     <path d="M 295.712571 205.09261 
@@ -1834,7 +1834,7 @@ Q 288.148571 140.143241 288.148571 147.247078
 L 288.148571 197.988773 
 Q 288.148571 205.09261 295.712571 205.09261 
 z
-" clip-path="url(#p0f1c0a87bf)" style="fill: #ffffff; stroke: #102a43; stroke-width: 1.4; stroke-linejoin: miter"/>
+" clip-path="url(#paa6cc84df9)" style="fill: #ffffff; stroke: #102a43; stroke-width: 1.4; stroke-linejoin: miter"/>
    </g>
    <g id="patch_11">
     <path d="M 425.381143 205.09261 
@@ -1847,7 +1847,7 @@ Q 417.817143 140.143241 417.817143 147.247078
 L 417.817143 197.988773 
 Q 417.817143 205.09261 425.381143 205.09261 
 z
-" clip-path="url(#p0f1c0a87bf)" style="fill: #ffffff; stroke: #102a43; stroke-width: 1.4; stroke-linejoin: miter"/>
+" clip-path="url(#paa6cc84df9)" style="fill: #ffffff; stroke: #102a43; stroke-width: 1.4; stroke-linejoin: miter"/>
    </g>
    <g id="patch_12">
     <path d="M 555.049714 205.09261 
@@ -1860,7 +1860,7 @@ Q 547.485714 140.143241 547.485714 147.247078
 L 547.485714 197.988773 
 Q 547.485714 205.09261 555.049714 205.09261 
 z
-" clip-path="url(#p0f1c0a87bf)" style="fill: #ffffff; stroke: #2563eb; stroke-width: 1.4; stroke-linejoin: miter"/>
+" clip-path="url(#paa6cc84df9)" style="fill: #ffffff; stroke: #2563eb; stroke-width: 1.4; stroke-linejoin: miter"/>
    </g>
    <g id="text_4">
     <!-- EBENE 2 · ZWEI WISSENSCHAFTLICHE EVIDENZ-STÜTZPFEILER (vom Forschungsteam geliefert) -->
@@ -2064,7 +2064,7 @@ Q 28.811429 248.730468 28.811429 255.834305
 L 28.811429 283.23482 
 Q 28.811429 290.338658 36.375429 290.338658 
 z
-" clip-path="url(#p0f1c0a87bf)" style="fill: #ffffff; stroke: #0f766e; stroke-width: 1.4; stroke-linejoin: miter"/>
+" clip-path="url(#paa6cc84df9)" style="fill: #ffffff; stroke: #0f766e; stroke-width: 1.4; stroke-linejoin: miter"/>
    </g>
    <g id="patch_14">
     <path d="M 363.788571 290.338658 
@@ -2077,7 +2077,7 @@ Q 356.224571 248.730468 356.224571 255.834305
 L 356.224571 283.23482 
 Q 356.224571 290.338658 363.788571 290.338658 
 z
-" clip-path="url(#p0f1c0a87bf)" style="fill: #ffffff; stroke: #0f766e; stroke-width: 1.4; stroke-linejoin: miter"/>
+" clip-path="url(#paa6cc84df9)" style="fill: #ffffff; stroke: #0f766e; stroke-width: 1.4; stroke-linejoin: miter"/>
    </g>
    <g id="text_5">
     <!-- VORGESCHALTETER K.O.-PRÜFFILTER (vor jeder Budgetfreigabe · Kap. 8 &amp; 10) -->
@@ -3995,7 +3995,7 @@ z
   </g>
  </g>
  <defs>
-  <clipPath id="p0f1c0a87bf">
+  <clipPath id="paa6cc84df9">
    <rect x="7.2" y="7.2" width="680.76" height="299.376"/>
   </clipPath>
  </defs>

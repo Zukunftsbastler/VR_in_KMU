@@ -34,7 +34,7 @@ CHAPTERS = [
         (
             "KAPITEL 01",
             "01",
-            "Warum stehen viele KMU vor der Frage „Investieren oder abwarten?“ — und wie hilft dieses Handbuch zu einer klaren, risikoarmen Entscheidung?",
+            "Warum stehen viele KMU vor der Frage „Investieren oder abwarten?“, und wie hilft dieses Handbuch zu einer klaren, risikoarmen Entscheidung?",
             "Geschäftsführung · Inhaber · Projektleitung · Berater",
         ),
     ),
@@ -45,7 +45,7 @@ CHAPTERS = [
         (
             "KAPITEL 02",
             "02",
-            "Welche fünf betrieblichen Prüffelder müssen KMU selbst bewerten, welcher K.o.-Filter gilt vorab — und wo liegen die Grenzen unseres Modells?",
+            "Welche fünf betrieblichen Prüffelder müssen KMU selbst bewerten, welcher K.o.-Filter gilt vorab, und wo liegen die Grenzen unseres Modells?",
             "Geschäftsführung · Strategische Planung · Projektteam",
         ),
     ),
@@ -56,7 +56,7 @@ CHAPTERS = [
         (
             "KAPITEL 03",
             "03",
-            "Was kostet VR wirklich über drei bis fünf Jahre (TCO) — und ab wann rechnet sich der Einstieg für kleine und mittlere Betriebe?",
+            "Was kostet VR wirklich über drei bis fünf Jahre (TCO), und ab wann rechnet sich der Einstieg für kleine und mittlere Betriebe?",
             "Geschäftsführung · Controlling · Kaufmännische Leitung",
         ),
     ),
@@ -67,7 +67,7 @@ CHAPTERS = [
         (
             "KAPITEL 04",
             "04",
-            "Für welche Meetings und Branchenprozesse schafft VR heute schon echten Mehrwert — belegt an norddeutschen und internationalen Praxisfällen?",
+            "Für welche Meetings und Branchenprozesse schafft VR heute schon echten Mehrwert, belegt an norddeutschen und internationalen Praxisfällen?",
             "Fachabteilungen · Vertrieb · Ausbildung · Engineering",
         ),
     ),
@@ -78,7 +78,7 @@ CHAPTERS = [
         (
             "KAPITEL 05",
             "05",
-            "Was belegt die Forschung zu Präsenz, Lernwirksamkeit und Akzeptanz (UTAUT/UTAUT2) — und warum reichen im Feld oft validierte Kurzinstrumente?",
+            "Was belegt die Forschung zu Präsenz, Lernwirksamkeit und Akzeptanz (UTAUT/UTAUT2), und warum reichen im Feld oft validierte Kurzinstrumente?",
             "Projektleitung · HR/Weiterbildung · Wissenschaft & Beratung",
         ),
     ),
@@ -89,7 +89,7 @@ CHAPTERS = [
         (
             "KAPITEL 06",
             "06",
-            "Was zeigen unsere eigenen Workshops und Feldtests in Flensburg — inklusive ehrlicher Negativbefunde (LiDAR, EEG) und dem neuen KI-Avatar-Setup?",
+            "Was zeigen unsere eigenen Workshops und Feldtests in Flensburg, inklusive ehrlicher Negativbefunde (LiDAR, EEG) und der KI-Avatar-Studie 2026?",
             "Entscheider · Projektleitung · Innovationsmanagement",
         ),
     ),
@@ -100,7 +100,7 @@ CHAPTERS = [
         (
             "KAPITEL 07",
             "07",
-            "Wie gewinnen Sie Mitarbeitende und Einmalnutzer für VR — und wie vermeiden Sie Motion Sickness, Überforderung und Akzeptanzhürden?",
+            "Wie gewinnen Sie Mitarbeitende und Einmalnutzer für VR, und wie vermeiden Sie Motion Sickness, Überforderung und Akzeptanzhürden?",
             "Geschäftsführung · HR · Teamleitung · Vertrieb/Messe",
         ),
     ),
@@ -111,7 +111,7 @@ CHAPTERS = [
         (
             "KAPITEL 08",
             "08",
-            "Welche Hardware und Plattform ist 2026 datenschutzkonform (DSGVO, § 203 StGB, ULD SH) — und wie funktionieren VLAN-Sicherheit und Hygiene im Alltag?",
+            "Welche Hardware und Plattform ist 2026 datenschutzkonform (DSGVO, § 203 StGB, ULD SH), und wie funktionieren VLAN-Sicherheit und Hygiene im Alltag?",
             "IT-Leitung · Datenschutzbeauftragte · Geschäftsführung",
         ),
     ),
@@ -144,7 +144,7 @@ CHAPTERS = [
         (
             "WORKSHOP · KAPITEL 11",
             "11",
-            "Wie war unser VR-Verhandlungsworkshop technisch und methodisch in sieben Phasen aufgebaut — und was wurde im laufenden Betrieb beobachtet?",
+            "Wie war unser VR-Verhandlungsworkshop technisch und methodisch in sieben Phasen aufgebaut, und was wurde im laufenden Betrieb beobachtet?",
             "Methodisch Interessierte · Forschung · Pilot-Moderatoren",
         ),
     ),
@@ -155,7 +155,7 @@ CHAPTERS = [
         (
             "WORKSHOP · KAPITEL 12",
             "12",
-            "Wie modelliert das Principal-Agent-Verhandlungsspiel Zielkonflikte unter Zeitdruck — und welche der 18 Hypothesen wurden qualitativ bestätigt?",
+            "Wie modelliert das Principal-Agent-Verhandlungsspiel Zielkonflikte unter Zeitdruck, und welche der 18 Hypothesen wurden qualitativ bestätigt?",
             "Forschung · Wirtschaftswissenschaft · Vertiefung",
         ),
     ),

@@ -4,7 +4,7 @@ title: "VR-Anwendungsszenarien"
 
 ## Innovative Meetingformen durch VR-Technologie
 
-Die Arbeitswelt befindet sich in einem tiefgreifenden Wandel, geprägt von verteilten Teams, Fachkräftemangel und steigenden Anforderungen an Zusammenarbeit über Distanzen hinweg. Traditionelle Videokonferenzen stoßen dabei oft an Grenzen — sei es durch fehlende räumliche Präsenz, eingeschränkte nonverbale Signale oder die sogenannte *Zoom Fatigue* [@bailenson2021nonverbal]. Virtual Reality (VR) eröffnet neue Möglichkeiten der Zusammenarbeit, erfordert jedoch angepasste Meeting-Konzepte, die die besonderen Eigenschaften immersiver Medien gezielt nutzen [@grabowski2024metaverse; @slapakova2025vr].
+Die Arbeitswelt befindet sich in einem tiefgreifenden Wandel, geprägt von verteilten Teams, Fachkräftemangel und steigenden Anforderungen an Zusammenarbeit über Distanzen hinweg. Traditionelle Videokonferenzen stoßen dabei oft an Grenzen, sei es durch fehlende räumliche Präsenz, eingeschränkte nonverbale Signale oder die sogenannte *Zoom Fatigue* [@bailenson2021nonverbal]. Virtual Reality (VR) eröffnet neue Möglichkeiten der Zusammenarbeit, erfordert jedoch angepasste Meeting-Konzepte, die die besonderen Eigenschaften immersiver Medien gezielt nutzen [@grabowski2024metaverse; @slapakova2025vr].
 
 ### Besondere Eigenschaften von VR für innovative Meetings
 
@@ -19,10 +19,10 @@ Vier strukturelle Eigenschaften unterscheiden VR grundlegend von physischen Tref
 
 Aus diesen Eigenschaften leiten sich fünf innovative Formate ab, die über das klassische „Videogespräch mit Brille“ hinausgehen:
 
-- **Strukturierte, vorurteilsreduzierte Auswahl- und Rollengespräche:** Neutrale Avatare können äußere Merkmale ausblenden und den Fokus auf Fachkompetenz und Problemlösung lenken — gleichzeitig ist der sogenannte *Proteus-Effekt* (Verhaltensbeeinflussung durch die eigene Avatar-Darstellung) bewusst zu gestalten [@yee2007proteus].
+- **Strukturierte, vorurteilsreduzierte Auswahl- und Rollengespräche:** Neutrale Avatare können äußere Merkmale ausblenden und den Fokus auf Fachkompetenz und Problemlösung lenken; gleichzeitig ist der sogenannte *Proteus-Effekt* (Verhaltensbeeinflussung durch die eigene Avatar-Darstellung) bewusst zu gestalten [@yee2007proteus].
 - **Immersive Problemlösungs- und Design-Sessions:** Teams begehen gemeinsam 3D-Modelle, Fabriklayouts oder komplexe Datenräume und prüfen Varianten in Echtzeit [@chandler2015immersive; @berg2017].
 - **Multi-Perspektiven- und Rollentausch-Workshops:** Teilnehmende wechseln gezielt zwischen verschiedenen Stakeholder-Perspektiven (z. B. Konstrukteur, Wartungstechniker, Kunde), um Zielkonflikte unmittelbar nachvollziehbar zu machen [@slater2016enhancing; @piumsomboon2018mini].
-- **KI-unterstützte Verhandlungs- und Trainings-Meetings:** KI-gesteuerte Gesprächspartner und Dialogsysteme ermöglichen wiederholbare Verhandlungs- und Beratungsübungen ohne zusätzlichen Traineraufwand [@klaue2020beat; @ding2020simulated] — ein Ansatz, der auch im zweiten Workshop dieses Forschungsprojekts empirisch untersucht wird (vgl. Kap. 6).
+- **KI-unterstützte Verhandlungs- und Trainings-Meetings:** KI-gesteuerte Gesprächspartner und Dialogsysteme ermöglichen wiederholbare Verhandlungs- und Beratungsübungen ohne zusätzlichen Traineraufwand [@klaue2020beat; @ding2020simulated]. Genau dieser Ansatz wurde auch im zweiten Workshop dieses Forschungsprojekts empirisch untersucht (vgl. Kap. 6).
 - **Empathie- und Perspektivübernahme-Simulationen:** Situationen, die verbal schwer vermittelbar sind (z. B. Arbeitsbedingungen unter Deck, Hochsicherheitsumgebungen oder Ergonomie-Engpässe), werden unmittelbar körperlich-räumlich erfahrbar [@slater2016enhancing].
 
 ---
@@ -109,7 +109,7 @@ Dieser Abschnitt dokumentiert ausschließlich **nachprüfbare Fälle** (Peer-rev
 
 ### VR im Verhandlungs- und Soft-Skills-Training
 
-#### „Beat the Bot“ — KI+VR-Verhandlungstraining für den B2B-Vertrieb (Hochschule Neu-Ulm)
+#### „Beat the Bot“: KI+VR-Verhandlungstraining für den B2B-Vertrieb (Hochschule Neu-Ulm)
 
 | Eigenschaft | Wert |
 |---|---|
@@ -125,7 +125,7 @@ Dieser Abschnitt dokumentiert ausschließlich **nachprüfbare Fälle** (Peer-rev
 
 ---
 
-#### „Simulated Thoughts“ — VR-Verhandlungstraining mit eingebetteten Kognitionen (TU Delft)
+#### „Simulated Thoughts“: VR-Verhandlungstraining mit eingebetteten Kognitionen (TU Delft)
 
 | Eigenschaft | Wert |
 |---|---|
@@ -134,7 +134,7 @@ Dieser Abschnitt dokumentiert ausschließlich **nachprüfbare Fälle** (Peer-rev
 | **Quelle** | Ding, Brinkman & Neerincx (2020), *IJHCS*, 139, 102400, DOI: [10.1016/j.ijhcs.2020.102400](https://doi.org/10.1016/j.ijhcs.2020.102400) [@ding2020simulated] |
 | **Rolle von VR** | VR-Verhandlungssimulator mit eingebettetem Voice-Over zur kognitiven Selbstmotivation |
 
-**Umsetzung & Mehrwert:** Im dreistufigen Kontrollgruppen-Experiment steigerten VR-Verhandlungstrainings Verhandlungswissen und Selbstwirksamkeit signifikant — mit über Wochen stabilen Langzeiteffekten; das personalisierte Voice-Over verstärkte die Selbstwirksamkeit zusätzlich [@ding2020simulated]. **Grenzen:** Überschaubare Stichprobe (n = 48), englischsprachige Umgebung, noch kein direkter Leistungsnachweis in realen Geschäftsverhandlungen.
+**Umsetzung & Mehrwert:** Im dreistufigen Kontrollgruppen-Experiment steigerten VR-Verhandlungstrainings Verhandlungswissen und Selbstwirksamkeit signifikant, mit über Wochen stabilen Langzeiteffekten; das personalisierte Voice-Over verstärkte die Selbstwirksamkeit zusätzlich [@ding2020simulated]. **Grenzen:** Überschaubare Stichprobe (n = 48), englischsprachige Umgebung, noch kein direkter Leistungsnachweis in realen Geschäftsverhandlungen.
 
 ![Schematische Illustration: VR-Verhandlungssimulation mit kognitivem Feedback („Simulated Thoughts“)](assets/illustrations/case_02_simulated_thoughts.jpg){#fig-case-simulated-thoughts fig-alt="Editorial-Illustration zu VR-Verhandlungstraining mit eingebettetem kognitivem Feedback"}
 
@@ -142,7 +142,7 @@ Dieser Abschnitt dokumentiert ausschließlich **nachprüfbare Fälle** (Peer-rev
 
 ### Norddeutsche Industrie, Maritime Wirtschaft und Berufliche Bildung
 
-#### Meyer Werft Papenburg — VR-Design-Review im Kreuzfahrtschiffbau (Niedersachsen)
+#### Meyer Werft Papenburg: VR-Design-Review im Kreuzfahrtschiffbau (Niedersachsen)
 
 | Eigenschaft | Wert |
 |---|---|
@@ -156,7 +156,7 @@ Dieser Abschnitt dokumentiert ausschließlich **nachprüfbare Fälle** (Peer-rev
 
 ---
 
-#### PALFINGER Marine VR1 — Offshore-Kranführer-Zertifizierung (Hamburg)
+#### PALFINGER Marine VR1: Offshore-Kranführer-Zertifizierung (Hamburg)
 
 | Eigenschaft | Wert |
 |---|---|
@@ -170,7 +170,7 @@ Dieser Abschnitt dokumentiert ausschließlich **nachprüfbare Fälle** (Peer-rev
 
 ---
 
-#### MARLA — Open-Source-VR-Serious-Game für die Offshore-Ausbildung (TU Berlin)
+#### MARLA: Open-Source-VR-Serious-Game für die Offshore-Ausbildung (TU Berlin)
 
 | Eigenschaft | Wert |
 |---|---|
@@ -178,13 +178,13 @@ Dieser Abschnitt dokumentiert ausschließlich **nachprüfbare Fälle** (Peer-rev
 | **Quelle** | Spangenberger / TU Berlin ([marla.tech](https://marla.tech)) [@marla2021vr] |
 | **Rolle von VR** | Standalone-VR-Serious-Game zur systematischen Fehlerdiagnose an hydraulischen Bremssystemen einer Offshore-Windkraftanlage |
 
-**Umsetzung & Mehrwert:** Über 200 Auszubildende und Studierende erprobten Fehlerdiagnose in einer sonst unzugänglichen Offshore-Gondel, begleitet von einem virtuellen Coaching-Avatar. Kostenlos inkl. didaktischer Begleitmaterialien nutzbar — ein direkt einsetzbares Modell für norddeutsche Berufsschulen und Ausbildungsbetriebe. **Grenzen:** Inhaltlich auf einen spezifischen Anlagentyp begrenzt; erfordert didaktische Einbettung.
+**Umsetzung & Mehrwert:** Über 200 Auszubildende und Studierende erprobten Fehlerdiagnose in einer sonst unzugänglichen Offshore-Gondel, begleitet von einem virtuellen Coaching-Avatar. Kostenlos inkl. didaktischer Begleitmaterialien nutzbar und damit ein direkt einsetzbares Modell für norddeutsche Berufsschulen und Ausbildungsbetriebe. **Grenzen:** Inhaltlich auf einen spezifischen Anlagentyp begrenzt; erfordert didaktische Einbettung.
 
 ![Schematische Illustration: Berufliche Fehlerdiagnose im VR-Serious-Game MARLA](assets/illustrations/case_05_marla_wind.jpg){#fig-case-marla fig-alt="Editorial-Illustration einer Auszubildenden mit VR-Headset im Inneren einer virtuellen Windkraftanlage"}
 
 ---
 
-#### DNV Maritime Academy Hamburg — VR Survey Simulator & Remote Surveys
+#### DNV Maritime Academy Hamburg: VR Survey Simulator & Remote Surveys
 
 | Eigenschaft | Wert |
 |---|---|
@@ -200,7 +200,7 @@ Dieser Abschnitt dokumentiert ausschließlich **nachprüfbare Fälle** (Peer-rev
 
 ### Empirische Referenz zu Gruppenentscheidungen in VR
 
-#### Moser et al. (2020) — VR vs. Videokonferenz vs. Face-to-Face (n = 174)
+#### Moser et al. (2020): VR vs. Videokonferenz vs. Face-to-Face (n = 174)
 
 | Eigenschaft | Wert |
 |---|---|

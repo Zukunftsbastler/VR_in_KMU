@@ -6,7 +6,7 @@ title: "Implementierungsleitfaden"
 
 Dieses Kapitel übersetzt die Erkenntnisse des Sieben-Domänen-Frameworks in einen konkreten, schrittweisen Handlungsplan für den Mittelstand: vom ersten **VR-Eignungs-Assessment** über die **Entscheidungsmatrix** und **Pilotprojekt-Steuerung** bis hin zu **Mitbestimmung (Betriebsrat)** und **systematischem Risikomanagement**.
 
-![Fünf-Phasen-Roadmap zur risikoarmen VR-Einführung in KMU — vom Eignungs-Assessment bis zur kontrollierten Skalierung](assets/charts/implementation_roadmap.svg){#fig-roadmap fig-alt="Fünf-Phasen-Prozessdiagramm zur schrittweisen VR-Einführung in KMU"}
+![Fünf-Phasen-Roadmap zur risikoarmen VR-Einführung in KMU (vom Eignungs-Assessment bis zur kontrollierten Skalierung)](assets/charts/implementation_roadmap.svg){#fig-roadmap fig-alt="Fünf-Phasen-Prozessdiagramm zur schrittweisen VR-Einführung in KMU"}
 
 ---
 
@@ -81,7 +81,7 @@ Jedes der acht Kriterien wird im interdisziplinären Projektteam unternehmensspe
 
 | Gesamtscore | Einordnung | Konkrete Handlungsempfehlung |
 |---|---|---|
-| **4,5 – 5,0** | **Sehr hohe VR-Eignung** | Klare Investitionsempfehlung — gezieltes Pilotprojekt sofort starten. |
+| **4,5 – 5,0** | **Sehr hohe VR-Eignung** | Klare Investitionsempfehlung: gezieltes Pilotprojekt sofort starten. |
 | **3,5 – 4,4** | **Hohe VR-Eignung** | **Pilotieren:** Fokus auf 1–2 Top-Anwendungsfälle (z. B. Demonstrator + 3–6 Monate Pilot). |
 | **2,5 – 3,4** | **Moderate VR-Eignung** | **Selektiv prüfen:** Nur bei eng begrenztem Engpass (z. B. 360°-Tour oder gemietetes Training). |
 | **1,5 – 2,4** | **Niedrige VR-Eignung** | **Abwarten:** Konventionelle 2D-/AR-Lösungen sind derzeit wirtschaftlicher. |
@@ -94,7 +94,7 @@ Jedes der acht Kriterien wird im interdisziplinären Projektteam unternehmensspe
 ### Branchenspezifische Einstiegspfade
 
 - **Fertigung & Maschinenbau:** Start mit CAD-Design-Reviews oder einem wiederkehrenden Maschinen-/Sicherheitstraining → erst danach Ausweitung auf Kundenpräsentationen und Lieferanten.
-- **Handwerk, Architektur & Handel:** Start mit schlüsselfertiger Raum-/Produktvisualisierung (z. B. 360°-Rundgang oder CAD-VR-Plugin) für ausgewählte Kundengespräche — kein Eigenbau.
+- **Handwerk, Architektur & Handel:** Start mit schlüsselfertiger Raum-/Produktvisualisierung (z. B. 360°-Rundgang oder CAD-VR-Plugin) für ausgewählte Kundengespräche, kein Eigenbau.
 - **Dienstleistungen & Beratung:** Start mit hybriden Meetings (z. B. 1–2 Headsets + Desktop) oder klar abgegrenzten Kreativ-/Trainings-Workshops; Datenschutz und Berufsgeheimnis vorab klären (Kap. 8).
 - **Gesundheit, Pflege & Bildung:** Start ausschließlich auf DSGVO-konformer Hardware mit geklärtem Hygiene- und ggf. MDR-Zertifizierungsrahmen; Fokus auf Personal- und Azubi-Training.
 
@@ -110,9 +110,9 @@ Jedes der acht Kriterien wird im interdisziplinären Projektteam unternehmensspe
 
 ## Organisatorischer Rahmen: Mitbestimmung und Betriebsrat (§ 87 BetrVG)
 
-In mittelständischen Unternehmen mit Betriebsrat unterliegt die Einführung neuer digitaler Werkzeuge dem erzwingbaren Mitbestimmungsrecht nach **§ 87 Abs. 1 Nr. 6 BetrVG**, sofern technische Einrichtungen **objektiv geeignet sind**, Verhalten oder Leistung der Beschäftigten zu überwachen. Nach gefestigter Rechtsprechung des Bundesarbeitsgerichts (BAG) kommt es dabei ausdrücklich auf die *technische Eignung* an — nicht erst auf eine Überwachungsabsicht des Arbeitgebers.
+In mittelständischen Unternehmen mit Betriebsrat unterliegt die Einführung neuer digitaler Werkzeuge dem erzwingbaren Mitbestimmungsrecht nach **§ 87 Abs. 1 Nr. 6 BetrVG**, sofern technische Einrichtungen **objektiv geeignet sind**, Verhalten oder Leistung der Beschäftigten zu überwachen. Nach gefestigter Rechtsprechung des Bundesarbeitsgerichts (BAG) kommt es dabei ausdrücklich auf die *technische Eignung* an und nicht erst auf eine Überwachungsabsicht des Arbeitgebers.
 
-**Wichtige Praxiseinordnung:** Dieses Mitbestimmungsrecht ist nicht VR-spezifisch — es greift ebenso bei Firmenlaptops, Telefonanlagen oder Videokonferenzsoftware. Verfügt Ihr Betrieb bereits über eine **generelle IT-Rahmen-Betriebsvereinbarung**, sollten Sie zunächst prüfen, ob VR-Systeme dort bereits abgedeckt sind oder über eine kurze Ergänzung aufgenommen werden können, solange keine Analyse- oder Aufzeichnungsfunktionen aktiviert werden.
+**Wichtige Praxiseinordnung:** Dieses Mitbestimmungsrecht ist nicht VR-spezifisch, sondern greift ebenso bei Firmenlaptops, Telefonanlagen oder Videokonferenzsoftware. Verfügt Ihr Betrieb bereits über eine **generelle IT-Rahmen-Betriebsvereinbarung**, sollten Sie zunächst prüfen, ob VR-Systeme dort bereits abgedeckt sind oder über eine kurze Ergänzung aufgenommen werden können, solange keine Analyse- oder Aufzeichnungsfunktionen aktiviert werden.
 
 ### Wann erhöhter Klärungsbedarf besteht
 
@@ -130,7 +130,7 @@ Eine **eigene, spezifische Betriebsvereinbarung** ist zwingend erforderlich, sob
 3. **Datensparsamkeit schriftlich zusichern:** Ein expliziter Ausschluss personenbezogener Leistungsauswertung und Sitzungsaufzeichnung beschleunigt die Zustimmung erheblich.
 4. **Monitoring-Funktionen technisch deaktiviert lassen:** Eye-Tracking und Analytics erst nach wirksamer Vereinbarung aktivieren.
 
-*In kleineren KMU ohne Betriebsrat entfällt das formale Verfahren — dennoch empfiehlt sich dieselbe transparente Kommunikation gegenüber der Belegschaft als Schlüssel für Vertrauen und psychologische Sicherheit (vgl. Kap. 7).*
+*In kleineren KMU ohne Betriebsrat entfällt das formale Verfahren. Dennoch empfiehlt sich dieselbe transparente Kommunikation gegenüber der Belegschaft als Schlüssel für Vertrauen und psychologische Sicherheit (vgl. Kap. 7).*
 
 ---
 

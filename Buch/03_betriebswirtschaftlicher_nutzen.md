@@ -14,7 +14,7 @@ Kleine und mittlere Unternehmen (KMU) bilden das Rückgrat der deutschen Wirtsch
 - **Dienstleistungssektor (ca. 47,8 % aller KMU):** Größter und heterogenster Sektor, u. a. freiberufliche, wissenschaftliche und technische Dienstleistungen (14,8 %) [@destatis2023; @bfb2023], Information und Kommunikation (4,7 %) [@destatis2023; @bitkom2023] sowie Gastgewerbe und Tourismus (7,1 %) [@destatis2023; @dehoga2023]. Einsatzfelder reichen von Remote-Meetings und Fernwartung bis zu interaktiven Trainings [@grabowski2024metaverse; @wohlgenannt2020virtual].
 - **Handwerk (Querschnittsbranche, ca. ein Drittel aller KMU):** Verbindet Fertigung, Bau und Dienstleistung und zeichnet sich durch hohe Ausbildungsleistung und regionale Verankerung aus [@zdh2023]. Relevante Anwendungsfelder sind die betriebliche Ausbildung, die Kundenberatung (z. B. Küchen- oder Badplanung) und die digitale Aufmaß- und Projektvisualisierung [@fehling2016].
 
-Die Bereitschaft und Fähigkeit zur VR-Adoption variieren zwischen diesen Branchen erheblich — maßgeblich moderiert durch Innovationskultur, IT-Reifegrad, finanzielle Spielräume und wahrgenommenen relativen Vorteil [@ramdani2013; @ghobakhloo2011].
+Die Bereitschaft und Fähigkeit zur VR-Adoption variieren zwischen diesen Branchen erheblich, maßgeblich moderiert durch Innovationskultur, IT-Reifegrad, finanzielle Spielräume und wahrgenommenen relativen Vorteil [@ramdani2013; @ghobakhloo2011].
 
 ---
 
@@ -24,7 +24,7 @@ Die Bereitschaft und Fähigkeit zur VR-Adoption variieren zwischen diesen Branch
 
 Die wirtschaftliche Bewertung einer VR-Initiative scheitert in der Praxis häufig daran, dass lediglich die Anschaffungskosten der Headsets kalkuliert werden. Eine realistische Total-Cost-of-Ownership-Betrachtung (TCO) trennt systematisch zwischen einmaligen und laufenden sowie direkten und indirekten Kosten [@berg2017; @bonetti2018]:
 
-![Prinzip-Skizze: Der VR-Kosten-Eisberg (TCO) — warum die sichtbare Headset-Hardware meist nur den kleineren Teil der Gesamtkosten ausmacht](assets/charts/tco_kostenstruktur.svg){#fig-tco-eisberg fig-alt="Prinzip-Skizze eines Kosten-Eisbergs mit sichtbaren Hardwarekosten und darunterliegenden Software-, Content-, Support- und Change-Kosten"}
+![Prinzip-Skizze: Der VR-Kosten-Eisberg (TCO). Warum die sichtbare Headset-Hardware meist nur den kleineren Teil der Gesamtkosten ausmacht](assets/charts/tco_kostenstruktur.svg){#fig-tco-eisberg fig-alt="Prinzip-Skizze eines Kosten-Eisbergs mit sichtbaren Hardwarekosten und darunterliegenden Software-, Content-, Support- und Change-Kosten"}
 
 | Kostenart | Einmalige Kosten (Initial) | Laufende Kosten (Betrieb / Jahr) |
 |-----------|---------------------------|----------------------------------|
@@ -38,7 +38,7 @@ Die wirtschaftliche Bewertung einer VR-Initiative scheitert in der Praxis häufi
 
 #### Kostentreiber im Detail
 
-1. **Hardware-Anschaffung:** Reicht von ca. 500–700 € pro Gerät (Consumer-Standalone) über 1.200–1.800 € (Enterprise-Standalone mit DSGVO-geeignetem Gerätemanagement) bis zu 4.000–6.000 €+ pro Arbeitsplatz für hochauflösende EU-Enterprise-PCVR-Systeme (inkl. Workstation) — Details und Datenschutzbewertung in Kap. 8.
+1. **Hardware-Anschaffung:** Reicht von ca. 500–700 € pro Gerät (Consumer-Standalone) über 1.200–1.800 € (Enterprise-Standalone mit DSGVO-geeignetem Gerätemanagement) bis zu 4.000–6.000 €+ pro Arbeitsplatz für hochauflösende EU-Enterprise-PCVR-Systeme inkl. Workstation (Details und Datenschutzbewertung in Kap. 8).
 2. **Software und Content-Erstellung:** Der größte Hebel liegt in der Wahl zwischen **Standard-/SaaS-Plattformen** (niedriger Einstieg, laufende Lizenzgebühren) und **individueller 3D-Entwicklung** (hohe Einmalkosten, typischerweise 15.000–80.000 € für maßgeschneiderte Simulationen).
 3. **Schulung und Einarbeitung:** Hängt stark von der Technikaffinität (ATI) der Belegschaft ab (Kap. 7). Bei techniknahen Engineering-Teams fällt der Aufwand deutlich geringer aus als bei heterogenen Belegschaften ohne VR-Vorerfahrung [@fehling2016].
 4. **Content-Pflege:** Ein häufig unterschätzter Posten: Ändern sich Maschinen, Produkte oder Sicherheitsvorschriften, müssen auch die zugehörigen VR-Szenen aktualisiert werden.
@@ -55,7 +55,7 @@ Während sich Kosten präzise erfassen lassen, entstehen viele VR-Vorteile indir
 
 - **Fertigung und Maschinenbau:** Reduzierung physischer Prototyping-Kosten um 25–50 % sowie Verkürzung von Entwicklungs- und Abstimmungszyklen durch frühzeitige Fehlererkennung im virtuellen Modell [@berg2017].
 - **Architektur, Bau und Anlagenplanung:** Deutliche Reduzierung kostspieliger Planungs- und Schnittstellenfehler durch maßstabsgetreue 3D-Begehungen vor Baubeginn sowie beschleunigte Freigabeprozesse [@wang2014; @draeger_vr].
-- **Ausbildung und Sicherheitstraining:** Simulationsbasiertes Training erzielt im Durchschnitt höhere Lernergebnisse — in der Metaanalyse von Sitzmann (65 Studien, N = 6.476) lagen deklaratives Wissen um 11 %, praktisches Handlungswissen um 14 % und die Selbstwirksamkeit um 20 % höher als bei klassischen Formaten, wobei Simulationen am stärksten als *Ergänzung* zu bestehenden Trainings wirken [@sitzmann2011; @radianti2020systematic]. In der PwC-Studie zu VR-Soft-Skills-Training lernten Teilnehmende bis zu viermal schneller als im Präsenzunterricht; ein wirtschaftlicher Break-even wurde dort ab etwa 375 Lernenden erreicht [@pwc2020vr]. Für KMU zeigt das Beispiel der Deutschen Bahn („EVE“, 500 Trainierte bei 4 Monaten Entwicklungszeit), wie standardisierte Abläufe skalierbar trainiert werden können [@db_eve_vr].
+- **Ausbildung und Sicherheitstraining:** Simulationsbasiertes Training erzielt im Durchschnitt höhere Lernergebnisse: In der Metaanalyse von Sitzmann (65 Studien, N = 6.476) lagen deklaratives Wissen um 11 %, praktisches Handlungswissen um 14 % und die Selbstwirksamkeit um 20 % höher als bei klassischen Formaten, wobei Simulationen am stärksten als *Ergänzung* zu bestehenden Trainings wirken [@sitzmann2011; @radianti2020systematic]. In der PwC-Studie zu VR-Soft-Skills-Training lernten Teilnehmende bis zu viermal schneller als im Präsenzunterricht; ein wirtschaftlicher Break-even wurde dort ab etwa 375 Lernenden erreicht [@pwc2020vr]. Für KMU zeigt das Beispiel der Deutschen Bahn („EVE“, 500 Trainierte bei 4 Monaten Entwicklungszeit), wie standardisierte Abläufe skalierbar trainiert werden können [@db_eve_vr].
 - **Produktion und Instandhaltung:** Keine Blockierung teurer Produktionsanlagen zu Schulungszwecken (z. B. im Reinraum- oder Rüsttraining) [@fette_vr]; Einsparung von Reisezeiten bei Remote-Inspektionen [@dnv2019survey].
 
 #### Externe Wirkung (Vertrieb, Kundenbindung, Employer Branding)
@@ -93,7 +93,7 @@ Da die Investitionsvolumina je nach Unternehmensgröße dramatisch differieren, 
 | **Kumulierter Netto-Effekt** | **+1.000 €** | **+12.000 €** | **+23.000 €** | **+23.000 €** |
 | **Kumulierter ROI** | **+12,5 %** | **+114,3 %** | **+176,9 %** | **+176,9 %** |
 
-*Einordnung:* Für Kleinst- und Kleinbetriebe ist ein eigener Software-Eigenbau wirtschaftlich fast nie darstellbar. Über schlüsselfertige Branchen-Apps (z. B. ArchiCAD/Revit-VR-Plugins, 360°-Rundgänge) oder die Nutzung geteilter Demonstratoren (MDZ SH, Innungen, Verbände) lässt sich der Break-even jedoch oft bereits innerhalb von **12 bis 18 Monaten** erreichen — schon zwei vermiedene kostspielige Kundenreklamationen oder ein gewonnener Zusatzauftrag decken die Anfangsinvestition.
+*Einordnung:* Für Kleinst- und Kleinbetriebe ist ein eigener Software-Eigenbau wirtschaftlich fast nie darstellbar. Über schlüsselfertige Branchen-Apps (z. B. ArchiCAD/Revit-VR-Plugins, 360°-Rundgänge) oder die Nutzung geteilter Demonstratoren (MDZ SH, Innungen, Verbände) lässt sich der Break-even jedoch oft bereits innerhalb von **12 bis 18 Monaten** erreichen. Schon zwei vermiedene kostspielige Kundenreklamationen oder ein gewonnener Zusatzauftrag decken die Anfangsinvestition.
 
 ### Szenario B: Mittelständisches Industrieunternehmen (50–250 Mitarbeitende)
 
@@ -126,7 +126,7 @@ $$\text{Break-Even-Punkt} = \frac{\text{Fixkosten (Initialinvestition)}}{\text{N
 Für kleine KMU, die allein die kritische Masse für einen positiven Break-even nicht erreichen (z. B. beim PwC-Richtwert für maßgeschneiderte Soft-Skills-Trainings [@pwc2020vr]), gewinnen **alternative Beschaffungs- und Geschäftsmodelle** an Bedeutung:
 
 1. **Verbands- und Cluster-Kooperation:** Mehrere KMU derselben Branche (z. B. über Handwerkskammern, Innungen oder maritime Cluster) teilen sich Entwicklungskosten für standardisierte Trainingsmodule.
-2. **VR-as-a-Service (Hardware- & Content-Miete):** Spezialisierte IT-Systemhäuser, Messebauer oder Kreativagenturen bieten Headsets inkl. Wartung, Hygiene, Software und Vor-Ort-Betreuung projektbezogen als Dienstleistung an — das senkt die Fixkosten drastisch und eliminiert das Obsoleszenzrisiko.
+2. **VR-as-a-Service (Hardware- & Content-Miete):** Spezialisierte IT-Systemhäuser, Messebauer oder Kreativagenturen bieten Headsets inkl. Wartung, Hygiene, Software und Vor-Ort-Betreuung projektbezogen als Dienstleistung an. Das senkt die Fixkosten drastisch und eliminiert das Obsoleszenzrisiko.
 3. **Öffentliche Förderung und Demonstratoren:** Durch Landes- und Bundesprogramme (Anhang D) lässt sich der Eigenanteil von Pilotprojekten spürbar reduzieren.
 
 ---
@@ -144,7 +144,7 @@ Dieses Kapitel klärt das wirtschaftliche **Ob** einer VR-Investition. Für eine
 
 ## Belegte Praxisbeispiele zur Wirtschaftlichkeit
 
-### VR-Prototyping in der Automobilindustrie — Ford Motor Company
+### VR-Prototyping in der Automobilindustrie: Ford Motor Company
 
 | Eigenschaft | Wert |
 |---|---|
@@ -160,7 +160,7 @@ Dieses Kapitel klärt das wirtschaftliche **Ob** einer VR-Investition. Für eine
 
 ---
 
-### Immersive Produktkonfiguration im Möbelhandel — IKEA
+### Immersive Produktkonfiguration im Möbelhandel: IKEA
 
 | Eigenschaft | Wert |
 |---|---|
@@ -172,11 +172,11 @@ Dieses Kapitel klärt das wirtschaftliche **Ob** einer VR-Investition. Für eine
 | **Rolle von VR/AR** | Maßstabsgetreue Visualisierung von Möbeln und Küchen im realen bzw. virtuellen Raum vor der Kaufentscheidung |
 | **Relevanz für BN** | Customer Experience, Wettbewerbsfähigkeit, Retourenreduktion |
 
-**Beschreibung & Erkenntnisse für KMU:** Durch maßstabsgetreue Produkt- und Raumkonfiguration (von der frühen AR-App *IKEA Place* bis zur heutigen KI-gestützten Raumplanung *IKEA Kreativ* direkt in App und Browser) werden Unsicherheiten vor großen Kaufentscheidungen abgebaut. Die Forschung belegt für immersive Produktvisualisierungen signifikant positive Effekte auf Kaufintention, Kundenzufriedenheit und Retourenquoten [@flavian2019impact; @bonetti2018]. Für mittelständische Fachhändler und Handwerksbetriebe (Küchen, Bäder, Innenausbau) sind solche Funktionen heute über bezahlbare SaaS-Konfiguratoren zugänglich — ganz ohne eigene Softwareentwicklung.
+**Beschreibung & Erkenntnisse für KMU:** Durch maßstabsgetreue Produkt- und Raumkonfiguration (von der frühen AR-App *IKEA Place* bis zur heutigen KI-gestützten Raumplanung *IKEA Kreativ* direkt in App und Browser) werden Unsicherheiten vor großen Kaufentscheidungen abgebaut. Die Forschung belegt für immersive Produktvisualisierungen signifikant positive Effekte auf Kaufintention, Kundenzufriedenheit und Retourenquoten [@flavian2019impact; @bonetti2018]. Für mittelständische Fachhändler und Handwerksbetriebe (Küchen, Bäder, Innenausbau) sind solche Funktionen heute über bezahlbare SaaS-Konfiguratoren zugänglich, ganz ohne eigene Softwareentwicklung.
 
 ---
 
-### Skaliertes VR-Prozesstraining — Deutsche Bahn („EVE“) und PwC-Studie
+### Skaliertes VR-Prozesstraining: Deutsche Bahn („EVE“) und PwC-Studie
 
 | Eigenschaft | Wert |
 |---|---|

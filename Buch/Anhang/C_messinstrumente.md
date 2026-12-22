@@ -4,7 +4,7 @@ title: "Messinstrumente des Workshops"
 
 ## Eingesetzte Messinstrumente (Workshop I, November–Dezember 2025)
 
-Aus Gründen der Durchführbarkeit — kurze Interventionszeit, explorative Stichprobengrößen (Workshop I: n = 15; Workshop II: n = 11), primärer Fokus auf das Verhandlungsexperiment — wurden statt einer vollständigen UTAUT-Fragebogenbatterie [@venkatesh2003] standardisierte, international validierte **Kurzinstrumente** eingesetzt. Dies sicherte eine hohe Antwortquote und verhinderte Ermüdungseffekte vor der eigentlichen Verhandlung, schränkt jedoch die direkte Vorhersage langfristiger Adoptionsentscheidungen ein (vgl. Kap. 5).
+Aus Gründen der Durchführbarkeit (kurze Interventionszeit, explorative Stichprobengrößen von Workshop I mit n = 15 und Workshop II mit n = 11, primärer Fokus auf das Verhandlungsexperiment) wurden statt einer vollständigen UTAUT-Fragebogenbatterie [@venkatesh2003] standardisierte, international validierte **Kurzinstrumente** eingesetzt. Dies sicherte eine hohe Antwortquote und verhinderte Ermüdungseffekte vor der eigentlichen Verhandlung, schränkt jedoch die direkte Vorhersage langfristiger Adoptionsentscheidungen ein (vgl. Kap. 5).
 
 | Zeitpunkt | Instrument | Erfasstes Konstrukt | Dauer |
 |---|---|---|---:|
@@ -19,7 +19,7 @@ Aus Gründen der Durchführbarkeit — kurze Interventionszeit, explorative Stic
 
 ---
 
-## ATI-S — Affinity for Technology Interaction (Kurzskala)
+## ATI-S: Affinity for Technology Interaction (Kurzskala)
 
 Die ATI-Kurzskala (3 Items aus der validierten ATI-Skala nach Franke, Attig & Wessel) [@franke2019ati] misst die individuelle Technikaffinität auf einer **6-stufigen Likert-Skala** (1 = *stimme gar nicht zu* bis 6 = *stimme voll zu*):
 
@@ -33,7 +33,7 @@ Die ATI-Kurzskala (3 Items aus der validierten ATI-Skala nach Franke, Attig & We
 
 ---
 
-## FMS — Fast Motion Sickness Scale
+## FMS: Fast Motion Sickness Scale
 
 Die **Fast Motion Sickness Scale (FMS)** nach Keshavarz und Hecht [@keshavarz2011fms] erfasst VR-induziertes Unwohlsein ökonomisch auf einer **21-stufigen Skala von 0 bis 20** (0 = *keine Übelkeit / keinerlei Beschwerden*, 20 = *maximale Übelkeit / Abbruch*).
 
@@ -45,7 +45,7 @@ Die Differenz (*Post − Pre*) misst den durch die VR-Exposition ausgelösten Be
 
 ---
 
-## UEQ-S — User Experience Questionnaire Short
+## UEQ-S: User Experience Questionnaire Short
 
 Der **UEQ-S** nach Schrepp, Hinderks und Thomaschewski [@schrepp2017ueqs] erfasst nach der Nutzung auf einer **7-stufigen bipolaren Skala** (semantisches Differential) zwei zentrale UX-Dimensionen:
 
@@ -69,7 +69,7 @@ Der **UEQ-S** nach Schrepp, Hinderks und Thomaschewski [@schrepp2017ueqs] erfass
 
 ---
 
-## CIPD-Protokoll — Coded Interaction and Process Data
+## CIPD-Protokoll: Coded Interaction and Process Data
 
 Anhand der Master-Client-Aufzeichnungen wurden beobachtbare Interaktions- und Prozessvariablen strukturiert kodiert:
 

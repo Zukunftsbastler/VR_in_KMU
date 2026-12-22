@@ -6,19 +6,19 @@ title: "Einführung"
 
 Die deutsche Wirtschaft befindet sich in einem tiefgreifenden technologischen Wandel. Digitalisierung, Automatisierung und künstliche Intelligenz prägen längst nicht mehr nur Großkonzerne, sondern verändern Wertschöpfung, Kundeninteraktion und Zusammenarbeit im gesamten Mittelstand [@bmwk2023]. In diesem Umfeld rückt **Virtual Reality (VR)** zunehmend aus der Nische von Forschungslaboren und Unterhaltungsindustrie in den betrieblichen Fokus [@wohlgenannt2020virtual; @cipresso2018past].
 
-Kleine und mittlere Unternehmen (KMU) bilden das Rückgrat der deutschen Volkswirtschaft: Sie stellen rund **99,5 % aller Unternehmen** und beschäftigen knapp **57,6 % aller sozialversicherungspflichtig Beschäftigten** [@ifm2023]. Gerade für sie eröffnen immersive Technologien vielversprechende Perspektiven — von virtuellen Produktpräsentationen und risikofreien Sicherheitsschulungen über 3D-Design-Reviews bis hin zu neuen Formen der räumlich verteilten Zusammenarbeit [@berg2017; @grabowski2024metaverse].
+Kleine und mittlere Unternehmen (KMU) bilden das Rückgrat der deutschen Volkswirtschaft: Sie stellen rund **99,5 % aller Unternehmen** und beschäftigen knapp **57,6 % aller sozialversicherungspflichtig Beschäftigten** [@ifm2023]. Gerade für sie eröffnen immersive Technologien vielversprechende Perspektiven: von virtuellen Produktpräsentationen und risikofreien Sicherheitsschulungen über 3D-Design-Reviews bis hin zu neuen Formen der räumlich verteilten Zusammenarbeit [@berg2017; @grabowski2024metaverse].
 
 Gleichzeitig zögern viele KMU aus gutem Grund bei der Einführung von VR. Die Hemmnisse sind strukturell bedingt: begrenzte finanzielle und personelle Ressourcen, fehlende interne IT-Spezialisten, Unsicherheit über den tatsächlichen Return on Investment (ROI), offene Datenschutzfragen sowie Zweifel, ob sich VR-Systeme reibungslos in gewachsene Arbeitsabläufe integrieren lassen [@ghobakhloo2011; @ramdani2013]. Hinzu kommt, dass Bedarf und Nutzen zwischen Handwerk, Industrie, Handel und Dienstleistung erheblich variieren.
 
 Für Entscheidungsträger im Mittelstand ergeben sich daraus fünf Kernfragen:
 
-1. **Relevanz:** Lohnt sich VR für unsere konkreten Geschäftsprozesse — oder lösen konventionelle Werkzeuge das Problem besser?
+1. **Relevanz:** Lohnt sich VR für unsere konkreten Geschäftsprozesse, oder lösen konventionelle Werkzeuge das Problem besser?
 2. **Anwendung:** Welche konkreten Einsatzszenarien bieten in unserer Branche realistische Mehrwerte?
 3. **Wirtschaftlichkeit:** Mit welchen direkten und indirekten Kosten ist zu rechnen, und wann trägt sich eine Investition?
 4. **Mensch & Recht:** Wie reagieren Belegschaft und Kunden, und welche technischen sowie datenschutzrechtlichen Rahmenbedingungen müssen erfüllt sein?
 5. **Umsetzung:** Wie gelingt ein risikoarmer Einstieg ohne Fehlinvestition?
 
-![Prinzip-Skizze: Der 5-Fragen-Entscheidungsweg durch dieses Handbuch — von der ersten Relevanzprüfung bis zur Go/No-Go-Pilotentscheidung](assets/charts/kmu_entscheidungsweg.svg){#fig-entscheidungsweg fig-alt="Prozessdiagramm des 5-Fragen-Entscheidungswegs für KMU durch die Kapitel des Handbuchs"}
+![Prinzip-Skizze: Der 5-Fragen-Entscheidungsweg durch dieses Handbuch (von der ersten Relevanzprüfung bis zur Go/No-Go-Pilotentscheidung)](assets/charts/kmu_entscheidungsweg.svg){#fig-entscheidungsweg fig-alt="Prozessdiagramm des 5-Fragen-Entscheidungswegs für KMU durch die Kapitel des Handbuchs"}
 
 ## Zielsetzung und Gestaltungsprinzipien
 
@@ -26,7 +26,7 @@ Dieses Handbuch bietet Entscheidungsträgern in KMU eine strukturierte, wissensc
 
 - **Fundierte Entscheidungsgrundlage:** Systematische Bewertung von VR-Potenzialen, Kosten, Nutzen und Risiken entlang eines konsistenten Bewertungsrahmens [@ramdani2013].
 - **Praxisorientierung statt Theorieballast:** Konkrete Handlungsempfehlungen, Entscheidungsmatrizen, Scoring-Modelle und Checklisten für den unmittelbaren betrieblichen Einsatz [@rogers2003].
-- **Branchen- und Größenrealismus:** Differenzierung nach Sektoren — vom Handwerk und verarbeitenden Gewerbe über Handel bis hin zu regulierten Dienstleistungsberufen — sowie nach Unternehmensgröße [@bonetti2018].
+- **Branchen- und Größenrealismus:** Differenzierung nach Sektoren (vom Handwerk und verarbeitenden Gewerbe über Handel bis hin zu regulierten Dienstleistungsberufen) sowie nach Unternehmensgröße [@bonetti2018].
 - **Ehrliches Risikomanagement:** Transparente Einordnung von Grenzen, Datenschutzrisiken (insbesondere bei Consumer-Hardware) und eigenen Negativbefunden aus Feldexperimenten [@ghobakhloo2011].
 - **Gemeinsame Sprache im Unternehmen:** Verständliche Aufbereitung technologischer, psychologischer und betriebswirtschaftlicher Konzepte, damit Geschäftsführung, IT, Fachabteilungen und Betriebsrat auf einer gemeinsamen Basis entscheiden können [@venkatesh2003].
 

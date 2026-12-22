@@ -85,7 +85,7 @@ def fig_kmu_entscheidungsweg():
 
     ax.text(0.15, 3.58, "Der 5-Fragen-Entscheidungsweg durch dieses Handbuch",
             fontsize=13.5, fontweight="bold", color=NAVY)
-    ax.text(0.15, 3.24, "Strukturierter Ablauf für KMU-Entscheider — von der ersten Bedarfsklärung bis zur Pilot-Entscheidung",
+    ax.text(0.15, 3.24, "Strukturierter Ablauf für KMU-Entscheider: von der ersten Bedarfsklärung bis zur Pilot-Entscheidung",
             fontsize=8.6, color=SLATE)
 
     steps = [
@@ -356,7 +356,7 @@ def fig_projekt_zeitstrahl():
             box(ax, x - 1.15, y_line - 1.98, 2.3, 1.50, f"{date_lbl}\n{title}", desc,
                 fc=LIGHT_BG, ec=col, tc=col, bc=NAVY, tfs=7.9, bfs=7.1, title_y=0.72, body_y=0.26, lw=1.4)
 
-    ax.text(0.5, 0.22, "Merksatz: Menschliche & rechtliche Befunde (Motion Sickness, UI-Klarheit, DSGVO) bleiben stabil — technische 3D-/KI-Grenzen sollten jährlich neu geprüft werden.",
+    ax.text(0.5, 0.22, "Merksatz: Menschliche & rechtliche Befunde (Motion Sickness, UI-Klarheit, DSGVO) bleiben stabil; technische 3D-/KI-Grenzen sollten jährlich neu geprüft werden.",
             fontsize=8.1, color=SLATE, style="italic")
     save_svg(fig, "projekt_zeitstrahl")
 
@@ -406,7 +406,7 @@ def fig_motion_sickness():
     ax.set_ylim(0, 4.8)
     ax.axis("off")
 
-    ax.text(0.15, 4.48, "Prinzip-Skizze: Warum Motion Sickness entsteht — und wie KMU sie vermeiden",
+    ax.text(0.15, 4.48, "Prinzip-Skizze: Warum Motion Sickness entsteht und wie KMU sie vermeiden",
             fontsize=13.5, fontweight="bold", color=NAVY)
     ax.text(0.15, 4.14, "Sensorischer Konflikt zwischen Sehen und Gleichgewichtssinn sowie die vier wirksamsten Praxis-Stellschrauben",
             fontsize=8.6, color=SLATE)
@@ -518,7 +518,7 @@ def fig_xr_ki_radar():
         if i < 2:
             arrow(ax, (x + w + 0.03, 3.55), (x + w + g - 0.03, 3.55), col=SLATE, lw=1.8)
 
-    ax.text(6.3, 0.16, "Strategie-Regel: Nicht auf Hardware-Generationen wetten — heute in offene Datenformate (glTF, OpenXR, WebXR) und kleine Piloten investieren.",
+    ax.text(6.3, 0.16, "Strategie-Regel: Nicht auf Hardware-Generationen wetten, sondern heute in offene Datenformate (glTF, OpenXR, WebXR) und kleine Piloten investieren.",
             ha="center", va="center", fontsize=8.1, fontweight="bold", color=NAVY_MID)
     save_svg(fig, "xr_ki_konvergenz_radar")
 
@@ -532,14 +532,14 @@ def fig_scoring_ampel():
 
     ax.text(0.15, 4.38, "Entscheidungsfluss: Vom K.o.-Filter über das Scoring zur klaren Empfehlung",
             fontsize=13.5, fontweight="bold", color=NAVY)
-    ax.text(0.15, 4.04, "Verbindlicher Prüfablauf aus Kap. 10 — schützt vor unzulässigen Plattformen und Bauchentscheidungen",
+    ax.text(0.15, 4.04, "Verbindlicher Prüfablauf aus Kap. 10: schützt vor unzulässigen Plattformen und Bauchentscheidungen",
             fontsize=8.6, color=SLATE)
 
     # Step 0: KO Filter
     box(ax, 0.2, 1.45, 2.55, 2.15, "Schritt 0\nK.o.-Prüffilter",
         "1. DSGVO / § 203 StGB?\n2. Sicherheit / Hygiene?\n3. Betriebsrat (§ 87)?",
         fc=RED_SOFT, ec=RED_ACC, tc=RED_ACC, bc=NAVY, tfs=8.8, bfs=7.6, title_y=0.78, body_y=0.33, lw=1.6)
-    box(ax, 0.2, 0.25, 2.55, 0.78, "Bei K.o.-Blocker:", "Erst Plattform wechseln\n(Kap. 8) — kein Start!",
+    box(ax, 0.2, 0.25, 2.55, 0.78, "Bei K.o.-Blocker:", "Erst Plattform wechseln\n(Kap. 8), sonst kein Start!",
         fc=WHITE, ec=RED_ACC, tc=RED_ACC, bc=SLATE, tfs=7.9, bfs=7.1, lw=1.2)
     arrow(ax, (1.47, 1.45), (1.47, 1.05), col=RED_ACC, lw=1.4)
 

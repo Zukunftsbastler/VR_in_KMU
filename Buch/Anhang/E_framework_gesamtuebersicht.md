@@ -25,7 +25,7 @@ Die Gesamtgrafik ist gezielt für die **digitale Nutzung am Bildschirm** (Online
     <img id="fw-svg-img" src="../assets/framework/framework_vollstaendig_vektor.svg" alt="Vollständige Vektorgrafik des Sieben-Domänen-Frameworks für VR im Mittelstand" style="width: 100%; height: auto; display: block; transform-origin: top left; user-select: none; -webkit-user-drag: none;" />
   </div>
   <div style="padding: 0.45rem 0.9rem; font-size: 0.8rem; color: #486581; background: #F4F7FA; border-top: 1px solid #D9E2EC;">
-    Tipp: Mit <strong>+ / −</strong> hineinzoomen und den Ausschnitt per Maus ziehen oder scrollen — oder über <strong>Vollbild (SVG)</strong> direkt im Browser-Tab öffnen.
+    Tipp: Mit <strong>+ / −</strong> hineinzoomen und den Ausschnitt per Maus ziehen oder scrollen, oder über <strong>Vollbild (SVG)</strong> direkt im Browser-Tab öffnen.
   </div>
 </div>
 <script>

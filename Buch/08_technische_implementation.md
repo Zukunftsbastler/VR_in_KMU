@@ -19,7 +19,7 @@ Die technische Umsetzung von Virtual Reality (VR) im Mittelstand entscheidet üb
 *Hinweis zur Marktentwicklung:* Frühere Smartphone-Halterungen (z. B. Google Cardboard) sowie Windows Mixed Reality (WMR) sind heute abgekündigt und für Unternehmenseinsätze nicht mehr relevant.
 
 ::: {.callout-tip title="Praxisprinzip aus unseren Projekttests: Lokale Ausführung auf bezahlbarer Hardware"}
-In allen Praxisexperimenten dieses Projekts (Kap. 6) haben wir bewusst geprüft, wie weit sich **erschwingliche, im Mittelstand bereits verbreitete oder in Belegschaften vertraute Consumer- und Prosumer-Hardware** — etwa iPhones, Meta Quest 2/3/Pro, Pico-Headsets, 360°-Kameras oder ein leistungsstarker Desktop wie ein **Mac Studio** — für **lokale Abläufe im eigenen Netz** nutzen lässt. Der Grundgedanke: Selbst wenn große kommerzielle Cloud-Anbieter kurzfristig mehr Komfort oder Rechenleistung bieten, schützt die lokale Verarbeitung auf eigener Hardware vertrauliche Betriebs-, Konstruktions- und Kundendaten ungleich besser — und wird durch moderne Chips (z. B. Apple Silicon) und offene Standards (*OpenXR*, *WebXR*, lokale Open-Weights-KI) auch für KMU rasch praxistauglich.
+In allen Praxisexperimenten dieses Projekts (Kap. 6) haben wir bewusst geprüft, wie weit sich **erschwingliche, im Mittelstand bereits verbreitete oder in Belegschaften vertraute Consumer- und Prosumer-Hardware** (etwa iPhones, Meta Quest 2/3/Pro, Pico-Headsets, 360°-Kameras oder ein leistungsstarker Desktop wie ein **Mac Studio**) für **lokale Abläufe im eigenen Netz** nutzen lässt. Der Grundgedanke: Selbst wenn große kommerzielle Cloud-Anbieter kurzfristig mehr Komfort oder Rechenleistung bieten, schützt die lokale Verarbeitung auf eigener Hardware vertrauliche Betriebs-, Konstruktions- und Kundendaten ungleich besser und wird durch moderne Chips (z. B. Apple Silicon) und offene Standards (*OpenXR*, *WebXR*, lokale Open-Weights-KI) auch für KMU rasch praxistauglich.
 :::
 
 ### Zentrale technische Kennzahlen für KMU
@@ -47,20 +47,20 @@ In allen Praxisexperimenten dieses Projekts (Kap. 6) haben wir bewusst geprüft,
 - **Offline-Fähigkeit:** In Werkhallen, auf Baustellen, Offshore oder in ländlichen Betrieben ohne verlässliches WLAN sind **Standalone-Headsets mit vollständig lokal gespeicherten Inhalten** klar im Vorteil.
 - **3D-Optimierung:** Konstruktionsdaten (CAD) müssen vor der VR-Darstellung über Tessellierung, Mesh-Kompression (z. B. Draco) und Level-of-Detail-Stufen (LOD) optimiert werden, sofern kein dediziertes Streaming (z. B. Hololight) eingesetzt wird.
 
-![Prinzip-Skizze: Drei typische KMU-Systemarchitekturen im geschützten Firmennetz — Standalone (VLAN), lokales PCVR ohne Cloud und selbst gehostetes WebXR](assets/charts/vr_systemarchitektur_kmu.svg){#fig-vr-architektur-kmu fig-alt="Systemarchitektur-Skizze für KMU-VR-Setups im segmentierten Firmennetz"}
+![Prinzip-Skizze: Drei typische KMU-Systemarchitekturen im geschützten Firmennetz (Standalone im VLAN, lokales PCVR ohne Cloud und selbst gehostetes WebXR)](assets/charts/vr_systemarchitektur_kmu.svg){#fig-vr-architektur-kmu fig-alt="Systemarchitektur-Skizze für KMU-VR-Setups im segmentierten Firmennetz"}
 
 ---
 
 ## Datenschutz, DSGVO und Plattformwahl im Mittelstand
 
-Für deutsche KMU — und insbesondere für Betriebe mit Kunden-, Patienten-, Mandanten- oder sensiblen Konstruktionsdaten — ist **Datenschutz kein juristisches Randthema, sondern das entscheidende Hardware-Auswahlkriterium**.
+Für deutsche KMU, und insbesondere für Betriebe mit Kunden-, Patienten-, Mandanten- oder sensiblen Konstruktionsdaten, ist **Datenschutz kein juristisches Randthema, sondern das entscheidende Hardware-Auswahlkriterium**.
 
 ### Warum VR-Headsets datenschutzrechtlich besonders sensibel sind
 
 Moderne Headsets erfassen weit mehr als reine Nutzungsdaten:
 
 1. **Biometrische und verhaltensbiometrische Daten (Art. 9 DSGVO):** Kopf-, Hand- und Körperbewegungen, Stimmprofile sowie (bei entsprechenden Geräten) Blickverläufe und Pupillenreaktionen erlauben eine eindeutige Identifikation von Personen und Rückschlüsse auf Emotionen, Aufmerksamkeit oder gesundheitliche Merkmale.
-2. **Räumliche Umgebungsdaten (Passthrough & Room-Mapping):** Kameras vermessen kontinuierlich die reale Büro-, Produktions- oder Behandlungsumgebung — inklusive Whiteboards, Dokumenten, Prototypen oder anwesenden Dritten.
+2. **Räumliche Umgebungsdaten (Passthrough & Room-Mapping):** Kameras vermessen kontinuierlich die reale Büro-, Produktions- oder Behandlungsumgebung, inklusive Whiteboards, Dokumenten, Prototypen oder anwesenden Dritten.
 3. **Verhaltens- und Interaktionsprofile:** In virtuellen Meetings oder Messeständen lassen sich Aufenthaltsdauer, Blickfokus und soziale Interaktionen feingranular erfassen.
 
 ### Kritische DSGVO-Einordnung: Meta Quest im Unternehmenseinsatz
@@ -72,10 +72,10 @@ Headsets wie **Meta Quest 3 / 3S** bieten zwar das derzeit günstigste Preis-Lei
 - **Kunden- und Mitarbeiterkonten:** Ein Zwang zu persönlichen Drittanbieter-Accounts ist für Kunden (z. B. Bauherren, Messebesucher) unzumutbar und für Beschäftigte arbeits- und datenschutzrechtlich hochproblematisch.
 
 ::: {.callout-warning title="Klare Empfehlung zu Meta Quest"}
-Für **vertrauliche Geschäftsgespräche, personenbezogene Kunden-/Patientendaten, schutzbedürftige Konstruktionsdaten (CAD) sowie regulierte Berufsgruppen** ist Meta Quest als Consumer-Plattform **datenschutzrechtlich nicht empfehlenswert**. In Forschung, unverfänglichen Demo-Settings oder vollständig anonymisierten Tests (wie unserem Hochschul-Workshop mit fiktiven Szenariodaten) ist ein begrenzter Einsatz vertretbar — für den sensiblen Produktivbetrieb in KMU sollten datenschutzkonforme Alternativen gewählt werden.
+Für **vertrauliche Geschäftsgespräche, personenbezogene Kunden-/Patientendaten, schutzbedürftige Konstruktionsdaten (CAD) sowie regulierte Berufsgruppen** ist Meta Quest als Consumer-Plattform **datenschutzrechtlich nicht empfehlenswert**. In Forschung, unverfänglichen Demo-Settings oder vollständig anonymisierten Tests (wie unserem Hochschul-Workshop mit fiktiven Szenariodaten) ist ein begrenzter Einsatz vertretbar; für den sensiblen Produktivbetrieb in KMU sollten datenschutzkonforme Alternativen gewählt werden.
 :::
 
-### Berufsgeheimnisschutz: Kein VR-Verbot — sondern eine Plattformfrage
+### Berufsgeheimnisschutz: Kein VR-Verbot, sondern eine Plattformfrage
 
 Für regulierte Berufsgruppen gelten strenge, teils strafbewehrte Verschwiegenheitspflichten:
 
@@ -83,7 +83,7 @@ Für regulierte Berufsgruppen gelten strenge, teils strafbewehrte Verschwiegenhe
 - **Ärzte, Zahnärzte und Pflegeeinrichtungen** (§ 203 StGB; zusätzlich Medizinprodukteverordnung MDR bei therapeutischer Zweckbestimmung),
 - **Steuerberater und Wirtschaftsprüfer** (§ 57 Abs. 1 StBerG, § 30 AO).
 
-**Wichtige Einordnung:** VR als Technologiekategorie schafft hier keine grundsätzlich neue Rechtslage — Berufsgeheimnisträger nutzen bereits heute verschlüsselte Telefonie, E-Mail und Videokonferenzen. Rechtlich maßgeblich ist insbesondere **§ 203 Abs. 3 und 4 StGB**: Externe IT- und Plattformdienstleister dürfen nur dann als *mitwirkende Personen* eingebunden werden, wenn sie vertraglich und strafbewehrt **zur Geheimhaltung verpflichtet** sind und verhältnismäßige technische Schutzmaßnahmen (TOM) greifen. Genau hier liegt der Unterschied zwischen einem neutralen EU-Infrastrukturanbieter (mit AVV und Geheimhaltungsvereinbarung) und einer datenverwertenden US-Consumer-Plattform, die eine solche Verpflichtung nicht eingeht. Die Lösung liegt daher in der **Plattformwahl**, nicht im pauschalen Verzicht auf VR.
+**Wichtige Einordnung:** VR als Technologiekategorie schafft hier keine grundsätzlich neue Rechtslage; Berufsgeheimnisträger nutzen bereits heute verschlüsselte Telefonie, E-Mail und Videokonferenzen. Rechtlich maßgeblich ist insbesondere **§ 203 Abs. 3 und 4 StGB**: Externe IT- und Plattformdienstleister dürfen nur dann als *mitwirkende Personen* eingebunden werden, wenn sie vertraglich und strafbewehrt **zur Geheimhaltung verpflichtet** sind und verhältnismäßige technische Schutzmaßnahmen (TOM) greifen. Genau hier liegt der Unterschied zwischen einem neutralen EU-Infrastrukturanbieter (mit AVV und Geheimhaltungsvereinbarung) und einer datenverwertenden US-Consumer-Plattform, die eine solche Verpflichtung nicht eingeht. Die Lösung liegt daher in der **Plattformwahl**, nicht im pauschalen Verzicht auf VR.
 
 ### DSGVO-konforme Alternativen und Hardware-Entscheidungsbaum
 
@@ -101,7 +101,7 @@ Für regulierte Berufsgruppen gelten strenge, teils strafbewehrte Verschwiegenhe
 
 ### Regionale Anlaufstelle: ULD Schleswig-Holstein
 
-Für Unternehmen in Schleswig-Holstein ist das **Unabhängige Landeszentrum für Datenschutz Schleswig-Holstein (ULD)** in Kiel die zuständige Aufsichtsbehörde ([datenschutzzentrum.de](https://www.datenschutzzentrum.de)). Das ULD bietet Unternehmen und öffentlichen Stellen Orientierungshilfen sowie die Möglichkeit zu **kostenlosen Vorab- und Beratungsanfragen** — ein wertvoller Weg, um vor einer größeren VR-Beschaffung (insbesondere bei biometrischen Daten, Kundenkontakt oder regulierten Berufen) frühzeitig Rechtssicherheit herzustellen. Für grenzüberschreitende Projekte mit dänischen Standorten ist ergänzend die Praxis der dänischen Datenschutzbehörde (*Datatilsynet*) zu berücksichtigen.
+Für Unternehmen in Schleswig-Holstein ist das **Unabhängige Landeszentrum für Datenschutz Schleswig-Holstein (ULD)** in Kiel die zuständige Aufsichtsbehörde ([datenschutzzentrum.de](https://www.datenschutzzentrum.de)). Das ULD bietet Unternehmen und öffentlichen Stellen Orientierungshilfen sowie die Möglichkeit zu **kostenlosen Vorab- und Beratungsanfragen**. Dies ist ein wertvoller Weg, um vor einer größeren VR-Beschaffung (insbesondere bei biometrischen Daten, Kundenkontakt oder regulierten Berufen) frühzeitig Rechtssicherheit herzustellen. Für grenzüberschreitende Projekte mit dänischen Standorten ist ergänzend die Praxis der dänischen Datenschutzbehörde (*Datatilsynet*) zu berücksichtigen.
 
 ---
 
@@ -136,10 +136,10 @@ Die technische und rechtliche Entscheidung bestimmt maßgeblich Budget und Zukun
 
 ## Technische Referenzbeispiele
 
-### Unity + OpenXR / Meta XR SDK — Architektur der eigenen Forschungsplattform
+### Unity + OpenXR / Meta XR SDK: Architektur der eigenen Forschungsplattform
 
-Der eigene VR-Verhandlungsworkshop (Kap. 6 & Workshop-Teil) wurde in **Unity** mit Mehrbenutzer-Synchronisation (**Photon**) für Standalone-Headsets umgesetzt (Quellcode-Architektur im Projekt-Repository). Das Setup zeigt die KMU-Realität sehr klar: Eine maßgeschneiderte Mehrbenutzer-Anwendung erfordert rund 200–400 Entwicklungsstunden — lohnt sich also für Forschungszwecke oder strategische Kernprozesse, während KMU für Standard-Meetings oder Trainings fast immer günstiger mit **schlüsselfertigen SaaS- oder WebXR-Lösungen** fahren [@greenwald2017multi].
+Der eigene VR-Verhandlungsworkshop (Kap. 6 & Workshop-Teil) wurde in **Unity** mit Mehrbenutzer-Synchronisation (**Photon**) für Standalone-Headsets umgesetzt (Quellcode-Architektur im Projekt-Repository). Das Setup zeigt die KMU-Realität sehr klar: Eine maßgeschneiderte Mehrbenutzer-Anwendung erfordert rund 200–400 Entwicklungsstunden und lohnt sich daher vor allem für Forschungszwecke oder strategische Kernprozesse, während KMU für Standard-Meetings oder Trainings fast immer günstiger mit **schlüsselfertigen SaaS- oder WebXR-Lösungen** fahren [@greenwald2017multi].
 
-### Immersive Analytics & sichere Datenvisualisierung — Chandler et al. (2015)
+### Immersive Analytics & sichere Datenvisualisierung (Chandler et al., 2015)
 
-Das Forschungsfeld *Immersive Analytics* untersucht die kollaborative Echtzeit-Analyse komplexer Unternehmens- und Sensordaten in immersiven 3D-Umgebungen [@chandler2015immersive]. Für mittelständische Anwendungen (z. B. Produktions- und Lieferketten-Dashboards) gilt dabei als Architekturprinzip: **Datenzugriffskontrolle, Verschlüsselung und rollenbasierte Sichtbarkeit** müssen von Beginn an Teil der Datenpipeline sein — nicht nachträglich ergänzt werden.
+Das Forschungsfeld *Immersive Analytics* untersucht die kollaborative Echtzeit-Analyse komplexer Unternehmens- und Sensordaten in immersiven 3D-Umgebungen [@chandler2015immersive]. Für mittelständische Anwendungen (z. B. Produktions- und Lieferketten-Dashboards) gilt dabei als Architekturprinzip: **Datenzugriffskontrolle, Verschlüsselung und rollenbasierte Sichtbarkeit** müssen von Beginn an Teil der Datenpipeline sein und dürfen nicht nachträglich ergänzt werden.
