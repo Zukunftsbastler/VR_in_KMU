@@ -163,6 +163,7 @@ CHAPTERS = [
     ("Anhang/B_checklisten.md", None, False, None),
     ("Anhang/C_messinstrumente.md", None, False, None),
     ("Anhang/D_ressourcen.md", None, False, None),
+    ("Anhang/E_framework_gesamtuebersicht.md", None, False, None),
     ("references.md", None, True, None),
 ]
 
@@ -331,6 +332,33 @@ format:
         else:
             parts.append('\n```{=typst}\n#pagebreak(weak: true)\n```\n')
 
+        if rel == "Anhang/E_framework_gesamtuebersicht.md":
+            # Eigene, maximal ausgenutzte digitale Einzelseite mit verlustfreier Vektorgrafik!
+            parts.append(
+                '\n```{=typst}\n'
+                '#page(margin: (x: 0.8cm, top: 0.9cm, bottom: 0.8cm), header: none, footer: none, numbering: none)[\n'
+                '  #block(width: 100%, inset: (bottom: 4pt), stroke: (bottom: 1.4pt + rgb("#0F766E")))[\n'
+                '    #show heading.where(level: 1): it => text(size: 12.5pt, weight: "bold", fill: rgb("#102A43"))[#it.body]\n'
+                '    #grid(\n'
+                '      columns: (1fr, auto),\n'
+                '      align: bottom,\n'
+                '      [#heading(level: 1, numbering: none)[Anhang E: Vollständiges Framework (Digitale Gesamtansicht)]],\n'
+                '      [#text(size: 7.4pt, fill: rgb("#486581"))[Verlustfreie Vektorgrafik · für digitalen PDF-Zoom optimiert]],\n'
+                '    )\n'
+                '  ]\n'
+                '  #v(4pt)\n'
+                '  #align(center + horizon)[\n'
+                '    #image("assets/framework/framework_vollstaendig_vektor.svg", width: 100%, height: 89%, fit: "contain")\n'
+                '  ]\n'
+                '  #v(2pt)\n'
+                '  #align(center)[\n'
+                '    #text(size: 6.9pt, fill: rgb("#627D98"))[Sieben-Domänen-Framework (Gesamtmodell) · Rot: Strukturbeziehung („hat“) · Grün: Wirkbeziehung („beeinflusst“) · Stern: Kernfokus · Interaktiv zoombar: www.TillAlbert.de/vr-handbuch/]\n'
+                '  ]\n'
+                ']\n'
+                '```\n'
+            )
+            continue
+
         suffix = " {.unnumbered}" if unnumbered else ""
         parts.append(f"\n# {title}{suffix}\n\n{body}\n")
 
@@ -379,7 +407,7 @@ def build_combined_docx_qmd() -> Path:
     parts = [
         """---
 title: "VR im Mittelstand: Investieren oder abwarten?"
-subtitle: "Ein praxisorientiertes Forschungshandbuch für kleine und mittlere Unternehmen · Flensburger Hefte zu Unternehmertum und Mittelstand, Heft Nr. 24 (ISSN 2196-3347)"
+subtitle: "Eine praxisorientierte Entscheidungshilfe für kleine und mittlere Unternehmen · Flensburger Hefte zu Unternehmertum und Mittelstand, Heft Nr. 24 (ISSN 2196-3347)"
 author:
   - "Prof. Dr. Till Albert"
   - "Robin Grebe"
@@ -433,6 +461,12 @@ def main():
     if not pdf_only and not docx_only:
         print("\n=== 1/4 · Quarto HTML Web-Buch rendern ===")
         run(["quarto", "render", "Buch/", "--to", "html"])
+        # Sicherstellen, dass die reine Vektor-SVG für Anhang E (Raw-HTML-Viewer) im _book liegt
+        fw_vec = BUCH / "assets" / "framework" / "framework_vollstaendig_vektor.svg"
+        if fw_vec.exists():
+            dst_fw = BOOK_OUT / "assets" / "framework"
+            dst_fw.mkdir(parents=True, exist_ok=True)
+            shutil.copy2(fw_vec, dst_fw / fw_vec.name)
 
     # 2. Kombiniertes Typst-Voll-PDF rendern
     if not docx_only:

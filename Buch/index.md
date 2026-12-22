@@ -45,11 +45,11 @@ Flensburg, Dezember 2026
 
 | | |
 |---|---|
-| **Titel** | VR im Mittelstand: Investieren oder abwarten? Eine praxisorientierte Entscheidungshilfe für mittelständische Unternehmen |
+| **Titel** | VR im Mittelstand: Investieren oder abwarten? Eine praxisorientierte Entscheidungshilfe für kleine und mittlere Unternehmen |
 | **Schriftenreihe** | Flensburger Hefte zu Unternehmertum und Mittelstand, Heft Nr. 24 (ISSN 2196-3347) |
 | **Autoren** | Prof. Dr. Till Albert, Robin Grebe, Phillip Jatzke |
-| **Herausgeber / Institution** | Dr. Werner Jackstädt-Zentrum für Unternehmertum und Mittelstand Flensburg · Hochschule Flensburg, Fachbereich Wirtschaft |
-| **Kontakt** | Kanzleistraße 91–93, 24943 Flensburg · `till.albert@hs-flensburg.de` · [www.tillalbert.de](https://www.tillalbert.de) |
+| **Herausgeber / Institution** | Dr. Werner Jackstädt-Zentrum für Unternehmertum und Mittelstand Flensburg · Hochschule Flensburg (Kanzleistraße 91–93, 24943 Flensburg) & Europa-Universität Flensburg (Auf dem Campus 1, 24943 Flensburg) · [www.jackstaedt-flensburg.de](https://www.jackstaedt-flensburg.de) |
+| **Kontakt** | Prof. Dr. Till Albert · `till.albert@hs-flensburg.de` · [www.tillalbert.de](https://www.tillalbert.de) |
 | **Förderung** | Gefördert durch das Land Schleswig-Holstein (FKZ: III 504-15449/2023) |
 | **Ausgabe** | 1. Auflage (vollständige Ausgabe), Dezember 2026 |
 | **Keywords** | Virtual Reality, Mittelstand, KMU, Technologieadoption, Investitionsentscheidung, Digitalisierung, Datenschutz, KI-Avatare |
@@ -58,4 +58,4 @@ Flensburg, Dezember 2026
 
 **Empfohlene Zitierweise:**
 
-> Albert, T., Grebe, R., & Jatzke, P. (2026). *VR im Mittelstand: Investieren oder abwarten? Eine praxisorientierte Entscheidungshilfe für mittelständische Unternehmen.* Flensburger Hefte zu Unternehmertum und Mittelstand, Heft Nr. 24 (ISSN 2196-3347). Dr. Werner Jackstädt-Zentrum für Unternehmertum und Mittelstand, Hochschule Flensburg. Verfügbar unter: https://www.tillalbert.de/vr-handbuch/
+> Albert, T., Grebe, R., & Jatzke, P. (2026). *VR im Mittelstand: Investieren oder abwarten? Eine praxisorientierte Entscheidungshilfe für kleine und mittlere Unternehmen.* Flensburger Hefte zu Unternehmertum und Mittelstand, Heft Nr. 24 (ISSN 2196-3347). Dr. Werner Jackstädt-Zentrum für Unternehmertum und Mittelstand, Hochschule Flensburg. Verfügbar unter: https://www.tillalbert.de/vr-handbuch/

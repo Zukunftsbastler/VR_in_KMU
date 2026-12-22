@@ -143,7 +143,7 @@ def build_titelblatt_impressum():
                 [
                     {
                         "rpr": rpr,
-                        "text": "Ein praxisorientiertes Forschungshandbuch für kleine und mittlere Unternehmen",
+                        "text": "Eine praxisorientierte Entscheidungshilfe für kleine und mittlere Unternehmen",
                     }
                 ],
             )
@@ -253,7 +253,7 @@ def build_titelblatt_impressum():
         update_core_and_app_props(
             src,
             title="VR im Mittelstand: Investieren oder abwarten?",
-            subject="Ein praxisorientiertes Forschungshandbuch für kleine und mittlere Unternehmen",
+            subject="Eine praxisorientierte Entscheidungshilfe für kleine und mittlere Unternehmen",
             creator="Prof. Dr. Till Albert · Robin Grebe · Phillip Jatzke",
         )
     )
@@ -279,7 +279,7 @@ def build_abstract_jel_keywords():
         "Kostendruck und raschem technologischem Wandel vor der Frage, ob sich Investitionen "
         "in Virtual Reality (VR) bereits rechnen oder ob Abwarten die wirtschaftlichere Option "
         "ist. Das vorliegende Praxishandbuch entstand im vom Land Schleswig-Holstein geförderten "
-        "Forschungsprojekt „VR im Mittelstand“ (FKZ III 504-15449/2023) am Dr. Werner "
+        "Forschungsprojekt „VR-Leitfaden“ (FKZ III 504-15449/2023) am Dr. Werner "
         "Jackstädt-Zentrum der Hochschule Flensburg. Auf Grundlage eines eigens entwickelten "
         "Sieben-Domänen-Frameworks, einer systematischen Literaturauswertung, regionaler "
         "Praxisbeispiele aus Norddeutschland sowie eigener Feldexperimente — darunter 3D-Raumerfassung, "

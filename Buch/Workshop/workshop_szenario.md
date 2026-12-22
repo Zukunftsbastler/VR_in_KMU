@@ -13,7 +13,7 @@ Der Workshop bildet eine räumlich verteilte, strategische Verhandlungssituation
 ### Virtueller Besprechungsraum und Sitzordnung
 
 - **Raumkonzept (Glasbox):** Die Verhandlung findet in einem gläsernen Konferenzraum mit einer großen, schwebenden Ergebniswand statt, auf der aktuelle Runde, verbleibender Timer, Gesamtbudget sowie die öffentlichen Unternehmenskennzahlen beider Vorschläge live angezeigt werden.
-- **Austauschbare Außenumgebung:** Die äußere Kulisse außerhalb der Glasbox ist umschaltbar — etwa von einem modernen **Coworking-Office** (Abb. 6.1) zu einer futuristischen **Weltraum-/Galaxie-Umgebung** (@fig-ws-galaxy). Dies demonstriert unmittelbar die subjektive Gestaltungsfreiheit virtueller Räume.
+- **Austauschbare Außenumgebung:** Die äußere Kulisse außerhalb der Glasbox ist umschaltbar — etwa von einem modernen **Coworking-Office** (@fig-vr-coworking in Kapitel 6) zu einer futuristischen **Weltraum-/Galaxie-Umgebung** (@fig-ws-galaxy). Dies demonstriert unmittelbar die subjektive Gestaltungsfreiheit virtueller Räume.
 - **Sitzordnung:** Die drei Teilnehmenden sitzen an einem elliptischen Konferenztisch. Der **Prinzipal (CEO)** sitzt am Kopfende des Tisches; die beiden **Agenten** (Abteilungsleitungen) sitzen sich an den Längsseiten gegenüber, jeweils mit privaten Tischeinblendungen für ihre Eingaben und persönlichen Nutzenwerte.
 
 ![Alternative Umgebungskulisse der VR-Verhandlungsplattform: identische Glasbox im Weltraum-/Galaxie-Setting](assets/screenshots/overview_galaxy.jpg){#fig-ws-galaxy fig-alt="Screenshot der Unity-VR-Umgebung mit umschaltbarer Galaxie-Kulisse rund um den gläsernen Konferenzraum"}

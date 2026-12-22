@@ -10,8 +10,8 @@ Anstatt VR isoliert als IT-Beschaffungsthema zu betrachten, macht das Framework 
 
 ![Übersicht des Sieben-Domänen-Frameworks mit den wichtigsten Wechselwirkungen zwischen den Domänen](assets/framework/framework_overview.svg){#fig-framework-overview fig-alt="Schematische Übersicht der sieben Domänen des VR-KMU-Frameworks und ihrer zentralen Wechselwirkungen"}
 
-::: {.callout-note title="Vollständiges Detailmodell (Online-Ausgabe)"}
-Das vollständige, tief verzweigte Knoten-und-Kanten-Modell (`Framework_v2`) mit sämtlichen Unterkategorien und Wirkbeziehungen steht in der Online-Ausgabe unter [www.tillalbert.de/vr-handbuch/](https://www.tillalbert.de/vr-handbuch/) als zoombare Vektorgrafik zur Verfügung.
+::: {.callout-note title="Vollständiges Detailmodell (Anhang E — Digitale Zoom-Ansicht)"}
+Das vollständige, tief verzweigte Knoten-und-Kanten-Modell (`Framework_v2`) mit sämtlichen Unterkategorien und Wirkbeziehungen steht auf einer eigenen Seite in [Anhang E: Vollständiges Framework](Anhang/E_framework_gesamtuebersicht.md) als verlustfrei zoombare Vektorgrafik (im Online-Buch unter [www.tillalbert.de/vr-handbuch/](https://www.tillalbert.de/vr-handbuch/) sowie im digitalen PDF) zur Verfügung.
 :::
 
 ## Die sieben Domänen im Überblick
@@ -114,8 +114,4 @@ Ein Entscheidungsmodell ist im Mittelstand nur so gut wie die Ehrlichkeit über 
 Die genannten Grenzen schränken die wissenschaftliche Generalisierbarkeit ein, mindern aber **nicht** den praktischen Wert für Ihre Investitionsentscheidung — im Gegenteil: Gerade die Kombination aus klarer Struktur (5 Prüffelder), vorgeschaltetem K.o.-Filter (Datenschutz), ehrlichen Zeitstempeln und verpflichtender Pilotprüfung schützt mittelständische Betriebe zuverlässiger vor Fehlentscheidungen als jedes scheinpräzise Prozentmodell.
 :::
 
-::: {.content-visible when-format="html"}
-## Detailansicht des Gesamtframeworks
-
-![Vollständiges Knoten-Kanten-Modell des Sieben-Domänen-Frameworks (Framework v2)](assets/framework/Framework_v2.drawio.svg){#fig-framework-detail fig-alt="Detailliertes Forschungsframework v2 mit allen sieben Domänen, Sub-Knoten und gerichteten Beziehungen" width="100%"}
-:::
+*Hinweis:* Die vollständige Detailansicht aller Domänen, Einzelknoten und gerichteten Beziehungen steht als zoombare Vektorgrafik auf einer eigenen Seite in [Anhang E: Vollständiges Framework](Anhang/E_framework_gesamtuebersicht.md) bereit.

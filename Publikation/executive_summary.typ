@@ -174,7 +174,7 @@ VR-Headsets verarbeiten hochsensible biometrische Signale (Bewegung, Stimme, ggf
     gutter: 10pt,
     [
       #set text(size: 8.6pt)
-      *Das vollständige Handbuch (Flensburger Hefte Nr. 24 · 10 Kapitel, Workshop-Dokumentation, Spieltheorie & 4 Praxis-Anhänge)* enthält das komplette 7-Domänen-Framework, realistische ROI-Tabellen (Kleinbetrieb & Industrie), über 15 belegte Praxisfälle aus Norddeutschland, den Jahrgangsvergleich Workshop I vs. II (n = 26), das gewichtete Eignungs-Scoring, Branchen-Checklisten sowie alle regionalen SH-Anlaufstellen (MDZ SH, WTSH, IB.SH, ULD SH, Interreg).
+      *Das vollständige Handbuch (Flensburger Hefte Nr. 24 · 10 Kapitel, Workshop-Dokumentation, Spieltheorie & 5 Praxis-Anhänge inkl. zoombarer Framework-Gesamtgrafik)* enthält das komplette 7-Domänen-Framework, realistische ROI-Tabellen (Kleinbetrieb & Industrie), über 15 belegte Praxisfälle aus Norddeutschland, den Jahrgangsvergleich Workshop I vs. II (n = 26), das gewichtete Eignungs-Scoring, Branchen-Checklisten sowie alle regionalen SH-Anlaufstellen (MDZ SH, WTSH, IB.SH, ULD SH, Interreg).
       #v(4pt)
       *Vollständige 1. Auflage (Dezember 2026):* Inklusive kompletter Auswertung von Workshop II (KI-Prinzipal via OpenAI Realtime API) sowie DSGVO-konformer On-Premise-Zielarchitektur (Apple Silicon / MLX) für KMU.
     ],

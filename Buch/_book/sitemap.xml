@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://www.tillalbert.de/vr-handbuch/index.html</loc>
-    <lastmod>2026-12-22T11:13:34.781Z</lastmod>
+    <lastmod>2026-12-22T11:27:10.736Z</lastmod>
   </url>
   <url>
     <loc>https://www.tillalbert.de/vr-handbuch/00_executive_summary.html</loc>
@@ -14,7 +14,7 @@
   </url>
   <url>
     <loc>https://www.tillalbert.de/vr-handbuch/02_framework.html</loc>
-    <lastmod>2026-12-22T10:55:13.687Z</lastmod>
+    <lastmod>2026-12-22T11:28:07.420Z</lastmod>
   </url>
   <url>
     <loc>https://www.tillalbert.de/vr-handbuch/03_betriebswirtschaftlicher_nutzen.html</loc>
@@ -50,7 +50,7 @@
   </url>
   <url>
     <loc>https://www.tillalbert.de/vr-handbuch/Workshop/workshop_szenario.html</loc>
-    <lastmod>2026-12-22T11:13:34.988Z</lastmod>
+    <lastmod>2026-12-22T11:27:10.669Z</lastmod>
   </url>
   <url>
     <loc>https://www.tillalbert.de/vr-handbuch/Workshop/spieltheorie.html</loc>
@@ -71,6 +71,10 @@
   <url>
     <loc>https://www.tillalbert.de/vr-handbuch/Anhang/D_ressourcen.html</loc>
     <lastmod>2026-12-21T14:50:13.729Z</lastmod>
+  </url>
+  <url>
+    <loc>https://www.tillalbert.de/vr-handbuch/Anhang/E_framework_gesamtuebersicht.html</loc>
+    <lastmod>2026-12-22T11:27:42.342Z</lastmod>
   </url>
   <url>
     <loc>https://www.tillalbert.de/vr-handbuch/references.html</loc>

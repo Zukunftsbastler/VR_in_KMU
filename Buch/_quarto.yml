@@ -4,7 +4,7 @@ project:
 
 book:
   title: "VR im Mittelstand: Investieren oder abwarten?"
-  subtitle: "Eine praxisorientierte Entscheidungshilfe für mittelständische Unternehmen"
+  subtitle: "Eine praxisorientierte Entscheidungshilfe für kleine und mittlere Unternehmen"
   author:
     - "Prof. Dr. Till Albert"
     - "Robin Grebe"
@@ -60,6 +60,7 @@ book:
         - Anhang/B_checklisten.md
         - Anhang/C_messinstrumente.md
         - Anhang/D_ressourcen.md
+        - Anhang/E_framework_gesamtuebersicht.md
     - references.md
 
 bibliography: literatur.bib
